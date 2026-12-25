@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-24T09:12:05.755Z",
+ "generated": "2026-12-25T09:22:55.007Z",
  "sources": [
   {
    "name": "Himalayas",
    "ok": true,
-   "count": 117,
+   "count": 108,
    "err": null
   },
   {
@@ -28,13 +28,13 @@
   {
    "name": "Databricks",
    "ok": true,
-   "count": 723,
+   "count": 719,
    "err": null
   },
   {
    "name": "MongoDB",
    "ok": true,
-   "count": 444,
+   "count": 441,
    "err": null
   },
   {
@@ -46,25 +46,25 @@
   {
    "name": "Zscaler",
    "ok": true,
-   "count": 321,
+   "count": 320,
    "err": null
   },
   {
    "name": "Stripe",
    "ok": true,
-   "count": 725,
+   "count": 721,
    "err": null
   },
   {
    "name": "GitLab",
    "ok": true,
-   "count": 243,
+   "count": 246,
    "err": null
   },
   {
    "name": "Rubrik",
    "ok": true,
-   "count": 236,
+   "count": 234,
    "err": null
   },
   {
@@ -76,25 +76,25 @@
   {
    "name": "Elastic",
    "ok": true,
-   "count": 315,
+   "count": 316,
    "err": null
   },
   {
    "name": "Razorpay",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "err": null
   },
   {
    "name": "Coinbase",
    "ok": true,
-   "count": 215,
+   "count": 214,
    "err": null
   },
   {
    "name": "Twilio",
    "ok": true,
-   "count": 110,
+   "count": 111,
    "err": null
   },
   {
@@ -106,7 +106,7 @@
   {
    "name": "IMC Trading",
    "ok": true,
-   "count": 140,
+   "count": 141,
    "err": null
   },
   {
@@ -142,13 +142,13 @@
   {
    "name": "Cloudflare",
    "ok": true,
-   "count": 544,
+   "count": 542,
    "err": null
   },
   {
    "name": "Samsara",
    "ok": true,
-   "count": 309,
+   "count": 308,
    "err": null
   },
   {
@@ -178,13 +178,13 @@
   {
    "name": "Scale AI",
    "ok": true,
-   "count": 146,
+   "count": 145,
    "err": null
   },
   {
    "name": "Pinterest",
    "ok": true,
-   "count": 130,
+   "count": 139,
    "err": null
   },
   {
@@ -196,13 +196,13 @@
   {
    "name": "Affirm",
    "ok": true,
-   "count": 203,
+   "count": 202,
    "err": null
   },
   {
    "name": "Brex",
    "ok": true,
-   "count": 278,
+   "count": 283,
    "err": null
   },
   {
@@ -256,7 +256,7 @@
   {
    "name": "Meesho",
    "ok": true,
-   "count": 64,
+   "count": 63,
    "err": null
   },
   {
@@ -268,7 +268,7 @@
   {
    "name": "Zeta",
    "ok": true,
-   "count": 30,
+   "count": 31,
    "err": null
   },
   {
@@ -292,6 +292,2353 @@
  ],
  "total": 887,
  "jobs": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/dine-development-corporation/jobs/junior-software-developer-imds-cdb-msm",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Dine Development Corporation",
+   "title": "Junior Software Developer--IMDS CDB/MSM",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/dine-development-corporation/jobs/junior-software-developer-imds-cdb-msm?utm_source=api",
+   "posted": 1798189215000,
+   "tags": [
+    "Software-Developer",
+    "Cobol-Developer",
+    "C++-Developer",
+    "Systems-Software-Engineer",
+    "Full Time"
+   ],
+   "desc": "Develop bounded fixes under experienced review for IMDS CDB / IMDS-MSM.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/cytel/jobs/statistical-programmer-ii-fsp",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Cytel",
+   "title": "Statistical Programmer II FSP",
+   "loc": "India",
+   "url": "https://himalayas.app/companies/cytel/jobs/statistical-programmer-ii-fsp?utm_source=api",
+   "posted": 1798189163000,
+   "tags": [
+    "Statistical-Programmer",
+    "SAS-Programmer",
+    "Biostatistics-Programmer",
+    "Full Time"
+   ],
+   "desc": "Sponsor-dedicated: Working fully embedded within one of our pharmaceutical clients, with the support of Cytel right behind you, you'll be at the heart of our client's innovation.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/yole-group/jobs/senior-technology-market-analyst-semiconductor-materials",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Yole Group",
+   "title": "Senior Technology & Market Analyst - Semiconductor Materials",
+   "loc": "Remote",
+   "url": "https://himalayas.app/companies/yole-group/jobs/senior-technology-market-analyst-semiconductor-materials?utm_source=api",
+   "posted": 1798189080000,
+   "tags": [
+    "Technology-and-Market-Research-Analyst",
+    "Market-Research-Analyst",
+    "Semiconductor-Industry-Analyst",
+    "Technology-Analyst",
+    "Full Time"
+   ],
+   "desc": "This is a remote position. Yole Group is an international company recognized for its expertise in analyzing markets, technological developments, and supply chains, as well as the strategy of key players in the semiconductor, photonic, and electronic sectors.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/parexel/jobs/site-contracts-lead",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Parexel",
+   "title": "Site Contracts Lead",
+   "loc": "Argentina",
+   "url": "https://himalayas.app/companies/parexel/jobs/site-contracts-lead?utm_source=api",
+   "posted": 1798189059000,
+   "tags": [
+    "Site-Contracts-Lead",
+    "Clinical-Trial-Contracts-Manager",
+    "Contracts-Manager",
+    "CRO-Contracts-Manager",
+    "Full Time"
+   ],
+   "desc": "When our values align, there's no limit to what we can achieve.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/zillow/jobs/principal-program-manager-zhl-field-operations",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Zillow",
+   "title": "Principal Program Manager, ZHL Field Operations",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/zillow/jobs/principal-program-manager-zhl-field-operations?utm_source=api",
+   "posted": 1798189021000,
+   "tags": [
+    "Program-Manager",
+    "Sales-Operations-Manager",
+    "Field-Operations-Manager",
+    "GTM-Strategy-Manager",
+    "Full Time"
+   ],
+   "desc": "About the team ZHL Sales Operations owns sales operations and go-to-market strategies that deploy our sales operators to drive production through deep partnerships with sales leadership.",
+   "salary": "USD129800–218300"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/terracon/jobs/senior-engineer-concrete-materials-and-mass-concrete",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Terracon",
+   "title": "Senior Engineer - Concrete Materials and Mass Concrete",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/terracon/jobs/senior-engineer-concrete-materials-and-mass-concrete?utm_source=api",
+   "posted": 1798188982000,
+   "tags": [
+    "Concrete-Engineer",
+    "Civil-Engineer",
+    "Structural-Engineer",
+    "Materials-Engineer",
+    "Full Time"
+   ],
+   "desc": "Provide engineering and consulting services for a broad array of projects and clients, with specialized expertise in concrete materials, concrete construction, mass concrete applications, and thermal control planning.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/citadel/jobs/road-transport-executive",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "CITADEL",
+   "title": "Road Transport Executive",
+   "loc": "Philippines",
+   "url": "https://himalayas.app/companies/citadel/jobs/road-transport-executive?utm_source=api",
+   "posted": 1798188846000,
+   "tags": [
+    "Transportation-Operations",
+    "Transport-Planner",
+    "Logistics-Specialist",
+    "Distribution-Specialist",
+    "Delivery-Operations-Associate"
+   ],
+   "desc": "Job Overview: The Road Transport Executive is responsible for providing outstanding front office and back-office services to B2B customers and to internal customers as well.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mtp-metodos-e-tecnologia-brasil/jobs/13072224-analista-de-testes-crm-dynamics",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "MTP Métodos e Tecnologia – Brasil",
+   "title": "13072224 - Analista de Testes CRM Dynamics",
+   "loc": "Brazil",
+   "url": "https://himalayas.app/companies/mtp-metodos-e-tecnologia-brasil/jobs/13072224-analista-de-testes-crm-dynamics?utm_source=api",
+   "posted": 1798188814000,
+   "tags": [
+    "QA-Analyst",
+    "Test-Analyst",
+    "Software-Test-Engineer",
+    "CRM-QA-Tester",
+    "Contractor"
+   ],
+   "desc": "A MTP – Métodos e Tecnologia é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Espanha e México.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/ehouse-studio/jobs/senior-manager-retention-marketing",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "eHouse Studio",
+   "title": "Senior Manager, Retention Marketing",
+   "loc": "Canada, United States",
+   "url": "https://himalayas.app/companies/ehouse-studio/jobs/senior-manager-retention-marketing?utm_source=api",
+   "posted": 1798188794000,
+   "tags": [
+    "Retention-Marketing-Manager",
+    "Lifecycle-Marketing-Manager",
+    "CRM-Marketing-Manager",
+    "Email-Marketing-Manager",
+    "Digital-Marketing-Manager"
+   ],
+   "desc": "About ehouse Studio, LLC ehouse is a Shopify-focused commerce agency partnering with ambitious brands to design, build, and scale high-performing ecommerce experiences.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/rainfocus/jobs/client-care-analyst",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "RainFocus",
+   "title": "Client Care Analyst",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/rainfocus/jobs/client-care-analyst?utm_source=api",
+   "posted": 1798188721000,
+   "tags": [
+    "Customer-Care-Analyst",
+    "Technical-Support-Specialist",
+    "Customer-Support-Specialist",
+    "Support-Engineer",
+    "Full Time"
+   ],
+   "desc": "RainFocus, one of the most innovative software companies, is in search of an exceptional Client Care Analyst.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/zealand-pharma/jobs/director-market-access-payer-strategy",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Zealand Pharma",
+   "title": "Director, Market Access & Payer Strategy",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/zealand-pharma/jobs/director-market-access-payer-strategy?utm_source=api",
+   "posted": 1798188710000,
+   "tags": [
+    "Market-Access-Director",
+    "Payer-Strategy-Director",
+    "US-Payer-Marketing-Director",
+    "Director-Of-Managed-Care",
+    "Full Time"
+   ],
+   "desc": "Does it excite you to shape how a new obesity medicine reaches US patients through payers, employers, and direct-to-patient channels, and do you have experience with payer marketing or market access in a high-volume category?",
+   "salary": "USD220000–270000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/hanna-interpreting-services-llc/jobs/sb-038-punjabi-interpreter-fresno-ca",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Hanna Interpreting Services LLC",
+   "title": "SB-038 Punjabi Interpreter - Fresno, CA",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/hanna-interpreting-services-llc/jobs/sb-038-punjabi-interpreter-fresno-ca?utm_source=api",
+   "posted": 1798188646000,
+   "tags": [
+    "Interpreters",
+    "Punjabi-Interpreter",
+    "Freelance-Interpreter",
+    "Medical-Interpreter",
+    "Contractor"
+   ],
+   "desc": "Hanna Interpreting Services LLC is a language service provider that connects bilingual and multilingual individuals with potential opportunities to serve as a freelance interpreter or translator.",
+   "salary": "USD25–25"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/digital-reach-agency/jobs/senior-paid-media-strategist",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Digital Reach Agency",
+   "title": "Senior Paid Media Strategist",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/digital-reach-agency/jobs/senior-paid-media-strategist?utm_source=api",
+   "posted": 1798188638000,
+   "tags": [
+    "Paid-Media-Strategist",
+    "Digital-Media-Strategist",
+    "Paid-Media-Manager",
+    "Performance-Marketing-Manager",
+    "Media-Buyer"
+   ],
+   "desc": "*Applicants must be US-based Digital Reach Agency is a full-service digital marketing agency focused on becoming the best B2B SaaS & Tech provider.",
+   "salary": "USD110000–115000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/pixibo/jobs/full-stack-engineer-india",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Pixibo",
+   "title": "Full Stack Engineer - India",
+   "loc": "India",
+   "url": "https://himalayas.app/companies/pixibo/jobs/full-stack-engineer-india?utm_source=api",
+   "posted": 1798188575000,
+   "tags": [
+    "Full-Stack-Engineer",
+    "Software-Engineer",
+    "Web-Developer",
+    "Backend-Engineer",
+    "Full Time"
+   ],
+   "desc": "We're looking for a senior full stack engineer with over 6+ years of experience, enthusiastic about building web apps, APIs and systems to support a fast moving team for consumer facing products.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/curtiss-wright-corporation/jobs/senior-federal-account-manager-sof",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Curtiss-Wright Corporation",
+   "title": "Senior Federal Account Manager - SOF",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/curtiss-wright-corporation/jobs/senior-federal-account-manager-sof?utm_source=api",
+   "posted": 1798188472000,
+   "tags": [
+    "Federal-Account-Manager",
+    "Account-Manager",
+    "Federal-Sales-Manager",
+    "Government-Sales-Manager",
+    "Regional-Account-Manager"
+   ],
+   "desc": "Senior Federal Account Manager - SOF The Account Manager – Federal drives revenue growth and account penetration for a portfolio of named regional military and civilian agency accounts.",
+   "salary": "USD130800–175000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/centro-team/jobs/creator-community-manager-1383062453",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Centro.team",
+   "title": "Creator Community Manager",
+   "loc": "Cyprus",
+   "url": "https://himalayas.app/companies/centro-team/jobs/creator-community-manager-1383062453?utm_source=api",
+   "posted": 1798188471000,
+   "tags": [
+    "Community-Manager",
+    "Social-Media-Manager",
+    "Full Time"
+   ],
+   "desc": "We are looking for an experienced Creator Community Manager on behalf of one of our partners — an international wishlist platform working with independent creators and creator agencies across multiple markets.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/bakertilly/jobs/devsecops-engineer-ii",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Baker Tilly",
+   "title": "DevSecOps Engineer II",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/bakertilly/jobs/devsecops-engineer-ii?utm_source=api",
+   "posted": 1798188463000,
+   "tags": [
+    "DevSecOps-Engineer",
+    "Security-Engineer",
+    "Application-Security-Engineer",
+    "Cloud-Security-Engineer",
+    "Full Time"
+   ],
+   "desc": "Overview Baker Tilly is a leading advisory, tax and assurance firm, providing clients with a genuine coast-to-coast and global advantage in major regions of the U.",
+   "salary": "USD66100–114000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/first-american/jobs/wi-commercial-searcher",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "First American",
+   "title": "WI Commercial Searcher",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/first-american/jobs/wi-commercial-searcher?utm_source=api",
+   "posted": 1798188403000,
+   "tags": [
+    "Title-Searcher",
+    "Title-Research-Specialist",
+    "Real-Estate-Research-Specialist",
+    "Escrow-Support",
+    "Full Time"
+   ],
+   "desc": "The Team You'll Join First American Title Insurance Company, one of the nation's largest title insurers, provides comprehensive title insurance coverage and professional services for residential, commercial, and new construction purchases, along with refinances and equity loans.",
+   "salary": "USD23.37–31.15"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/air-control-concepts/jobs/project-manager-5083217394",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "AIR Control Concepts",
+   "title": "Project Manager",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/air-control-concepts/jobs/project-manager-5083217394?utm_source=api",
+   "posted": 1798188335000,
+   "tags": [
+    "Project-Manager",
+    "HVAC-Project-Manager",
+    "Mechanical-Project-Manager",
+    "Construction-Project-Manager",
+    "Data-Center-Project-Manager"
+   ],
+   "desc": "Job Title: Project Manager Job Location: Richmond VA or Remote, with frequent travel to job sites and factories Operating Company: AIR Global Accounts Pay: $120-150k base plus bonus incentive FLSA Status: Exempt About: AIR Control Concepts is a leading commercial HVAC, electrical, and building solutions platform comprised of more than 60 operating companies across North America, Europe, and Asia-P",
+   "salary": "USD120000–150000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/get-flooring/jobs/budgeting-specialist-725549552",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Get Flooring",
+   "title": "Budgeting Specialist",
+   "loc": "Pakistan",
+   "url": "https://himalayas.app/companies/get-flooring/jobs/budgeting-specialist-725549552?utm_source=api",
+   "posted": 1798188304000,
+   "tags": [
+    "Budgeting-Specialist",
+    "Cost-Estimator",
+    "Project-Accountant",
+    "Construction-Financial-Analyst",
+    "Financial-Analyst"
+   ],
+   "desc": "About Get Flooring At Get Flooring, we're not just laying down materials—we're crafting the very foundations of comfort and style in homes and businesses across the Midwest.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/vertex-inc/jobs/principal-technical-program-manager-3644436579",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Vertex Inc.",
+   "title": "Principal Technical Program Manager",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/vertex-inc/jobs/principal-technical-program-manager-3644436579?utm_source=api",
+   "posted": 1798188263000,
+   "tags": [
+    "Technical-Program-Manager",
+    "Program-Manager",
+    "Agile-Release-Train-Manager",
+    "Value-Stream-Manager",
+    "Full Time"
+   ],
+   "desc": "Job Description: The Principal Technical Program Manager is a senior technical leader responsible for the execution of large-scale, complex Value Streams, Agile Release Trains (ARTs), and strategic cross-cutting programs.",
+   "salary": "USD159600–207500"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/staples/jobs/regional-sales-director-account-mgmt-print-remote",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Staples",
+   "title": "Regional Sales Director, Account Mgmt Print - Remote",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/staples/jobs/regional-sales-director-account-mgmt-print-remote?utm_source=api",
+   "posted": 1798188262000,
+   "tags": [
+    "Regional-Sales-Director",
+    "Sales-Director",
+    "Account-Management-Director",
+    "Full Time"
+   ],
+   "desc": "The Regional Sales Director of Print and Marketing Services is responsible for leading a team of Inside Account Executives and Key Account Executives to retain current base business and drive profitable print growth.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/teamsnap/jobs/senior-product-marketing-manager",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "TeamSnap",
+   "title": "Senior Product Marketing Manager",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/teamsnap/jobs/senior-product-marketing-manager?utm_source=api",
+   "posted": 1798188104000,
+   "tags": [
+    "Product-Marketing-Manager",
+    "Product-Marketing-Lead",
+    "Product-Marketing-Director",
+    "Full Time"
+   ],
+   "desc": "🌎 About Us TeamSnap is made up of innovators, technologists, builders, and problem-solvers shaping the future of youth sports.",
+   "salary": "USD130000–130000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/korber/jobs/sap-ewm-consultant-fully-remote-possible-barcelona-es",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Körber",
+   "title": "SAP EWM Consultant - fully remote possible (Barcelona, ES)",
+   "loc": "Spain",
+   "url": "https://himalayas.app/companies/korber/jobs/sap-ewm-consultant-fully-remote-possible-barcelona-es?utm_source=api",
+   "posted": 1798188104000,
+   "tags": [
+    "SAP-EWM-Consultant",
+    "SAP-Consultant",
+    "Warehouse-Management-Consultant",
+    "Supply-Chain-Consultant",
+    "IT-Consultant"
+   ],
+   "desc": "Your new home base at Körber is the Körber Supply Chain Consulting team.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/wright-tree-service/jobs/regional-manager",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Wright Tree Service",
+   "title": "Regional Manager",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/wright-tree-service/jobs/regional-manager?utm_source=api",
+   "posted": 1798188091000,
+   "tags": [
+    "Regional-Manager",
+    "Operations-Manager",
+    "Area-Manager",
+    "Territory-Manager",
+    "Full Time"
+   ],
+   "desc": "Regional Manager Position Type: Full-Time | Exempt Reports To: Vice President of Operations Work Location: Remote, with candidates required to reside in the North Central Midwest or Rocky Mountain region of the United States.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/palo-alto-networks/jobs/district-sales-manager-army",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Palo Alto Networks",
+   "title": "District Sales Manager - Army",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/palo-alto-networks/jobs/district-sales-manager-army?utm_source=api",
+   "posted": 1798188039000,
+   "tags": [
+    "District-Sales-Manager",
+    "Regional-Sales-Manager",
+    "Territory-Sales-Manager",
+    "Sales-Manager",
+    "Full Time"
+   ],
+   "desc": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life.",
+   "salary": "USD336000–462000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/solutionhealth/jobs/hospital-inpatient-coder-revenue-integrity-full-time",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "SolutionHealth",
+   "title": "Hospital Inpatient Coder - Revenue Integrity - Full Time",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/solutionhealth/jobs/hospital-inpatient-coder-revenue-integrity-full-time?utm_source=api",
+   "posted": 1798187974000,
+   "tags": [
+    "Medical-Coder",
+    "Inpatient-Coder",
+    "Health-Information-Coder",
+    "Revenue-Cycle-Specialist",
+    "Coding-Specialist"
+   ],
+   "desc": "Come work at the best place to give and receive care!",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/pitchup-com/jobs/engineering-manager",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Pitchup.com",
+   "title": "Engineering Manager",
+   "loc": "United Kingdom",
+   "url": "https://himalayas.app/companies/pitchup-com/jobs/engineering-manager?utm_source=api",
+   "posted": 1798187963000,
+   "tags": [
+    "Engineering-Manager",
+    "Software-Engineering-Manager",
+    "Technical-Manager",
+    "Development-Manager",
+    "Engineering-Lead"
+   ],
+   "desc": "Pitchup is seeking an Engineering Manager to manage our team of software engineers, a go-getter who gets stuff done and helps the team to do the same.",
+   "salary": "GBP100000–120000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/flosum/jobs/mid-market-account-executive-us",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Flosum",
+   "title": "Mid-Market Account Executive- US",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/flosum/jobs/mid-market-account-executive-us?utm_source=api",
+   "posted": 1798187962000,
+   "tags": [
+    "Account-Executive",
+    "Mid-Market-Account-Executive",
+    "Technical-Sales-Representative",
+    "Full Time"
+   ],
+   "desc": "A bit About Flosum: • Flosum occupies the vanguard of technological innovation within the Salesforce DevOps arena, proffering a comprehensive solution that seamlessly integrates merge tools, version control, continuous deployment, and meticulous code analysis.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/abc-fitness/jobs/senior-account-executive-1591995332",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "ABC Fitness",
+   "title": "Senior Account Executive",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/abc-fitness/jobs/senior-account-executive-1591995332?utm_source=api",
+   "posted": 1798187949000,
+   "tags": [
+    "Account-Executive",
+    "Sales-Executive",
+    "B2B-Sales-Representative",
+    "Full Time"
+   ],
+   "desc": "Join ABC Fitness and become part of a culture that’s as ambitious as it is authentic.",
+   "salary": "USD75000–80000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/palo-alto-networks/jobs/domain-consultant-2-netsec",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Palo Alto Networks",
+   "title": "Domain Consultant 2 - NetSec",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/palo-alto-networks/jobs/domain-consultant-2-netsec?utm_source=api",
+   "posted": 1798187917000,
+   "tags": [
+    "Domain-Consultant",
+    "Network-Security-Consultant",
+    "Sales-Engineer",
+    "Solutions-Engineer",
+    "Pre-Sales-Engineer"
+   ],
+   "desc": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life.",
+   "salary": "USD206400–283800"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/biopharma-testing-services-coordinator",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
+   "title": "Biopharma Testing Services Coordinator",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/biopharma-testing-services-coordinator?utm_source=api",
+   "posted": 1798187783000,
+   "tags": [
+    "Biopharma-Testing-Services-Coordinator",
+    "Clinical-Trial-Coordinator",
+    "Lab-Services-Coordinator",
+    "Biopharma-Project-Coordinator",
+    "Clinical-Project-Manager"
+   ],
+   "desc": "Work Schedule Standard (Mon-Fri) Environmental Conditions Office Job Description As part of the Thermo Fisher Scientific team, you’ll discover meaningful work that makes a positive impact on a global scale.",
+   "salary": "USD69800–104600"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/iconplc/jobs/mri-imaging-training-specialist",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "ICON",
+   "title": "MRI Imaging Training Specialist",
+   "loc": "Ireland, United Kingdom",
+   "url": "https://himalayas.app/companies/iconplc/jobs/mri-imaging-training-specialist?utm_source=api",
+   "posted": 1798187771000,
+   "tags": [
+    "MRI-Imaging-Training-Specialist",
+    "Imaging-Training-Specialist",
+    "Clinical-Imaging-Specialist",
+    "MRI-Specialist",
+    "Full Time"
+   ],
+   "desc": "MRI Imaging Training Specialist ICON is a global healthcare intelligence and clinical research organisation united by a mission to bring new medicines and treatments to patients faster.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/national-university/jobs/student-wellness-case-manager",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "National University",
+   "title": "Student Wellness Case Manager",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/national-university/jobs/student-wellness-case-manager?utm_source=api",
+   "posted": 1798187770000,
+   "tags": [
+    "Case-Manager",
+    "Student-Wellness-Counselor",
+    "Mental-Health-Case-Manager",
+    "Student-Support-Specialist",
+    "Full Time"
+   ],
+   "desc": "Compensation Range: Annual Salary: $50,790. 00 - $68,570.",
+   "salary": "USD50790–68570"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/red-hat/jobs/senior-director-global-learning-services-sales-and-delivery-gls-training",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Red Hat",
+   "title": "Senior Director, Global Learning Services Sales and Delivery (GLS, Training)",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/red-hat/jobs/senior-director-global-learning-services-sales-and-delivery-gls-training?utm_source=api",
+   "posted": 1798187729000,
+   "tags": [
+    "Director-of-Training-Services",
+    "Learning-Services-Manager",
+    "Sales-Training-Director",
+    "Global-Services-Director",
+    "Education-Services-Coordinator"
+   ],
+   "desc": "The Red Hat Services team is looking for a Senior Director in the Global Learning Services (GLS) organization.",
+   "salary": "USD367020–624170"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/spreedly/jobs/staff-architect",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Spreedly",
+   "title": "Staff Architect",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/spreedly/jobs/staff-architect?utm_source=api",
+   "posted": 1798187729000,
+   "tags": [
+    "Software-Architect",
+    "Software-Engineer",
+    "Principal-Engineer",
+    "System-Architect",
+    "Full Time"
+   ],
+   "desc": "About Us: Spreedly is the Intelligent Payments Platform for businesses that want to own their payments strategy.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/solenis/jobs/technician-8161325300",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Solenis",
+   "title": "Technician",
+   "loc": "China",
+   "url": "https://himalayas.app/companies/solenis/jobs/technician-8161325300?utm_source=api",
+   "posted": 1798187709000,
+   "tags": [
+    "Technical-Sales-Specialist",
+    "Sales-Engineer",
+    "Product-Demonstrator",
+    "Field-Service-Technician",
+    "Full Time"
+   ],
+   "desc": "Provides pre-sales technical expertise to the sales team and customers during the sales process | Provides technical input into bid proposals, projects and technical documents within the sales process and identifies additional sales opportunities with existing customers | Installs and demonstrates the organization's products at customer sites | Collaborates with sales teams to develop and recommen",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/digitalagentur1-gmbh/jobs/datev-berater-datev-support-m-w-d-100-homeoffice-deutschlandweit-in-tei-1113476614",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Digitalagentur1 GmbH",
+   "title": "DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschlandweit in Tei",
+   "loc": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+   "url": "https://himalayas.app/companies/digitalagentur1-gmbh/jobs/datev-berater-datev-support-m-w-d-100-homeoffice-deutschlandweit-in-tei-1113476614?utm_source=api",
+   "posted": 1798187686000,
+   "tags": [
+    "DATEV-Beratung",
+    "DATEV-Support",
+    "Accounting-Software-Support",
+    "Financial-Software-Consultant",
+    "Payroll-Software-Support-Specialist"
+   ],
+   "desc": "Du kennst DATEV aus dem Arbeitsalltag und erklärst gerne Dinge, bis sie wirklich sitzen?",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/archwell-health/jobs/finance-director-revenue-cycle-encounter-data-operations",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "ArchWell Health",
+   "title": "Finance - Director, Revenue Cycle & Encounter Data Operations",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/archwell-health/jobs/finance-director-revenue-cycle-encounter-data-operations?utm_source=api",
+   "posted": 1798187648000,
+   "tags": [
+    "Revenue-Cycle-Director",
+    "Healthcare-Revenue-Cycle-Director",
+    "Encounters-Operations-Director",
+    "Director-of-Finance",
+    "Full Time"
+   ],
+   "desc": "Director, Revenue Cycle & Encounter Data Operations – Job Description ArchWell Health is a new, innovative healthcare provider devoted to improving the lives of our senior members.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/funding-societies/jobs/senior-data-scientist-credit-risk",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Funding Societies",
+   "title": "(Senior) Data Scientist - Credit Risk",
+   "loc": "Vietnam",
+   "url": "https://himalayas.app/companies/funding-societies/jobs/senior-data-scientist-credit-risk?utm_source=api",
+   "posted": 1798187642000,
+   "tags": [
+    "Data-Scientist",
+    "Data-Scientist-Credit-Risk",
+    "Machine-Learning-Scientist",
+    "Full Time"
+   ],
+   "desc": "Funding Societies | Modalku is the largest SME digital finance platform in Southeast Asia.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/brisby-media/jobs/script-editor-for-youtube-channels",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Brisby Media",
+   "title": "Script Editor for YouTube Channels",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/brisby-media/jobs/script-editor-for-youtube-channels?utm_source=api",
+   "posted": 1798187605000,
+   "tags": [
+    "Script-Editor",
+    "Video-Scriptwriter",
+    "Content-Editor",
+    "Copywriter",
+    "Full Time"
+   ],
+   "desc": "About us We run three YouTube channels: • List25 (youtube.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/beautyhealth/jobs/corporate-account-director-new-business",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "BeautyHealth",
+   "title": "Corporate Account Director - New Business",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/beautyhealth/jobs/corporate-account-director-new-business?utm_source=api",
+   "posted": 1798187588000,
+   "tags": [
+    "Corporate-Account-Director",
+    "Account-Director",
+    "Sales-Director",
+    "B2B-Sales-Director",
+    "Capital-Equipment-Sales-Manager"
+   ],
+   "desc": "About Us Hydrafacial is a global category-creating company focused on bringing innovative products to market and delivering beauty health experiences by reinventing our consumer’s relationship with their skin, their bodies and their self-confidence.",
+   "salary": "USD150000–180000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/centro-team/jobs/creator-community-manager-9800518979",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Centro.team",
+   "title": "Creator Community Manager",
+   "loc": "Spain",
+   "url": "https://himalayas.app/companies/centro-team/jobs/creator-community-manager-9800518979?utm_source=api",
+   "posted": 1798187581000,
+   "tags": [
+    "Community-Manager",
+    "Social-Media-Manager",
+    "Community-Operations",
+    "Full Time"
+   ],
+   "desc": "We are looking for an experienced Creator Community Manager on behalf of one of our partners — an international wishlist platform working with independent creators and creator agencies across multiple markets.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/yaqeen-institute/jobs/senior-graphic-designer",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Yaqeen Institute",
+   "title": "Senior Graphic Designer",
+   "loc": "Malaysia",
+   "url": "https://himalayas.app/companies/yaqeen-institute/jobs/senior-graphic-designer?utm_source=api",
+   "posted": 1798187464000,
+   "tags": [
+    "Graphic-Designer",
+    "Visual-Designer",
+    "Brand-Designer",
+    "Art-Director",
+    "Full Time"
+   ],
+   "desc": "About Yaqeen Institute Yaqeen is a nonprofit on a mission to pioneer Islamic research in creative, cutting-edge formats tailored to meet people where they are.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/amgen/jobs/sr-biopharmaceutical-rep-combo-lanzhou",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Amgen",
+   "title": "Sr Biopharmaceutical Rep-Combo-Lanzhou",
+   "loc": "China",
+   "url": "https://himalayas.app/companies/amgen/jobs/sr-biopharmaceutical-rep-combo-lanzhou?utm_source=api",
+   "posted": 1798187433000,
+   "tags": [
+    "Pharmaceutical-Sales-Representative",
+    "Medical-Science-Liaison",
+    "Pharmaceutical-Representative",
+    "Full Time"
+   ],
+   "desc": "Career Category Sales Job Description • 高级生物医药代表/生物医药代表 • undefined • undefined 基本要求 • 具有医学、药学或相关专业大学专科及以上学历； • 掌握所推广药品的药理毒理、功能主治或适应症、联合用药、不良反应、禁忌症和注意事项等知识； • 经公司培训并考核合格； • 不得存在法律法规禁止从事医药代表工作的情形。 1.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/banco-covalto/jobs/ejecutivo-de-negocios-monterrey",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Banco Covalto",
+   "title": "Ejecutivo de Negocios - Monterrey",
+   "loc": "Mexico",
+   "url": "https://himalayas.app/companies/banco-covalto/jobs/ejecutivo-de-negocios-monterrey?utm_source=api",
+   "posted": 1798187423000,
+   "tags": [
+    "Gerente-De-Negocios",
+    "Ejecutivo-De-Ventas",
+    "Ejecutivo-De-Cuenta-PyME",
+    "Ejecutivo-De-Banca-PyME",
+    "Full Time"
+   ],
+   "desc": "¡ÚNETE A COVALTO | EL BANCO DEL FUTURO, HOY! 🚀 En Covalto, somos una plataforma líder en banca digital y servicios financieros para PyMEs en México, impulsando el crecimiento empresarial con tecnología de vanguardia y soluciones innovadoras.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/newfire-global-partners/jobs/lead-back-end-engineer-python",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Newfire Global Partners",
+   "title": "Lead Back-End Engineer (Python)",
+   "loc": "Croatia",
+   "url": "https://himalayas.app/companies/newfire-global-partners/jobs/lead-back-end-engineer-python?utm_source=api",
+   "posted": 1798187423000,
+   "tags": [
+    "Backend-Engineer",
+    "Software-Engineer",
+    "Full Time"
+   ],
+   "desc": "Newfire Global Partners is a leading technology firm that specializes in building transformative software solutions for some of the world’s most innovative companies.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/cardinal-health/jobs/manager-sales-operations-planning-execution-gmpd",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Cardinal Health",
+   "title": "Manager – Sales & Operations Planning/Execution – GMPD",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/cardinal-health/jobs/manager-sales-operations-planning-execution-gmpd?utm_source=api",
+   "posted": 1798187396000,
+   "tags": [
+    "Sales-and-Operations-Planning-(S&OP)",
+    "Supply-Chain-Manager",
+    "Supply-Chain-Planning-Manager",
+    "Planning-Manager",
+    "Full Time"
+   ],
+   "desc": "Job Summary As the S&OP/E Manager you will have a transformative opportunity to build and shape a high-performing organization comprised of S&OP/E and supply chain process subject matter experts.",
+   "salary": "USD89000–127200"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/solventum/jobs/field-reimbursement-manager",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Solventum",
+   "title": "Field Reimbursement Manager",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/solventum/jobs/field-reimbursement-manager?utm_source=api",
+   "posted": 1798187380000,
+   "tags": [
+    "Reimbursement-Manager",
+    "Market-Access-Manager",
+    "Health-Economics-Manager",
+    "Healthcare-Policy-Management",
+    "Full Time"
+   ],
+   "desc": "At Solventum, we improve lives by helping healthcare professionals do their best work.",
+   "salary": "USD220000–260000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/lumen-technologies/jobs/design-engineer",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Lumen Technologies",
+   "title": "Design Engineer",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/lumen-technologies/jobs/design-engineer?utm_source=api",
+   "posted": 1798187302000,
+   "tags": [
+    "Design-Engineer",
+    "Solutions-Engineer",
+    "Pre-Sales-Engineer",
+    "Sales-Engineer",
+    "Technical-Consultant"
+   ],
+   "desc": "Lumen is the trusted network for the AI‑powered world, connecting people, data, and applications through our expansive fiber network and connected ecosystem.",
+   "salary": "USD77852–114191"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/lbca-lee-brock-camargo-advogados/jobs/analista-bacharel-em-direito-direito-do-consumidor",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "LBCA - Lee, Brock, Camargo Advogados",
+   "title": "Analista – Bacharel em Direito | Direito do Consumidor",
+   "loc": "Brazil",
+   "url": "https://himalayas.app/companies/lbca-lee-brock-camargo-advogados/jobs/analista-bacharel-em-direito-direito-do-consumidor?utm_source=api",
+   "posted": 1798187263000,
+   "tags": [
+    "Legal-Analyst",
+    "Analista-De-Direito-Do-Consumidor",
+    "Advogado",
+    "Advogada-De-Direito-Do-Consumidor",
+    "Analista-De-Contencioso-Cível"
+   ],
+   "desc": "A LBCA é um escritório full service, formado por profissionais com atuação multidisciplinar, presente nas mais diversas áreas de atividade jurídica empresarial no Brasil.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/makersite/jobs/senior-product-engineer-m-f-x",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Makersite",
+   "title": "Senior Product Engineer (m/f/x)",
+   "loc": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, United Kingdom",
+   "url": "https://himalayas.app/companies/makersite/jobs/senior-product-engineer-m-f-x?utm_source=api",
+   "posted": 1798187263000,
+   "tags": [
+    "Product-Engineer",
+    "Software-Engineer",
+    "Full-Stack-Engineer",
+    "Technical-Product-Manager",
+    "Full Time"
+   ],
+   "desc": "Senior Product Engineer (m/f/x) Location: EU/UK (Remote) EUR 70,000 – EUR 100,000 Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration.",
+   "salary": "EUR70000–100000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mayo-clinic/jobs/intern-undergraduate",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Mayo Clinic",
+   "title": "Intern-Undergraduate",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/mayo-clinic/jobs/intern-undergraduate?utm_source=api",
+   "posted": 1798187182000,
+   "tags": [
+    "Educational-Technology-Intern",
+    "Undergraduate-Intern",
+    "Technical-Support",
+    "Customer-Service",
+    "Intern"
+   ],
+   "desc": "Why Mayo Clinic Mayo Clinic is top-ranked in more specialties than any other care provider according to U.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/usa-today/jobs/national-account-manager-home-services",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "USA TODAY",
+   "title": "National Account Manager – Home Services",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/usa-today/jobs/national-account-manager-home-services?utm_source=api",
+   "posted": 1798187061000,
+   "tags": [
+    "National-Account-Manager",
+    "Account-Manager",
+    "Outside-Sales",
+    "Full Time"
+   ],
+   "desc": "National Account Manager – Home Services At LocaliQ (part of Gannett | USA TODAY Network), we help Home Services businesses grow through innovative, data-driven marketing solutions, local market expertise, and strategic partnerships.",
+   "salary": "USD60000–65000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/penn-state-university/jobs/proposal-and-award-generalist-post-award-liberal-arts-award-hub",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Penn State University",
+   "title": "Proposal and Award Generalist (Post-Award), Liberal Arts Award Hub",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/penn-state-university/jobs/proposal-and-award-generalist-post-award-liberal-arts-award-hub?utm_source=api",
+   "posted": 1798186993000,
+   "tags": [
+    "Proposal-and-Award-Generalist",
+    "Research-Administrator",
+    "Grants-Administrator",
+    "Sponsored-Programs-Administration",
+    "Grant-Administrator"
+   ],
+   "desc": "APPLICATION INSTRUCTIONS: • CURRENT PENN STATE EMPLOYEE (faculty, staff, technical service, or student), please login to Workday to complete the internal application process.",
+   "salary": "USD54060–78444"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/vibrant-emotional-health/jobs/director-tribal-network-integration-engagement",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Vibrant Emotional Health",
+   "title": "Director, Tribal Network Integration & Engagement",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/vibrant-emotional-health/jobs/director-tribal-network-integration-engagement?utm_source=api",
+   "posted": 1798186965000,
+   "tags": [
+    "Director-Tribal-Network-Integration",
+    "Behavioral-Health-Director",
+    "Public-Health-Program-Director",
+    "Federal-Program-Director",
+    "Network-Integration-Director"
+   ],
+   "desc": "Position Title: Director, Tribal Network Integration & Engagement (988) Department: 988 Network Engagement Reports to: AVP, 988 Network Engagement Location: Remote Schedule: Full-time, 9am - 5pm EST Travel: ≥25% Pay Range: $66,400 - $111,900 Formerly the Mental Health Association of New York City (MHA-NYC), Vibrant Emotional Health’s groundbreaking solutions have delivered high-quality services an",
+   "salary": "USD66400–111900"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/republic-services/jobs/area-accountant-9850706260",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Republic Services",
+   "title": "Area Accountant",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/republic-services/jobs/area-accountant-9850706260?utm_source=api",
+   "posted": 1798186936000,
+   "tags": [
+    "Area-Accountant",
+    "Accountant",
+    "Financial-Accountant",
+    "Accounting-Manager",
+    "Full Time"
+   ],
+   "desc": "POSITION SUMMARY: With general direction, utilizing an understanding of accounting principles, the Area Accountant performs accounting activities to record, analyze and monitor financial information.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/alcor/jobs/lawyer",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Alcor",
+   "title": "Lawyer",
+   "loc": "Ukraine",
+   "url": "https://himalayas.app/companies/alcor/jobs/lawyer?utm_source=api",
+   "posted": 1798186936000,
+   "tags": [
+    "Attorney",
+    "Corporate-Lawyer",
+    "Commercial-Lawyer",
+    "Intellectual-Property-Attorney",
+    "Privacy-Lawyer"
+   ],
+   "desc": "ALCOR is a growing tech company that offers an all-in-one solution for tech product companies to build their R&D centers from 0 to 100 developers in LATAM and Eastern Europe.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/alliant-insurance-services-inc/jobs/employee-benefits-project-manager-strategic-capabilities",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Alliant Insurance Services, Inc.",
+   "title": "Employee Benefits Project Manager - Strategic Capabilities",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/alliant-insurance-services-inc/jobs/employee-benefits-project-manager-strategic-capabilities?utm_source=api",
+   "posted": 1798186846000,
+   "tags": [
+    "Project-Manager",
+    "Program-Manager",
+    "Employee-Benefits-Manager",
+    "Full Time"
+   ],
+   "desc": "SUMMARY Responsible for overseeing overall project pipeline, coordinating activities and reporting on success metrics for the National Employee Benefits group.",
+   "salary": "USD120000–130000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/humana/jobs/medical-director-acute-rehab-4909453296",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Humana",
+   "title": "Medical Director - Acute Rehab",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/humana/jobs/medical-director-acute-rehab-4909453296?utm_source=api",
+   "posted": 1798186845000,
+   "tags": [
+    "Medical-Director",
+    "Medical-Director-Utilization-Management",
+    "Medical-Director-Acute-Rehabilitation",
+    "Full Time"
+   ],
+   "desc": "Become a part of our caring community The Medical Director uses their medical background, experience, and judgement to determine whether to authorize requested services, requested level of care, and requested site of service.",
+   "salary": "USD223800–313100"
+  },
+  {
+   "id": "gh:samsara-8382746",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Senior Sales Engineer, France",
+   "loc": "Remote - France",
+   "url": "https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746",
+   "posted": 1798186748000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:robinhood-8512420",
+   "src": "greenhouse",
+   "srcLabel": "Robinhood",
+   "company": "Robinhood",
+   "title": "Markets & Risk Operations Specialist",
+   "loc": "Singapore",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8512420?t=gh_src=&gh_jid=8512420",
+   "posted": 1798185723000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/brand-intern-thatgamecompany/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Brand Intern",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/brand-intern-thatgamecompany/",
+   "posted": 1798176230000,
+   "tags": [],
+   "desc": "Job Description： Brand Strategy Support Assist in collecting and organizing market data and competitor information, and support the team in setting brand goals and evaluating the effectiveness of marketing campaigns. Localized Content Research Help research player preferences and regional cultures, sort out core selling points, and support the localization and optimization of brand communication c",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/product-support-engineer-tulip/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Product Support Engineer",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/product-support-engineer-tulip/",
+   "posted": 1798176227000,
+   "tags": [],
+   "desc": "This role is located in Japan We are a remote work environment for 2026 with future plans to open up an office in 2027. Candidates must possess a valid Japanese work visa at the time of application. We are unable to provide visa sponsorship for this position. Tulip, the leader in frontline operations, is",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/referral-patient-care-coordinator-talkiatry/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Referral, Patient Care Coordinator",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/referral-patient-care-coordinator-talkiatry/",
+   "posted": 1798176225000,
+   "tags": [],
+   "desc": "As a Referral PCC, you will be the first point of contact for patients referred to Talkiatry by our trusted network of partners, and you ll also manage the outbound side of referrals coordinating when Talkiatry patients need to be referred out to partner organizations for services outside our scope of care. This is a",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/staff-software-engineer-financial-platform-issuing-square/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Staff Software Engineer, Financial Platform Issuing",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/staff-software-engineer-financial-platform-issuing-square/",
+   "posted": 1798176222000,
+   "tags": [],
+   "desc": "It all started with an idea at Block in 2013. Initially built to take the pain out of peer-to-peer payments, Cash App has gone from a simple product with a single purpose to a dynamic ecosystem, developing unique financial products, including Afterpay/Clearpay, to provide a better way to send, spend, invest, borrow and save to",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/customer-success-manager-okendo/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Customer Success Manager",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/customer-success-manager-okendo/",
+   "posted": 1798176220000,
+   "tags": [],
+   "desc": "About Okendo We believe happy customers make the best marketers. That’s why we built Okendo – the customer marketing platform that creates stronger connections between consumers and the brands they love. Using Okendo, Shopify brands can grow faster and more efficiently by cultivating brand advocacy and maximizing lifetime value. Our unified platform and unique suite",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/expert-finance-patronus-ai/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "Expert",
+   "title": "Finance",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/expert-finance-patronus-ai/",
+   "posted": 1798176217000,
+   "tags": [],
+   "desc": "About Patronus AI Patronus AI is a frontier lab developing simulation research and infrastructure to accelerate progress toward human-aligned AGI. We are on a mission to simulate all of the world’s intelligence. We are the team behind some of the earliest and most influential research in AI evaluation like FinanceBench, Lynx, SimpleSafetyTests, CopyrightCatcher, Humanity’s Last",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/growth-marketing-manager-olo-network-olo/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Growth Marketing Manager, Olo Network",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/growth-marketing-manager-olo-network-olo/",
+   "posted": 1798176215000,
+   "tags": [],
+   "desc": "Olo is hiring a full-funnel growth marketer to scale the consumer side of the Olo Network that connects guests directly to the restaurant brands they love. You’ll report to the Director of Growth and be one of the first dedicated growth hires behind the Olo App and the guest experiences we re building for the future",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/billing-specialist-ophelia/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Billing Specialist",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/billing-specialist-ophelia/",
+   "posted": 1798176212000,
+   "tags": [],
+   "desc": "Are you looking for a role in a company that s solving one of the greatest challenges of our lifetime? Ophelia helps people end their opioid use and restore their quality of life with respect for their time and dignity. Our mission is to make evidence-based treatments for opioid use disorder (OUD) accessible to everyone and",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/field-marketing-manager-sled-tanium/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Field Marketing Manager, SLED",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/field-marketing-manager-sled-tanium/",
+   "posted": 1798176210000,
+   "tags": [],
+   "desc": "The Basics The Field Marketing Manager, SLED, owns regional field marketing for our U.S. State, Local and Education (SLED) business, translating corporate strategy and sales priorities into event programs. You will partner directly with SLED sales and manage the full lifecycle of regional events. This is a hands-on role for a proactive marketer who understands",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/temporary-employee-experience-specialist-6-month-babylist/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Temporary Employee Experience Specialist (6-Month)",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/temporary-employee-experience-specialist-6-month-babylist/",
+   "posted": 1798176207000,
+   "tags": [],
+   "desc": "What the Role Is This is a 6-month temporary role covering a maternity leave on our People team. Babylist is remote-first, so the events and programs that bring people together carry a lot of weight. The Employee Experience Specialist builds them, from a new hire’s first week to the company offsite. The first weeks at",
+   "salary": ""
+  },
+  {
+   "id": "nodesk:https://nodesk.co/remote-jobs/socradar-threat-researcher/",
+   "src": "nodesk",
+   "srcLabel": "NoDesk",
+   "company": "",
+   "title": "Threat Researcher at SOCRadar",
+   "loc": "Remote",
+   "url": "https://nodesk.co/remote-jobs/socradar-threat-researcher/",
+   "posted": 1798174826000,
+   "tags": [],
+   "desc": "Build a great career with Socradar SOCRadar is poised for continued success with a relentless focus on innovation, global expansion, and feature-rich multifunctionality. Our mission is to empower organizations to stay ahead of evolving cyber threats. Enterprises around the world are increasingly selecting SOCRadar to achieve proactive security by understanding their attack surface and gaining auto",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8474444",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Specialist Seller, Enterprise Select (Route Planning)",
+   "loc": "Remote - CA; Remote - DC; Remote - FL; Remote - NYC; Remote - TX; Remote - US",
+   "url": "https://www.samsara.com/company/careers/roles/8474444?gh_jid=8474444",
+   "posted": 1798174800000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "nodesk:https://nodesk.co/remote-jobs/crowdstrike-crowdstrike-platform-resident-consultant-remote-mex/",
+   "src": "nodesk",
+   "srcLabel": "NoDesk",
+   "company": "",
+   "title": "CrowdStrike Platform Resident Consultant (Remote, MEX) at CrowdStrike",
+   "loc": "Remote",
+   "url": "https://nodesk.co/remote-jobs/crowdstrike-crowdstrike-platform-resident-consultant-remote-mex/",
+   "posted": 1798167623000,
+   "tags": [],
+   "desc": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growi",
+   "salary": ""
+  },
+  {
+   "id": "nodesk:https://nodesk.co/remote-jobs/crowdstrike-platform-professional-services-consultant-ng-siem-remote/",
+   "src": "nodesk",
+   "srcLabel": "NoDesk",
+   "company": "",
+   "title": "Platform Professional Services Consultant - NG SIEM (Remote) at CrowdStrike",
+   "loc": "Remote",
+   "url": "https://nodesk.co/remote-jobs/crowdstrike-platform-professional-services-consultant-ng-siem-remote/",
+   "posted": 1798165821000,
+   "tags": [],
+   "desc": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growi",
+   "salary": ""
+  },
+  {
+   "id": "nodesk:https://nodesk.co/remote-jobs/crowdstrike-corporate-account-manager-remote-nzd/",
+   "src": "nodesk",
+   "srcLabel": "NoDesk",
+   "company": "",
+   "title": "Corporate Account Manager (Remote, NZD) at CrowdStrike",
+   "loc": "Remote",
+   "url": "https://nodesk.co/remote-jobs/crowdstrike-corporate-account-manager-remote-nzd/",
+   "posted": 1798164023000,
+   "tags": [],
+   "desc": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growi",
+   "salary": ""
+  },
+  {
+   "id": "nodesk:https://nodesk.co/remote-jobs/current-associate-director-brand-campaign-strategy-temp-to-perm/",
+   "src": "nodesk",
+   "srcLabel": "NoDesk",
+   "company": "",
+   "title": "Associate Director, Brand amp; Campaign Strategy (Temp to Perm) at Current",
+   "loc": "Remote",
+   "url": "https://nodesk.co/remote-jobs/current-associate-director-brand-campaign-strategy-temp-to-perm/",
+   "posted": 1798162285000,
+   "tags": [],
+   "desc": "ABOUT THE ROLE Current is looking for an Associate Director of Brand Campaign Strategy to lead integrated brand and marketing strategies across our client portfolio. You'll connect business objectives, audience insights, brand positioning, and creative thinking to develop impactful campaigns across digital, social, content, and paid media. We're looking for a curious, entrepreneurial, and hands-on",
+   "salary": ""
+  },
+  {
+   "id": "nodesk:https://nodesk.co/remote-jobs/gitlab-engineering-product-enablement-partner/",
+   "src": "nodesk",
+   "srcLabel": "NoDesk",
+   "company": "",
+   "title": "Engineering amp; Product Enablement Partner at GitLab",
+   "loc": "Remote",
+   "url": "https://nodesk.co/remote-jobs/gitlab-engineering-product-enablement-partner/",
+   "posted": 1798160422000,
+   "tags": [],
+   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
+   "salary": ""
+  },
+  {
+   "id": "nodesk:https://nodesk.co/remote-jobs/gitlab-staff-backend-engineer-go-async/",
+   "src": "nodesk",
+   "srcLabel": "NoDesk",
+   "company": "",
+   "title": "Staff Backend Engineer (Go), Async at GitLab",
+   "loc": "Remote",
+   "url": "https://nodesk.co/remote-jobs/gitlab-staff-backend-engineer-go-async/",
+   "posted": 1798158621000,
+   "tags": [],
+   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
+   "salary": ""
+  },
+  {
+   "id": "nodesk:https://nodesk.co/remote-jobs/starburst-partner-alliances-manager/",
+   "src": "nodesk",
+   "srcLabel": "NoDesk",
+   "company": "",
+   "title": "Partner amp; Alliances Manager at Starburst",
+   "loc": "Remote",
+   "url": "https://nodesk.co/remote-jobs/starburst-partner-alliances-manager/",
+   "posted": 1798156822000,
+   "tags": [],
+   "desc": "About Starburst Starburst delivers enterprise intelligence at scale by giving organizations secure, governed access to all their data, wherever it lives. Built for distributed data environments, Starburst helps enterprises power AI and analytics without the cost and complexity of traditional data consolidation. With open standards including Trino and Apache Iceberg, Starburst enables trusted acces",
+   "salary": ""
+  },
+  {
+   "id": "gh:pinterest-8510441",
+   "src": "greenhouse",
+   "srcLabel": "Pinterest",
+   "company": "Pinterest",
+   "title": "Client Account Manager, Mid-Market, Germany",
+   "loc": "Dublin, IE",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510441",
+   "posted": 1798147709000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:pinterest-8510419",
+   "src": "greenhouse",
+   "srcLabel": "Pinterest",
+   "company": "Pinterest",
+   "title": "Client Partner, Mid-Market, Germany",
+   "loc": "Dubin, IE",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510419",
+   "posted": 1798147674000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:pinterest-8510445",
+   "src": "greenhouse",
+   "srcLabel": "Pinterest",
+   "company": "Pinterest",
+   "title": "Client Partner, Mid-Marker, Germany",
+   "loc": "Dublin, IE",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510445",
+   "posted": 1798147621000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:pinterest-8510435",
+   "src": "greenhouse",
+   "srcLabel": "Pinterest",
+   "company": "Pinterest",
+   "title": "Client Partner, Mid-Market Germany",
+   "loc": "Dublin, IE",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510435",
+   "posted": 1798147552000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:pinterest-8510413",
+   "src": "greenhouse",
+   "srcLabel": "Pinterest",
+   "company": "Pinterest",
+   "title": "Sr. Client Account Manager, Mid-Market",
+   "loc": "Chicago, IL, US",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510413",
+   "posted": 1798144467000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:brex-8999765002",
+   "src": "greenhouse",
+   "srcLabel": "Brex",
+   "company": "Brex",
+   "title": "Senior Product Marketing Manager",
+   "loc": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8999765002?gh_jid=8999765002",
+   "posted": 1798142507000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:coinbase-8374607",
+   "src": "greenhouse",
+   "srcLabel": "Coinbase",
+   "company": "Coinbase",
+   "title": "Senior Product Manager, Simple Trading",
+   "loc": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8374607?gh_jid=8374607",
+   "posted": 1798141634000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:pinterest-8510407",
+   "src": "greenhouse",
+   "srcLabel": "Pinterest",
+   "company": "Pinterest",
+   "title": "Sr. Client Partner, Mid-Market, Germany",
+   "loc": "Dublin, IE",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510407",
+   "posted": 1798140144000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:anthropic-5518785008",
+   "src": "greenhouse",
+   "srcLabel": "Anthropic",
+   "company": "Anthropic",
+   "title": "Head of Strategy & Operations, Hiring Programs",
+   "loc": "New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518785008",
+   "posted": 1798139695000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:anthropic-5228463008",
+   "src": "greenhouse",
+   "srcLabel": "Anthropic",
+   "company": "Anthropic",
+   "title": "Support Engineer",
+   "loc": "San Francisco, CA | New York City, NY | Seattle, WA",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5228463008",
+   "posted": 1798137777000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:gitlab-8997945002",
+   "src": "greenhouse",
+   "srcLabel": "GitLab",
+   "company": "GitLab",
+   "title": "Solutions Architect (SMB)",
+   "loc": "Remote, United States",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8997945002",
+   "posted": 1798136965000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:brex-8999727002",
+   "src": "greenhouse",
+   "srcLabel": "Brex",
+   "company": "Brex",
+   "title": "Senior Manager, Enterprise Customer Success",
+   "loc": "Vancouver, British Columbia, Canada",
+   "url": "https://www.brex.com/careers/8999727002?gh_jid=8999727002",
+   "posted": 1798135784000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:brex-8999726002",
+   "src": "greenhouse",
+   "srcLabel": "Brex",
+   "company": "Brex",
+   "title": "Senior Manager, Enterprise Customer Success",
+   "loc": "Seattle, Washington, United States",
+   "url": "https://www.brex.com/careers/8999726002?gh_jid=8999726002",
+   "posted": 1798135773000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:brex-8999725002",
+   "src": "greenhouse",
+   "srcLabel": "Brex",
+   "company": "Brex",
+   "title": "Senior Manager, Enterprise Customer Success",
+   "loc": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8999725002?gh_jid=8999725002",
+   "posted": 1798135762000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:brex-8999721002",
+   "src": "greenhouse",
+   "srcLabel": "Brex",
+   "company": "Brex",
+   "title": "Senior Manager, Enterprise Customer Success",
+   "loc": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8999721002?gh_jid=8999721002",
+   "posted": 1798135752000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:gitlab-8997893002",
+   "src": "greenhouse",
+   "srcLabel": "GitLab",
+   "company": "GitLab",
+   "title": "Senior Solutions Architect (West)",
+   "loc": "Remote, United States",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8997893002",
+   "posted": 1798135689000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:databricks-8841962002",
+   "src": "greenhouse",
+   "srcLabel": "Databricks",
+   "company": "Databricks",
+   "title": "Staff Security Engineer, Enterprise Security",
+   "loc": "Remote - California; United States",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8841962002",
+   "posted": 1798134742000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:databricks-8612865002",
+   "src": "greenhouse",
+   "srcLabel": "Databricks",
+   "company": "Databricks",
+   "title": "Sr. Staff Security Software Engineer - Agentic Security Engineering",
+   "loc": "Remote - California",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002",
+   "posted": 1798134739000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:gitlab-8995480002",
+   "src": "greenhouse",
+   "srcLabel": "GitLab",
+   "company": "GitLab",
+   "title": "Solutions Architect - Financial Services",
+   "loc": "Remote, United States",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995480002",
+   "posted": 1798132627000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:elastic-8226083",
+   "src": "greenhouse",
+   "srcLabel": "Elastic",
+   "company": "Elastic",
+   "title": "Senior Partner Solutions Architect",
+   "loc": "Bangalore, India",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8226083&gh_jid=8226083",
+   "posted": 1798131764000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:pinterest-8510405",
+   "src": "greenhouse",
+   "srcLabel": "Pinterest",
+   "company": "Pinterest",
+   "title": "Sr. Client Account Manager, Mid-Market, Germany",
+   "loc": "Dublin, IE",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510405",
+   "posted": 1798131140000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:pinterest-8510433",
+   "src": "greenhouse",
+   "srcLabel": "Pinterest",
+   "company": "Pinterest",
+   "title": "Industry Manager, Mid-Market, Germany",
+   "loc": "Dublin, IE",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510433",
+   "posted": 1798131115000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:pinterest-8510417",
+   "src": "greenhouse",
+   "srcLabel": "Pinterest",
+   "company": "Pinterest",
+   "title": "Client Partner, Mid-Market France",
+   "loc": "Dublin, IE",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510417",
+   "posted": 1798129646000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:pinterest-8510439",
+   "src": "greenhouse",
+   "srcLabel": "Pinterest",
+   "company": "Pinterest",
+   "title": "Client Account Manager, Mid-Market France",
+   "loc": "Dublin, IE",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510439",
+   "posted": 1798129629000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:towerresearchcapital-8159995",
+   "src": "greenhouse",
+   "srcLabel": "Tower Research",
+   "company": "Tower Research",
+   "title": "Business Architect & Project Manager",
+   "loc": "New York",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8159995",
+   "posted": 1798126780000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-7865849",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Strategic Account Executive (German Speaking)",
+   "loc": "Remote - Spain",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/7865849",
+   "posted": 1798126497000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8028473",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Technical Support Engineer 2",
+   "loc": "Remote - India",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
+   "posted": 1798126490000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8064090",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Presales Engineer",
+   "loc": "Remote - United Kingdom",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8064090",
+   "posted": 1798126487000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8076981",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Strategic Account Excecutive",
+   "loc": "Remote - Mexico",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8076981",
+   "posted": 1798126472000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8125581",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "New Business Account Executive",
+   "loc": "Remote - Japan",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8125581",
+   "posted": 1798126463000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8114393",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Solution Engineer",
+   "loc": "Remote - Singapore",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8114393",
+   "posted": 1798126458000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8112239",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Sales Development Representative 2",
+   "loc": "Remote - Ireland",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8112239",
+   "posted": 1798126430000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8108771",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Software Engineer (DevOps Observability)",
+   "loc": "Remote - Ireland",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8108771",
+   "posted": 1798126423000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8258593",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Staff Machine Learning Engineer (L4)",
+   "loc": "Remote - India",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
+   "posted": 1798126417000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8258589",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Staff Machine Learning Engineer",
+   "loc": "Remote - Ontario, Canada (DNU)",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8258589",
+   "posted": 1798126407000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8258587",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Machine Learning Engineer (L3)",
+   "loc": "Remote - India",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
+   "posted": 1798126397000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8261245",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Billing Operations Analyst 1",
+   "loc": "Remote - Mexico",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8261245",
+   "posted": 1798126394000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8240288",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Staff Software Engineer (L4)",
+   "loc": "Remote - Ireland",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8240288",
+   "posted": 1798126376000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8267928",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Principal Presales Engineer, Product Specialist",
+   "loc": "Remote - Brazil",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8267928",
+   "posted": 1798126368000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8256912",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Senior Internal Auditor",
+   "loc": "Remote - Canada",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8256912",
+   "posted": 1798126325000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8258581",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Staff Machine Learning Engineer",
+   "loc": "Remote - Ontario, Canada (DNU)",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8258581",
+   "posted": 1798126301000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8330326",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Strategic Account Executive",
+   "loc": "Remote - Australia",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8330326",
+   "posted": 1798126204000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8414242",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Technical Support Engineer 2",
+   "loc": "Remote - India",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
+   "posted": 1798126167000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8405815",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Strategic Account Executive 3 (Central EMEA)",
+   "loc": "Remote - UK, Spain, Ireland",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8405815",
+   "posted": 1798126157000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:twilio-8405801",
+   "src": "greenhouse",
+   "srcLabel": "Twilio",
+   "company": "Twilio",
+   "title": "Presales Architect",
+   "loc": "Remote - Singapore",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
+   "posted": 1798126145000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8384752",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Sr. Manager, Enterprise Customer Success - Select",
+   "loc": "Remote - AZ; Remote - FL; Remote - GA; Remote - PA; Remote - TX",
+   "url": "https://www.samsara.com/company/careers/roles/8384752?gh_jid=8384752",
+   "posted": 1798124512000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:gitlab-8999384002",
+   "src": "greenhouse",
+   "srcLabel": "GitLab",
+   "company": "GitLab",
+   "title": "Senior Revenue Analytics Analyst ",
+   "loc": "Remote, United States",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002",
+   "posted": 1798123739000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:elastic-8140318",
+   "src": "greenhouse",
+   "srcLabel": "Elastic",
+   "company": "Elastic",
+   "title": "Emerging Enterprise Account Executive, West",
+   "loc": "Washington, United States",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8140318&gh_jid=8140318",
+   "posted": 1798123458000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:elastic-8180497",
+   "src": "greenhouse",
+   "srcLabel": "Elastic",
+   "company": "Elastic",
+   "title": "Emerging Enterprise Account Executive, West",
+   "loc": "Colorado, United States",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8180497&gh_jid=8180497",
+   "posted": 1798123458000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:elastic-8191731",
+   "src": "greenhouse",
+   "srcLabel": "Elastic",
+   "company": "Elastic",
+   "title": "Emerging Enterprise Account Executive, West",
+   "loc": "California, United States",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8191731&gh_jid=8191731",
+   "posted": 1798123458000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:databricks-8974241002",
+   "src": "greenhouse",
+   "srcLabel": "Databricks",
+   "company": "Databricks",
+   "title": "Solutions Architect (Pre-sales) – Manufacturing & Automotive",
+   "loc": "Tokyo, Japan",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8974241002",
+   "posted": 1798121758000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:databricks-8999628002",
+   "src": "greenhouse",
+   "srcLabel": "Databricks",
+   "company": "Databricks",
+   "title": "Specialist Solutions Architect (Data Warehousing) ",
+   "loc": "Tokyo, Japan",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8999628002",
+   "posted": 1798121116000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:databricks-8578146002",
+   "src": "greenhouse",
+   "srcLabel": "Databricks",
+   "company": "Databricks",
+   "title": "デリバリーソリューションアーキテクト",
+   "loc": "Tokyo, Japan",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8578146002",
+   "posted": 1798120994000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:databricks-8583353002",
+   "src": "greenhouse",
+   "srcLabel": "Databricks",
+   "company": "Databricks",
+   "title": "Delivery Solutions Architect",
+   "loc": "Tokyo, Japan",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8583353002",
+   "posted": 1798120939000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:stripe-8499999",
+   "src": "greenhouse",
+   "srcLabel": "Stripe",
+   "company": "Stripe",
+   "title": "Operations Program Manager (Collections) ",
+   "loc": "San Francisco, NYC",
+   "url": "https://stripe.com/jobs/search?gh_jid=8499999",
+   "posted": 1798120719000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:stripe-8016504",
+   "src": "greenhouse",
+   "srcLabel": "Stripe",
+   "company": "Stripe",
+   "title": "GTM Recruiter (Fixed Term)",
+   "loc": "Chicago, Atlanta, US-Remote, Toro",
+   "url": "https://stripe.com/jobs/search?gh_jid=8016504",
+   "posted": 1798119879000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:imc-4988235101",
+   "src": "greenhouse",
+   "srcLabel": "IMC Trading",
+   "company": "IMC Trading",
+   "title": "Business Operations Transformation Project Lead",
+   "loc": "Amsterdam, Netherlands",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4988235101",
+   "posted": 1798119141000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "nodesk:https://nodesk.co/remote-jobs/hard-rock-digital-senior-manager-casino-crm/",
+   "src": "nodesk",
+   "srcLabel": "NoDesk",
+   "company": "",
+   "title": "Senior Manager - Casino CRM at Hard Rock Digital",
+   "loc": "Remote",
+   "url": "https://nodesk.co/remote-jobs/hard-rock-digital-senior-manager-casino-crm/",
+   "posted": 1798117222000,
+   "tags": [],
+   "desc": "What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team with a passion for learning, operating, and building new products and technologies for millions of consumers. We're customer-obsessed — we care about each customer interaction, experience, behavior, and",
+   "salary": ""
+  },
+  {
+   "id": "gh:stripe-8351504",
+   "src": "greenhouse",
+   "srcLabel": "Stripe",
+   "company": "Stripe",
+   "title": "Recruiting Scheduler",
+   "loc": "Chicago",
+   "url": "https://stripe.com/jobs/search?gh_jid=8351504",
+   "posted": 1798116427000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8433718",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Program Manager, Finance – Order-to-Cash Escalations",
+   "loc": "Remote - UK",
+   "url": "https://www.samsara.com/company/careers/roles/8433718?gh_jid=8433718",
+   "posted": 1798111859000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:elastic-8502498",
+   "src": "greenhouse",
+   "srcLabel": "Elastic",
+   "company": "Elastic",
+   "title": "Portfolio Analyst",
+   "loc": "Barcelona, Spain",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8502498&gh_jid=8502498",
+   "posted": 1798110439000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:gitlab-8998729002",
+   "src": "greenhouse",
+   "srcLabel": "GitLab",
+   "company": "GitLab",
+   "title": "New Business Account Executive - DACH",
+   "loc": "Remote, Germany",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8998729002",
+   "posted": 1798110223000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "nodesk:https://nodesk.co/remote-jobs/startupblink-sales-business-development-manager/",
+   "src": "nodesk",
+   "srcLabel": "NoDesk",
+   "company": "",
+   "title": "Sales amp; Business Development Manager at StartupBlink",
+   "loc": "Remote",
+   "url": "https://nodesk.co/remote-jobs/startupblink-sales-business-development-manager/",
+   "posted": 1798110043000,
+   "tags": [],
+   "desc": "About UsStartupBlink is a global startup ecosystem map and research center, trusted by hundreds of thousands of stakeholders and featured in thousands of publications worldwide. We help dozens of governments, Corporations, and leading international organizations accelerate the growth of their startup ecosystems. We're a small, motivated, fully remote team, with most members based in Europe, which ",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8353162",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Customer Success Account Manager, Digital - German",
+   "loc": "Remote - UK",
+   "url": "https://www.samsara.com/company/careers/roles/8353162?gh_jid=8353162",
+   "posted": 1798109100000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8353146",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Customer Success Account Manager, Mid-Market - German",
+   "loc": "Remote - UK",
+   "url": "https://www.samsara.com/company/careers/roles/8353146?gh_jid=8353146",
+   "posted": 1798109100000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:databricks-8998855002",
+   "src": "greenhouse",
+   "srcLabel": "Databricks",
+   "company": "Databricks",
+   "title": "Workday Integration Developer",
+   "loc": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
+   "posted": 1798108775000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8042387",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Staff Software Engineer, Cloud Platform ",
+   "loc": "Remote - London; Remote - UK",
+   "url": "https://www.samsara.com/company/careers/roles/8042387?gh_jid=8042387",
+   "posted": 1798108115000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8395114",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Core Account Executive - DACH",
+   "loc": "Remote - Germany",
+   "url": "https://www.samsara.com/company/careers/roles/8395114?gh_jid=8395114",
+   "posted": 1798107418000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8487570",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Counsel",
+   "loc": "London - UK2",
+   "url": "https://www.samsara.com/company/careers/roles/8487570?gh_jid=8487570",
+   "posted": 1798107375000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:elastic-8500531",
+   "src": "greenhouse",
+   "srcLabel": "Elastic",
+   "company": "Elastic",
+   "title": "Public Sector Account Executive",
+   "loc": "Italy",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8500531&gh_jid=8500531",
+   "posted": 1798106522000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8456052",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Sales Execution Lead",
+   "loc": "Remote - UK",
+   "url": "https://www.samsara.com/company/careers/roles/8456052?gh_jid=8456052",
+   "posted": 1798105500000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:gitlab-8993714002",
+   "src": "greenhouse",
+   "srcLabel": "GitLab",
+   "company": "GitLab",
+   "title": "Strategic Pursuits Account Executive, DACH",
+   "loc": "Remote, Germany",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993714002",
+   "posted": 1798104467000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:databricks-8928999002",
+   "src": "greenhouse",
+   "srcLabel": "Databricks",
+   "company": "Databricks",
+   "title": "Strategic Core Account Executive - Retail",
+   "loc": "North Rhine-Westphalia, Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8928999002",
+   "posted": 1798104167000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
   {
    "id": "gh:mongodb-8274059",
    "src": "greenhouse",
@@ -319,1150 +2666,19 @@
    "salary": ""
   },
   {
-   "id": "gh:samsara-8382746",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Senior Sales Engineer, France",
-   "loc": "Remote - France",
-   "url": "https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746",
-   "posted": 1798102134000,
-   "tags": [],
+   "id": "lv:zeta-06627b3f-1eac-4fca-9ca2-dc992e2fdcd5",
+   "src": "lever",
+   "srcLabel": "Zeta",
+   "company": "Zeta",
+   "title": "Senior Product Manager/ Lead Product Manager",
+   "loc": "Bangalore",
+   "url": "https://jobs.lever.co/zeta/06627b3f-1eac-4fca-9ca2-dc992e2fdcd5",
+   "posted": 1798099138854,
+   "tags": [
+    "Product Management",
+    "Full-time"
+   ],
    "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-sales-win-cold-email-lead-generation-clients",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Arkscale Ventures",
-   "title": "Remote B2B Sales: Win Cold Email Lead Generation Clients",
-   "loc": "Remote",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-sales-win-cold-email-lead-generation-clients?utm_source=api",
-   "posted": 1798101468000,
-   "tags": [
-    "B2B-Sales-Specialist",
-    "Lead-Generation-Specialist",
-    "Sales",
-    "Business-Development",
-    "Cold-Email-Outreach"
-   ],
-   "desc": "A cold email lead generation agency serving US B2B companies is looking for a remote salesperson to win new client accounts.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/arkscale-ventures/jobs/start-your-own-recruitment-desk-monthly-allowance-from-day-one-profit-share",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Arkscale Ventures",
-   "title": "Start your own recruitment desk: monthly allowance from day one + profit share",
-   "loc": "Remote",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/start-your-own-recruitment-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
-   "posted": 1798101449000,
-   "tags": [
-    "Full-Desk-Recruiter",
-    "Commission-Only-Recruiter",
-    "Recruitment-Consultant",
-    "Recruiter",
-    "Recruitment-Specialist"
-   ],
-   "desc": "You have won clients and made placements for someone else’s agency.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/snapscale/jobs/customer-service-representative-ph",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Snapscale",
-   "title": "Customer Service Representative - PH",
-   "loc": "Philippines",
-   "url": "https://himalayas.app/companies/snapscale/jobs/customer-service-representative-ph?utm_source=api",
-   "posted": 1798101434000,
-   "tags": [
-    "Customer-Service",
-    "Call-Center-Representative",
-    "Customer-Service-Business-Process-Specialist",
-    "Client-Services-Representative",
-    "Customer-Support-Representative"
-   ],
-   "desc": "Description Overview: Snapscale is seeking a Customer Service Representative to join our growing team.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/arkscale-ventures/jobs/your-own-outsourced-finance-desk-monthly-allowance-from-day-one-profit-share",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Arkscale Ventures",
-   "title": "Your own outsourced finance desk: monthly allowance from day one + profit share",
-   "loc": "Remote",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/your-own-outsourced-finance-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
-   "posted": 1798101430000,
-   "tags": [
-    "Outsourced-Finance",
-    "Virtual-Finance-Director",
-    "Outsourced-Accounting",
-    "Outsourced-CFO",
-    "Finance-Manager"
-   ],
-   "desc": "You have personally won your own bookkeeping, accounting or finance back office clients and delivered the work.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-spanish",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mercor",
-   "title": "Audiobook QA Specialist - Spanish",
-   "loc": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-   "url": "https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-spanish?utm_source=api",
-   "posted": 1798101429000,
-   "tags": [
-    "Audio-Quality-Assurance-Specialist",
-    "QA-Specialist",
-    "Language-Quality-Assurance-Specialist",
-    "Audio-review",
-    "Contractor"
-   ],
-   "desc": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-   "salary": "USD15–20"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-portuguese",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mercor",
-   "title": "Audiobook QA Specialist - Portuguese",
-   "loc": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-   "url": "https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-portuguese?utm_source=api",
-   "posted": 1798101429000,
-   "tags": [
-    "Audio-Quality-Assurance-Specialist",
-    "QA-Specialist",
-    "Language-Quality-Specialist",
-    "Contractor"
-   ],
-   "desc": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-   "salary": "USD15–20"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-italian",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mercor",
-   "title": "Audiobook QA Specialist - Italian",
-   "loc": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-   "url": "https://himalayas.app/companies/mercor/jobs/audiobook-qa-specialist-italian?utm_source=api",
-   "posted": 1798101428000,
-   "tags": [
-    "Audio-Quality-Assurance-Specialist",
-    "QA-Specialist",
-    "Italian-Language-Quality-Assurance-Specialist",
-    "Proofreader",
-    "Contractor"
-   ],
-   "desc": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-   "salary": "USD15–20"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Arkscale Ventures",
-   "title": "Launch your own AI product: monthly allowance from day one + profit share",
-   "loc": "Remote",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api",
-   "posted": 1798101411000,
-   "tags": [
-    "AI-Product-Developer",
-    "AI-Product-Development",
-    "AI-Product-Builder",
-    "AI-Powered-Product-Development",
-    "AI-Product-Engineer"
-   ],
-   "desc": "You've already built an AI product that people use, at a startup, at a company or on the side, and now you want to build and own your own.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-medical-credentialing-desk-monthly-allowance-profit-share",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Arkscale Ventures",
-   "title": "Launch your own medical credentialing desk: monthly allowance + profit share",
-   "loc": "Remote",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-medical-credentialing-desk-monthly-allowance-profit-share?utm_source=api",
-   "posted": 1798101393000,
-   "tags": [
-    "Medical-Credentialing-Associate",
-    "Medical-Credentialing-Specialist",
-    "Healthcare-Credentialing-Assistant",
-    "Medical-Credentialing-Coordinator",
-    "Medical-Credentialing-And-Enrollment-Associate"
-   ],
-   "desc": "You already credential US providers, and you know practices will pay monthly to stay in network.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/expression-networks/jobs/full-stack-developer",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Expression Networks",
-   "title": "Full Stack Developer",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/expression-networks/jobs/full-stack-developer?utm_source=api",
-   "posted": 1798101385000,
-   "tags": [
-    "Full-Stack-Developer",
-    "Software-Engineer",
-    "Web-Developer",
-    "Backend-Engineer",
-    "Front-End-Developer"
-   ],
-   "desc": "Expression is seeking a Full Stack Developer to build applications that help people work with complex data and workflows.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/arkscale-ventures/jobs/your-own-truck-dispatch-desk-monthly-allowance-from-day-one-profit-share",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Arkscale Ventures",
-   "title": "Your own truck dispatch desk: monthly allowance from day one + profit share",
-   "loc": "Remote",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/your-own-truck-dispatch-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
-   "posted": 1798101373000,
-   "tags": [
-    "Truck-Dispatcher",
-    "Trucking-Dispatcher",
-    "Trucking-Dispatch",
-    "Freight-Dispatcher",
-    "Independent-Freight-Dispatcher"
-   ],
-   "desc": "Do you already dispatch trucks for US owner operators, with carriers you won yourself?",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/dome-consultoria-empresarial-ss-ltda/jobs/consultor-a-contabil-fiscal-e-trabalhista",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "DOME CONSULTORIA EMPRESARIAL SS LTDA",
-   "title": "Consultor(a) Contábil, Fiscal e Trabalhista",
-   "loc": "Brazil",
-   "url": "https://himalayas.app/companies/dome-consultoria-empresarial-ss-ltda/jobs/consultor-a-contabil-fiscal-e-trabalhista?utm_source=api",
-   "posted": 1798101366000,
-   "tags": [
-    "Accounting-Consultant",
-    "Tax-Consultant",
-    "Payroll-Consultant",
-    "Contábil",
-    "Contractor"
-   ],
-   "desc": "Sobre a oportunidade Buscamos um(a) profissional com conhecimento nas áreas Contábil, Fiscal e de Departamento Pessoal, para atuar no atendimento e orientação de clientes, oferecendo suporte técnico, identificando oportunidades de melhoria e contribuindo para a qualidade e eficiência dos serviços prestados.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-software-desk-monthly-allowance-from-day-one-profit-share",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Arkscale Ventures",
-   "title": "Launch your own software desk: monthly allowance from day one + profit share",
-   "loc": "Remote",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-software-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
-   "posted": 1798101354000,
-   "tags": [
-    "Software-Development-Business-Owner",
-    "Software-Developer",
-    "Software-Engineer",
-    "Software-Development-Manager",
-    "Contractor"
-   ],
-   "desc": "Do you have an idea for a software product for customers in the US, UK or Europe, and do you know how to prove people want it before it's built?",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-lead-generation-specialist-cold-email-6974388662",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Arkscale Ventures",
-   "title": "Remote B2B Lead Generation Specialist (Cold Email)",
-   "loc": "Remote",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-lead-generation-specialist-cold-email-6974388662?utm_source=api",
-   "posted": 1798101335000,
-   "tags": [
-    "Lead-Generation-Specialist",
-    "Cold-Email-Outreach-Specialist",
-    "B2B-Lead-Generation-Specialist",
-    "Cold-Email-Specialist",
-    "B2B-Outreach-Specialist"
-   ],
-   "desc": "A cold email marketing agency serving US B2B clients is hiring a remote lead generation specialist.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/arkscale-ventures/jobs/email-marketing-agency-founder-remote-monthly-allowance-profit-share",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Arkscale Ventures",
-   "title": "Email Marketing Agency Founder (Remote): monthly allowance + profit share",
-   "loc": "Remote",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/email-marketing-agency-founder-remote-monthly-allowance-profit-share?utm_source=api",
-   "posted": 1798101316000,
-   "tags": [
-    "Email-Marketing-Director",
-    "Email-Marketing-Manager",
-    "Email-Marketer",
-    "Email-Marketing-Consultant",
-    "Email-Marketing-Specialist"
-   ],
-   "desc": "You have set up and run high-volume email campaigns yourself, and you know deliverability inside out.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/gainwell-technologies/jobs/call-center-healthcare-representative-remote-us-any-city-wi-us-99999",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Gainwell Technologies",
-   "title": "Call Center Healthcare Representative - Remote US (Any city, WI, US, 99999)",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/gainwell-technologies/jobs/call-center-healthcare-representative-remote-us-any-city-wi-us-99999?utm_source=api",
-   "posted": 1798101306000,
-   "tags": [
-    "Call-Center-Representative",
-    "Healthcare-Customer-Service-Representative",
-    "Customer-Service",
-    "Health-Insurance-Specialist",
-    "Full Time"
-   ],
-   "desc": "It takes great medical minds to create powerful solutions that solve some of healthcare’s most complex challenges.",
-   "salary": "USD39520–41600"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/arkscale-ventures/jobs/start-your-own-b2b-lead-generation-desk-monthly-allowance-profit-share",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Arkscale Ventures",
-   "title": "Start your own B2B lead generation desk: monthly allowance + profit share",
-   "loc": "Remote",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/start-your-own-b2b-lead-generation-desk-monthly-allowance-profit-share?utm_source=api",
-   "posted": 1798101297000,
-   "tags": [
-    "B2B-Lead-Generation",
-    "B2B-Lead-Generation-Specialist",
-    "Lead-Generation-Sales",
-    "Lead-Generation-Specialist",
-    "Lead-Generator"
-   ],
-   "desc": "You have signed clients for a lead generation or outbound service and delivered the meetings yourself.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/remopt/jobs/consultor-analista-de-open-traffic-ot-telecom-100-remoto",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "REMOPT",
-   "title": "Consultor Analista de Open Traffic (OT) – Telecom 100% Remoto",
-   "loc": "Brazil",
-   "url": "https://himalayas.app/companies/remopt/jobs/consultor-analista-de-open-traffic-ot-telecom-100-remoto?utm_source=api",
-   "posted": 1798101289000,
-   "tags": [
-    "Telecom-Network-Analyst",
-    "Open-Traffic-Analyst",
-    "Mobile-Network-Performance-Analyst",
-    "Radio-Access-Network-Engineer",
-    "Telecommunications-Consultant"
-   ],
-   "desc": "Estamos em busca de um Analista de Open Traffic para atuar em projetos de redes móveis, garantindo a liberação para tráfego de novos sites, expansões e alterações de rede, assegurando a qualidade e conformidade dos indicadores de performance.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/onzze/jobs/analista-de-midia-paga-pleno",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Onzze",
-   "title": "Analista de Mídia Paga Pleno",
-   "loc": "Brazil",
-   "url": "https://himalayas.app/companies/onzze/jobs/analista-de-midia-paga-pleno?utm_source=api",
-   "posted": 1798101289000,
-   "tags": [
-    "Paid-Media-Analyst",
-    "Digital-Advertising-Analyst",
-    "Paid-Media-Specialist",
-    "Media-Buying-Specialist",
-    "Contractor"
-   ],
-   "desc": "Estamos buscando uma pessoa Analista de Mídia Paga Pleno para uma agência de comunicação e marketing 100% remota, que atende clientes B2B e B2C de segmentos variados.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-medical-chronology-desk-monthly-allowance-profit-share",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Arkscale Ventures",
-   "title": "Launch your own medical chronology desk: monthly allowance + profit share",
-   "loc": "Remote",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-medical-chronology-desk-monthly-allowance-profit-share?utm_source=api",
-   "posted": 1798101279000,
-   "tags": [
-    "Medical-Chronology-Specialist",
-    "Contractor"
-   ],
-   "desc": "You already review medical records for US injury and malpractice cases, and some law firms trust you with their files.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/crush-it-inc/jobs/senior-business-systems-engineer",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Crush-It Inc",
-   "title": "Senior Business Systems Engineer",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/crush-it-inc/jobs/senior-business-systems-engineer?utm_source=api",
-   "posted": 1798101219000,
-   "tags": [
-    "Business-Systems-Engineer",
-    "Systems-Engineer",
-    "Business-Applications-Developer",
-    "Integration-Engineer",
-    "Software-Engineer"
-   ],
-   "desc": "Join Crush-It as a Senior Business Systems Engineer!",
-   "salary": "USD100000–100000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/nerdy/jobs/staff-security-engineer",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Nerdy",
-   "title": "Staff Security Engineer",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/nerdy/jobs/staff-security-engineer?utm_source=api",
-   "posted": 1798101134000,
-   "tags": [
-    "Security-Engineer",
-    "Cloud-Security-Engineer",
-    "Application-Security-Engineer",
-    "AI-Security-Engineer",
-    "Full Time"
-   ],
-   "desc": "Overview: The Staff Security Engineer is a hands-on individual contributor who owns security and AI engineering initiatives from idea to production across Nerdy’s mixed environment of AWS, Netlify, and Supabase.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/infinisource-consulting-solutions/jobs/reports-automation-specialist",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Infinisource Consulting Solutions",
-   "title": "Reports Automation Specialist",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/infinisource-consulting-solutions/jobs/reports-automation-specialist?utm_source=api",
-   "posted": 1798101122000,
-   "tags": [
-    "Reporting-Automation-Engineer",
-    "Reporting-Specialist",
-    "Automation-Specialist",
-    "Reporting-Analyst",
-    "Systems-Analyst"
-   ],
-   "desc": "The Reports/Automation Specialist responsibilities include the analysis, design, implementation, testing and maintenance of the periodic and ad-hoc reports of the CDR.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/generation/jobs/social-support-mentor-12-months-fixed-term-remote",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Generation UK & Ireland",
-   "title": "Social Support Mentor (12-Months Fixed Term/Remote)",
-   "loc": "Ghana",
-   "url": "https://himalayas.app/companies/generation/jobs/social-support-mentor-12-months-fixed-term-remote?utm_source=api",
-   "posted": 1798101111000,
-   "tags": [
-    "Social-Support-Mentor",
-    "Social-Worker",
-    "Case-Manager",
-    "Youth-Counselor",
-    "Counsellor"
-   ],
-   "desc": "ABOUT GENERATION At Generation, we believe in the power of employment to change lives.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/drivetrain/jobs/renewals-and-commercials-manager",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Drivetrain",
-   "title": "Renewals and Commercials Manager",
-   "loc": "India",
-   "url": "https://himalayas.app/companies/drivetrain/jobs/renewals-and-commercials-manager?utm_source=api",
-   "posted": 1798101087000,
-   "tags": [
-    "Renewals-Manager",
-    "Commercial-Manager",
-    "Account-Manager",
-    "Deal-Desk-Manager",
-    "Full Time"
-   ],
-   "desc": "As our first Renewals and Commercial Manager, you will own renewals, add-on quotes and contract paperwork for our existing customers.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/magazine-luiza/jobs/cientista-de-dados-pleno-magalu-entregas",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Magazine Luiza",
-   "title": "Cientista de Dados Pleno – Magalu Entregas",
-   "loc": "Brazil",
-   "url": "https://himalayas.app/companies/magazine-luiza/jobs/cientista-de-dados-pleno-magalu-entregas?utm_source=api",
-   "posted": 1798101087000,
-   "tags": [
-    "Data-Scientist",
-    "Machine-Learning-Scientist",
-    "Logistics-Data-Scientist",
-    "Analytics-Engineer",
-    "Full Time"
-   ],
-   "desc": "O Magalu é uma das maiores empresas de varejo do Brasil, reconhecida por sua inovação e presença digital.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/avanceon-llc/jobs/electrical-design-engineer-industrial-automation-controls",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Avanceon LLC",
-   "title": "Electrical Design Engineer – Industrial Automation & Controls",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/avanceon-llc/jobs/electrical-design-engineer-industrial-automation-controls?utm_source=api",
-   "posted": 1798101078000,
-   "tags": [
-    "Electrical-Design-Engineer",
-    "Automation-Engineer",
-    "Controls-Engineer",
-    "Electrical-Engineer",
-    "Industrial-Automation-Engineer"
-   ],
-   "desc": "Avanceon is hiring an Electrical Design Engineer to join our Engineering Team.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/nava-com/jobs/desenvolvedor-java-python-senior",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "NAVA",
-   "title": "Desenvolvedor Java/ Python Sênior",
-   "loc": "Brazil",
-   "url": "https://himalayas.app/companies/nava-com/jobs/desenvolvedor-java-python-senior?utm_source=api",
-   "posted": 1798101031000,
-   "tags": [
-    "Backend-Engineer",
-    "Software-Engineer",
-    "Java-Developer",
-    "Python-Developer",
-    "Cloud-Software-Engineer"
-   ],
-   "desc": "Estamos em busca de uma pessoa Desenvolvedora Back-end Java/Python Sênior para atuar no desenvolvimento e evolução de aplicações e integrações, com foco em APIs, plataformas de mensageria, jornadas conversacionais no WhatsApp e soluções em nuvem Microsoft Azure.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/deep-dsg/jobs/data-engineer",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Deep DSG",
-   "title": "Data Engineer",
-   "loc": "Ireland",
-   "url": "https://himalayas.app/companies/deep-dsg/jobs/data-engineer?utm_source=api",
-   "posted": 1798101031000,
-   "tags": [
-    "Data-Engineer",
-    "Industrial-Data-Engineer",
-    "Automation-Engineer",
-    "Systems-Integration-Engineer",
-    "Full Time"
-   ],
-   "desc": "Deep Digital Solutions is seeking a Data Engineer to independently deliver industrial data integration and historian solutions for clients in life sciences and regulated manufacturing environments.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/generation/jobs/global-grants-and-partnership-sr-associate-manager-full-time-employee-remot",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Generation UK & Ireland",
-   "title": "Global Grants and Partnership Sr. Associate/ Manager (Full-time employee / Remot",
-   "loc": "Colombia",
-   "url": "https://himalayas.app/companies/generation/jobs/global-grants-and-partnership-sr-associate-manager-full-time-employee-remot?utm_source=api",
-   "posted": 1798101004000,
-   "tags": [
-    "Partnerships-Manager",
-    "Grants-Manager",
-    "Grant-Management-Specialist",
-    "Fundraising-Manager",
-    "Program-Manager"
-   ],
-   "desc": "About Generation At Generation, we believe in the power of employment to change lives.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/v360/jobs/analista-de-processos-e-projetos-junior",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "V360",
-   "title": "Analista de Processos e Projetos Junior",
-   "loc": "Brazil",
-   "url": "https://himalayas.app/companies/v360/jobs/analista-de-processos-e-projetos-junior?utm_source=api",
-   "posted": 1798101003000,
-   "tags": [
-    "Process-Analyst",
-    "Project-Analyst",
-    "Implementation-Consultant",
-    "Business-Analyst",
-    "PMO-Analyst"
-   ],
-   "desc": "Sobre a nossa Cultura Em 2026, a V360 foi reconhecida pelo GPTW como a 5ª melhor empresa para se trabalhar no Rio de Janeiro e a 51ª do Brasil.",
-   "salary": "BRL4000–4000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/agicap/jobs/sales-development-representative-finance-treasury-us-market",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Agicap",
-   "title": "Sales Development Representative - Finance & Treasury - US Market",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/agicap/jobs/sales-development-representative-finance-treasury-us-market?utm_source=api",
-   "posted": 1798101003000,
-   "tags": [
-    "Sales-Development-Representative",
-    "Business-Development-Representative",
-    "Full Time"
-   ],
-   "desc": "About Agicap Agicap is a treasury suite that orchestrates how finance teams manage cash, liquidity and payments across every entity, bank and system they run.",
-   "salary": "USD95000–130000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/gfn/jobs/trainee-m-w-x-als-it-trainer-dozenten-fur-fachinformatiker-systemintegration-7891909720",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "GFN",
-   "title": "Trainee (m/w/x) als IT-Trainer/Dozenten für Fachinformatiker Systemintegration (",
-   "loc": "Germany",
-   "url": "https://himalayas.app/companies/gfn/jobs/trainee-m-w-x-als-it-trainer-dozenten-fur-fachinformatiker-systemintegration-7891909720?utm_source=api",
-   "posted": 1798100983000,
-   "tags": [
-    "IT-Trainer",
-    "IT-Instructor",
-    "Systems-Integration-Trainer",
-    "Technical-Trainer",
-    "IT-Educator"
-   ],
-   "desc": "Die GFN GmbH begleitet als Bildungsanbieter mit IT-Spezialisierung deutschlandweit Menschen bei ihrer Weiterbildung und beruflichen Neuorientierung.",
-   "salary": "EUR2700–3200"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/ventures-lab/jobs/crypto-casino-consultant",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Ventures Lab",
-   "title": "Crypto Casino Consultant",
-   "loc": "Malta",
-   "url": "https://himalayas.app/companies/ventures-lab/jobs/crypto-casino-consultant?utm_source=api",
-   "posted": 1798100968000,
-   "tags": [
-    "Crypto-Casino-Consultant",
-    "IGaming-Consultant",
-    "Product-Manager",
-    "Casino-Manager",
-    "Marketing-Consultant"
-   ],
-   "desc": "Have you successfully managed crypto casino brands and know what it takes to make a new one stand out?",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/realadvisor-s-a/jobs/business-developer-proptech-french-market-freelance",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "RealAdvisor S.A.",
-   "title": "Business Developer | PropTech | French Market (Freelance)",
-   "loc": "France",
-   "url": "https://himalayas.app/companies/realadvisor-s-a/jobs/business-developer-proptech-french-market-freelance?utm_source=api",
-   "posted": 1798100830000,
-   "tags": [
-    "Business-Developer",
-    "Sales-Development-Representative",
-    "Business-Development-Manager",
-    "B2B-Sales-Specialist",
-    "Commercial-Freelance"
-   ],
-   "desc": "RealAdvisor est l’une des principales plateformes digitales du secteur immobilier en Europe.",
-   "salary": "EUR35000–35000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/realadvisor-s-a/jobs/spanish-remote-b2b-sales-executive-proptech-real-estate-market-freelance",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "RealAdvisor S.A.",
-   "title": "Spanish Remote B2B Sales Executive - PropTech & Real Estate Market | Freelance",
-   "loc": "Spain",
-   "url": "https://himalayas.app/companies/realadvisor-s-a/jobs/spanish-remote-b2b-sales-executive-proptech-real-estate-market-freelance?utm_source=api",
-   "posted": 1798100830000,
-   "tags": [
-    "B2B-Sales-Executive",
-    "Account-Executive",
-    "Sales",
-    "BDR",
-    "Real-Estate-Sales"
-   ],
-   "desc": "RealAdvisor es una de las principales plataformas digitales del sector inmobiliario en Europa.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/fusion-consultoria/jobs/consultor-sap-business-data-cloud-bdc-datasphere-senior",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "FUSION CONSULTORIA",
-   "title": "CONSULTOR SAP BUSINESS DATA CLOUD (BDC) | DATASPHERE SÊNIOR",
-   "loc": "Brazil",
-   "url": "https://himalayas.app/companies/fusion-consultoria/jobs/consultor-sap-business-data-cloud-bdc-datasphere-senior?utm_source=api",
-   "posted": 1798100791000,
-   "tags": [
-    "SAP-Consultant",
-    "Salesforce-Data-Cloud-Consultant",
-    "Data-Engineer",
-    "Pre-Sales-Consultant",
-    "Analytics-Consultant"
-   ],
-   "desc": "CONSULTOR SAP BUSINESS DATA CLOUD (BDC) | DATASPHERE SÊNIOR Buscamos um(a) profissional sênior para atuação sob demanda, em apoio à área de Arquitetura de Soluções, nas oportunidades relacionadas ao SAP Business Data Cloud (BDC), SAP Datasphere e demais soluções de dados e analytics do ecossistema SAP.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/gainwell-technologies/jobs/senior-business-analyst-wfa-drug-rebate-any-city-me-us-99999",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Gainwell Technologies",
-   "title": "Senior Business Analyst - WFA & Drug Rebate (Any city, ME, US, 99999)",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/gainwell-technologies/jobs/senior-business-analyst-wfa-drug-rebate-any-city-me-us-99999?utm_source=api",
-   "posted": 1798100773000,
-   "tags": [
-    "Business-Analyst",
-    "Business-Process-Analyst",
-    "Process-Analyst",
-    "Healthcare-Business-Analyst",
-    "Full Time"
-   ],
-   "desc": "Great companies need great teams to propel their operations.",
-   "salary": "USD69400–99200"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/bizmoni-corp/jobs/business-development-manager",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Bizmoni Corp.",
-   "title": "Business Development Manager",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/bizmoni-corp/jobs/business-development-manager?utm_source=api",
-   "posted": 1798100690000,
-   "tags": [
-    "Business-Development-Manager",
-    "Sales-Development-Manager",
-    "Business-Development-Representative",
-    "Sales",
-    "Client-Acquisition-Manager"
-   ],
-   "desc": "FinTech | Sales | Business Development Location: Fully remote - US ONLY Employment type: Part-time contractor About Bizmoni Corp.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/idenhaus-consulting-inc/jobs/pingone-iam-engineer",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Idenhaus Consulting, Inc.",
-   "title": "PingOne IAM Engineer",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/idenhaus-consulting-inc/jobs/pingone-iam-engineer?utm_source=api",
-   "posted": 1798100654000,
-   "tags": [
-    "Identity-And-Access-Management-Engineer",
-    "IAM-Engineer",
-    "Identity-Engineer",
-    "SSO-Engineer",
-    "Security-Engineer"
-   ],
-   "desc": "Position Overview Idenhaus Consulting is looking for a PingOne IAM Engineer to support our customer’s implementation, integration and modernization of enterprise identity and Access Management (IAM) solutions.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/zwift/jobs/partnership-marketing-manager",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Zwift",
-   "title": "Partnership Marketing Manager",
-   "loc": "United Kingdom",
-   "url": "https://himalayas.app/companies/zwift/jobs/partnership-marketing-manager?utm_source=api",
-   "posted": 1798100604000,
-   "tags": [
-    "Partnerships-Marketing-Manager",
-    "Partnerships-Manager",
-    "Brand-Marketing-Manager",
-    "Sports-Marketing-Manager",
-    "Marketing-Manager"
-   ],
-   "desc": "Location: Remote- eligible United Kingdom locations About the role and about You: We’re looking for someone with a point of view on where cycling is going and what’s happening around it.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/contmatic/jobs/gerente-de-marketing-growth-e-marca-saas-b2b-contabil",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Contmatic",
-   "title": "Gerente de Marketing (Growth e Marca) | SaaS B2B Contábil",
-   "loc": "Brazil",
-   "url": "https://himalayas.app/companies/contmatic/jobs/gerente-de-marketing-growth-e-marca-saas-b2b-contabil?utm_source=api",
-   "posted": 1798100604000,
-   "tags": [
-    "Marketing-Manager",
-    "Growth-Marketing-Manager",
-    "Brand-Marketing-Manager",
-    "Demand-Generation-Manager",
-    "Product-Marketing-Manager"
-   ],
-   "desc": "Sobre a Contmatic Há mais de 39 anos a Contmatic desenvolve software para contadores e empreendedores brasileiros.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/proarch/jobs/spm-functional-lead-servicenow",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "ProArch",
-   "title": "SPM Functional Lead (Servicenow)",
-   "loc": "India",
-   "url": "https://himalayas.app/companies/proarch/jobs/spm-functional-lead-servicenow?utm_source=api",
-   "posted": 1798100598000,
-   "tags": [
-    "ServiceNow-Functional-Lead",
-    "ServiceNow-Consultant",
-    "ServiceNow-Administrator",
-    "IT-Project-Manager",
-    "Portfolio-Manager"
-   ],
-   "desc": "This position will require top-notch communication skills and polished in presenting/training.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/zappts/jobs/service-design-sr-espanhol-fluente-remota",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Zappts",
-   "title": "Service Design - SR [Espanhol Fluente] | Remota",
-   "loc": "Brazil",
-   "url": "https://himalayas.app/companies/zappts/jobs/service-design-sr-espanhol-fluente-remota?utm_source=api",
-   "posted": 1798100555000,
-   "tags": [
-    "Service-Designer",
-    "UX-Researcher",
-    "Design-Consultant",
-    "Design-Strategist",
-    "Contractor"
-   ],
-   "desc": "Por que ser Zappter? • Aqui você tem a oportunidade de colaborar em projetos que ajudam nossos clientes a superar desafios de negócios utilizando soluções tecnológicas.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/generation/jobs/employability-coach-12-months-fixed-term-remote",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Generation UK & Ireland",
-   "title": "Employability Coach (12-Months Fixed Term/Remote)",
-   "loc": "Ghana",
-   "url": "https://himalayas.app/companies/generation/jobs/employability-coach-12-months-fixed-term-remote?utm_source=api",
-   "posted": 1798100555000,
-   "tags": [
-    "Employability-Coach",
-    "Career-Coach",
-    "Career-Development-Specialist",
-    "Workforce-Development-Specialist",
-    "Temporary"
-   ],
-   "desc": "ABOUT GENERATION At Generation, we believe in the power of employment to change lives.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/calima/jobs/sales-development-representative-m-w-d",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "CALIMA",
-   "title": "Sales Development Representative (m/w/d)",
-   "loc": "Germany",
-   "url": "https://himalayas.app/companies/calima/jobs/sales-development-representative-m-w-d?utm_source=api",
-   "posted": 1798100502000,
-   "tags": [
-    "Sales-Development-Representative",
-    "Business-Development-Representative",
-    "Inside-Sales-Representative",
-    "Sales",
-    "Full Time"
-   ],
-   "desc": "CALIMA ist ein wachsendes Tech-Startup aus Berlin.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/valsoft-corporation/jobs/director-product-adoption-operations",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Valsoft Corporation",
-   "title": "Director, Product Adoption Operations",
-   "loc": "Canada",
-   "url": "https://himalayas.app/companies/valsoft-corporation/jobs/director-product-adoption-operations?utm_source=api",
-   "posted": 1798100501000,
-   "tags": [
-    "Director-Of-Product-Operations",
-    "Implementation-Services-Director",
-    "Customer-Success-Director",
-    "Revenue-Retention-Director",
-    "Onboarding-Services-Director"
-   ],
-   "desc": "We are seeking a Director, Implementations, Training and Revenue Retention to lead our Implementation, Training and Customer Care team focused on Revenue Retention.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/kope/jobs/software-engineer-computational",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "KOPE",
-   "title": "Software Engineer - Computational",
-   "loc": "United Kingdom",
-   "url": "https://himalayas.app/companies/kope/jobs/software-engineer-computational?utm_source=api",
-   "posted": 1798100495000,
-   "tags": [
-    "Software-Engineer",
-    "Computational-Design-Engineer",
-    "C++-Developer",
-    "Software-Developer",
-    "Full Time"
-   ],
-   "desc": "KOPE is a fast-growing construction technology company transforming how we design and construct the built environment.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/twinhealth/jobs/member-services-representative",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Twin Health",
-   "title": "Member Services Representative",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/twinhealth/jobs/member-services-representative?utm_source=api",
-   "posted": 1798100493000,
-   "tags": [
-    "Member-Services-Representative",
-    "Customer-Service",
-    "Healthcare-Support-Specialist",
-    "Patient-Services-Coordinator",
-    "Temporary"
-   ],
-   "desc": "Twin Health At Twin Health, we empower people to improve and prevent chronic metabolic diseases, like type 2 diabetes and obesity, with a new standard of care.",
-   "salary": "USD21–21"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/american-camp-association/jobs/senior-director-of-growth",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "American Camp Association",
-   "title": "Senior Director of Growth",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/american-camp-association/jobs/senior-director-of-growth?utm_source=api",
-   "posted": 1798100479000,
-   "tags": [
-    "Director-of-Growth",
-    "Sales-Director",
-    "Head-of-Sales",
-    "Membership-Sales-Director",
-    "Full Time"
-   ],
-   "desc": "The American Camp Association is a community of camp professionals who, for over 100 years, have joined together to share our knowledge and experience and to ensure the quality of camp programs.",
-   "salary": "USD130000–140000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/evolver/jobs/soc-security-operations-analyst",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Evolver",
-   "title": "SOC - Security Operations Analyst",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/evolver/jobs/soc-security-operations-analyst?utm_source=api",
-   "posted": 1798100479000,
-   "tags": [
-    "Security-Operations-Analyst",
-    "SOC-Analyst",
-    "Cybersecurity-Analyst",
-    "Incident-Response-Analyst",
-    "Full Time"
-   ],
-   "desc": "Evolver is an information technology, cybersecurity, and digital transformation company supporting national defense, federal civilian agencies, and Fortune 500 organizations.",
-   "salary": "USD90000–100000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/lucidya/jobs/ai-ops-engineer",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Lucidya",
-   "title": "AI Ops Engineer",
-   "loc": "Saudi Arabia",
-   "url": "https://himalayas.app/companies/lucidya/jobs/ai-ops-engineer?utm_source=api",
-   "posted": 1798100461000,
-   "tags": [
-    "AIOps-Engineer",
-    "MLOps-Engineer",
-    "Machine-Learning-Platform-Engineer",
-    "Site-Reliability-Engineer",
-    "Cloud-Infrastructure-Engineer"
-   ],
-   "desc": "We are looking for an AI Ops Engineer to own the production infrastructure and operational tooling behind Lucidya’s AI systems.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/deep-dsg/jobs/senior-aveva-pi-engineer-2578889520",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Deep DSG",
-   "title": "Senior Aveva Pi Engineer",
-   "loc": "Ireland",
-   "url": "https://himalayas.app/companies/deep-dsg/jobs/senior-aveva-pi-engineer-2578889520?utm_source=api",
-   "posted": 1798100454000,
-   "tags": [
-    "Data-Engineer",
-    "Data-Integration-Engineer",
-    "Industrial-Data-Engineer",
-    "Data-Historian-Engineer",
-    "Aveva-PI-Engineer"
-   ],
-   "desc": "Deep Digital are seeking a highly skilled and experienced Senior Data Engineer with a proven track record in successfully implementing, optimizing, and maintaining the data integration and historian systems.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/kope/jobs/lead-software-engineer",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "KOPE",
-   "title": "Lead Software Engineer",
-   "loc": "United Kingdom",
-   "url": "https://himalayas.app/companies/kope/jobs/lead-software-engineer?utm_source=api",
-   "posted": 1798100449000,
-   "tags": [
-    "Software-Engineer",
-    "C++-Developer",
-    ".NET-Developer",
-    "Computational-Geometry-Engineer",
-    "Full Time"
-   ],
-   "desc": "*Please note we will be closed from 24th Dec -4th January, so please expect a delay in response\" KOPE is a fast-growing construction technology company transforming how we design and construct the built environment.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/unissant-us/jobs/ai-architect",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Unissant",
-   "title": "AI Architect",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/unissant-us/jobs/ai-architect?utm_source=api",
-   "posted": 1798100449000,
-   "tags": [
-    "AI-Architect",
-    "Solutions-Architect",
-    "Cloud-Architect",
-    "Machine-Learning-Engineer",
-    "Enterprise-Architect"
-   ],
-   "desc": "Unissant, Inc. delivers innovative capabilities to the agencies that keep our nation healthy and safe.",
-   "salary": "USD179000–212000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/sumo-logic/jobs/senior-solutions-engineer",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Sumo Logic",
-   "title": "Senior Solutions Engineer",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/sumo-logic/jobs/senior-solutions-engineer?utm_source=api",
-   "posted": 1798100433000,
-   "tags": [
-    "Solutions-Engineer",
-    "Sales-Engineer",
-    "Solutions-Architect",
-    "Pre-Sales-Engineer",
-    "Full Time"
-   ],
-   "desc": "As a Senior Solutions Engineer, you will be the primary technical resource for our Account Executive team.",
-   "salary": "USD136000–160000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/bhg-financial/jobs/operations-admin",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "BHG Financial",
-   "title": "Operations Admin",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/bhg-financial/jobs/operations-admin?utm_source=api",
-   "posted": 1798100428000,
-   "tags": [
-    "Operations-Administrator",
-    "Operations-Admin",
-    "Administration-and-Operations-Specialist",
-    "Account-Servicing",
-    "Full Time"
-   ],
-   "desc": "Join our dynamic team at CCMR3, where we specialize in providing exceptional debt recovery solutions while prioritizing empathy and integrity.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/innio/jobs/lead-quality-project-engineer",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "INNIO",
-   "title": "Lead Quality & Project Engineer",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/innio/jobs/lead-quality-project-engineer?utm_source=api",
-   "posted": 1798100423000,
-   "tags": [
-    "Project-Quality-Engineer",
-    "Quality-Engineer",
-    "Project-Engineer",
-    "Manufacturing-Engineer",
-    "Full Time"
-   ],
-   "desc": "About INNIO Group: INNIO Group is a global distributed energy solutions provider that delivers reliable, flexible, transient, decentralized, modular and efficient power.",
-   "salary": "USD100480–150720"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/lucidya/jobs/ai-engineer",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Lucidya",
-   "title": "AI Engineer",
-   "loc": "Saudi Arabia",
-   "url": "https://himalayas.app/companies/lucidya/jobs/ai-engineer?utm_source=api",
-   "posted": 1798100417000,
-   "tags": [
-    "AI-Engineer",
-    "Machine-Learning-Engineer",
-    "Generative-AI-Engineer",
-    "Data-Scientist",
-    "LLM-Engineer"
-   ],
-   "desc": "About Lucidya Lucidya is the leading AI-powered customer experience platform in the Arab world, helping organizations understand customer sentiment, analyze conversations, and make data-driven decisions at scale.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/hicuity-health/jobs/advanced-care-at-home-rn-8hr-shifts-3p-11-30ppst",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Hicuity Health",
-   "title": "Advanced Care at Home RN- 8HR Shifts 3p-11:30pPST",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/hicuity-health/jobs/advanced-care-at-home-rn-8hr-shifts-3p-11-30ppst?utm_source=api",
-   "posted": 1798100417000,
-   "tags": [
-    "Registered-Nurse",
-    "Nurse",
-    "Telehealth-Nurse",
-    "Hospital-At-Home-Nurse",
-    "Critical-Care-Nurse"
-   ],
-   "desc": "Who We Are Hicuity Health is the leader in delivering expert telemedicine care in support of patients and bedside care teams in acute and critical care environments.",
    "salary": ""
   },
   {
@@ -1505,32 +2721,6 @@
     "Full Time Employee"
    ],
    "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "nodesk:https://nodesk.co/remote-jobs/crowdstrike-sr-ai-security-engineer-remote/",
-   "src": "nodesk",
-   "srcLabel": "NoDesk",
-   "company": "",
-   "title": "Sr. AI Security Engineer (Remote) at CrowdStrike",
-   "loc": "Remote",
-   "url": "https://nodesk.co/remote-jobs/crowdstrike-sr-ai-security-engineer-remote/",
-   "posted": 1798095623000,
-   "tags": [],
-   "desc": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growi",
-   "salary": ""
-  },
-  {
-   "id": "nodesk:https://nodesk.co/remote-jobs/crowdstrike-sr-professional-services-operations-analyst-remote/",
-   "src": "nodesk",
-   "srcLabel": "NoDesk",
-   "company": "",
-   "title": "Sr. Professional Services Operations Analyst (Remote) at CrowdStrike",
-   "loc": "Remote",
-   "url": "https://nodesk.co/remote-jobs/crowdstrike-sr-professional-services-operations-analyst-remote/",
-   "posted": 1798093821000,
-   "tags": [],
-   "desc": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growi",
    "salary": ""
   },
   {
@@ -1644,19 +2834,6 @@
    "salary": ""
   },
   {
-   "id": "nodesk:https://nodesk.co/remote-jobs/nvidia-senior-software-engineer-system-validation-eda-infrastructure/",
-   "src": "nodesk",
-   "srcLabel": "NoDesk",
-   "company": "",
-   "title": "Senior Software Engineer, System Validation - EDA Infrastructure at NVIDIA",
-   "loc": "Remote",
-   "url": "https://nodesk.co/remote-jobs/nvidia-senior-software-engineer-system-validation-eda-infrastructure/",
-   "posted": 1798090221000,
-   "tags": [],
-   "desc": "NVIDIA is hiring engineers to scale up the introduction of next generation architecture into its EDA Infrastructure. We expect you to have a deep understanding of new product introductions (NPIs), distributed systems, familiarity with software testing and deployment, and excellent communication and planning abilities. We also welcome out-of-the-box thinkers who can provide new ideas with strong ex",
-   "salary": ""
-  },
-  {
    "id": "gh:coinbase-8275465",
    "src": "greenhouse",
    "srcLabel": "Coinbase",
@@ -1667,32 +2844,6 @@
    "posted": 1798088509000,
    "tags": [],
    "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "nodesk:https://nodesk.co/remote-jobs/crowdstrike-threat-hunter-ii-overwatch-remote/",
-   "src": "nodesk",
-   "srcLabel": "NoDesk",
-   "company": "",
-   "title": "Threat Hunter II - OverWatch (Remote) at CrowdStrike",
-   "loc": "Remote",
-   "url": "https://nodesk.co/remote-jobs/crowdstrike-threat-hunter-ii-overwatch-remote/",
-   "posted": 1798088422000,
-   "tags": [],
-   "desc": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growi",
-   "salary": ""
-  },
-  {
-   "id": "nodesk:https://nodesk.co/remote-jobs/cdw-cisco-drop-ship-specialist/",
-   "src": "nodesk",
-   "srcLabel": "NoDesk",
-   "company": "",
-   "title": "Cisco Drop Ship Specialist at CDW",
-   "loc": "Remote",
-   "url": "https://nodesk.co/remote-jobs/cdw-cisco-drop-ship-specialist/",
-   "posted": 1798086621000,
-   "tags": [],
-   "desc": "The Drop Ship Specialist is responsible for working closely with our vendor partners and our customers in ensuring that all purchase orders are processed in a timely manner and billed correctly to CDW. The Drop Ship Specialist is a buyer on the Drop Ship team and is responsible for negotiating pricing with our vendor partners, buying products for specific lines, providing product requirement guida",
    "salary": ""
   },
   {
@@ -1813,19 +2964,6 @@
    "salary": ""
   },
   {
-   "id": "nodesk:https://nodesk.co/remote-jobs/nvidia-director-ai-cybersecurity-policy-and-strategy/",
-   "src": "nodesk",
-   "srcLabel": "NoDesk",
-   "company": "",
-   "title": "Director, AI Cybersecurity Policy and Strategy at NVIDIA",
-   "loc": "Remote",
-   "url": "https://nodesk.co/remote-jobs/nvidia-director-ai-cybersecurity-policy-and-strategy/",
-   "posted": 1798083022000,
-   "tags": [],
-   "desc": "NVIDIA is looking for a cybersecurity policy and strategy professional to join our Enterprise Products Group (EPG). As AI and accelerated computing reshape cybersecurity, enterprises and security providers are navigating new capabilities, threats, and policy expectations. In this role, you will connect those developments with the needs of our customers, governments, cybersecurity partners, and pro",
-   "salary": ""
-  },
-  {
    "id": "gh:gitlab-8986983002",
    "src": "greenhouse",
    "srcLabel": "GitLab",
@@ -1865,19 +3003,6 @@
    "salary": ""
   },
   {
-   "id": "nodesk:https://nodesk.co/remote-jobs/snowflake-ai-product-support-specialist-sw-region/",
-   "src": "nodesk",
-   "srcLabel": "NoDesk",
-   "company": "",
-   "title": "AI Product Support Specialist, SW Region at Snowflake",
-   "loc": "Remote",
-   "url": "https://nodesk.co/remote-jobs/snowflake-ai-product-support-specialist-sw-region/",
-   "posted": 1798079420000,
-   "tags": [],
-   "desc": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individua",
-   "salary": ""
-  },
-  {
    "id": "gh:samsara-8393895",
    "src": "greenhouse",
    "srcLabel": "Samsara",
@@ -1888,19 +3013,6 @@
    "posted": 1798078858000,
    "tags": [],
    "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "nodesk:https://nodesk.co/remote-jobs/hopper-technical-account-manager-partner-operations/",
-   "src": "nodesk",
-   "srcLabel": "NoDesk",
-   "company": "",
-   "title": "Technical Account Manager, Partner Operations at Hopper",
-   "loc": "Remote",
-   "url": "https://nodesk.co/remote-jobs/hopper-technical-account-manager-partner-operations/",
-   "posted": 1798077622000,
-   "tags": [],
-   "desc": "About the Role Hopper Technology Solutions (HTS) is looking for a Technical Account Manager to own the day-to-day relationship with one of our biggest bank partners. You will be the partner's first line of defense, the person who keeps Servicing, Product, Engineering and Data aligned behind them, and the analyst who turns performance data into clear next steps. This is a hands-on role at the inter",
    "salary": ""
   },
   {
@@ -1979,19 +3091,6 @@
    "posted": 1798074553000,
    "tags": [],
    "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "nodesk:https://nodesk.co/remote-jobs/lattice-head-of-revenue-marketing/",
-   "src": "nodesk",
-   "srcLabel": "NoDesk",
-   "company": "",
-   "title": "Head of Revenue Marketing at Lattice",
-   "loc": "Remote",
-   "url": "https://nodesk.co/remote-jobs/lattice-head-of-revenue-marketing/",
-   "posted": 1798074021000,
-   "tags": [],
-   "desc": "This is Marketing at Lattice We're looking for a Head of Revenue Marketing to build a modern, compounding revenue engine that drives predictable, efficient, and sustainable growth at Lattice. You'll own marketing-led pipeline generation, acquisition, conversion, and expansion across our business. You're equal parts strategist, operator and builder, with strong commercial acumen and a passion for r",
    "salary": ""
   },
   {
@@ -2138,32 +3237,6 @@
    "salary": ""
   },
   {
-   "id": "gh:anthropic-5491596008",
-   "src": "greenhouse",
-   "srcLabel": "Anthropic",
-   "company": "Anthropic",
-   "title": "Incentive Operations Manager",
-   "loc": "San Francisco, CA | New York City, NY",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491596008",
-   "posted": 1798072683000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:anthropic-5503976008",
-   "src": "greenhouse",
-   "srcLabel": "Anthropic",
-   "company": "Anthropic",
-   "title": "Manager, Strategic Account Executive, Tech",
-   "loc": "New York City, NY; San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503976008",
-   "posted": 1798072683000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:cloudflare-8510561",
    "src": "greenhouse",
    "srcLabel": "Cloudflare",
@@ -2200,19 +3273,6 @@
    "posted": 1798070688000,
    "tags": [],
    "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "nodesk:https://nodesk.co/remote-jobs/gitlab-manager-support-engineering-emea/",
-   "src": "nodesk",
-   "srcLabel": "NoDesk",
-   "company": "",
-   "title": "Manager, Support Engineering (EMEA) at GitLab",
-   "loc": "Remote",
-   "url": "https://nodesk.co/remote-jobs/gitlab-manager-support-engineering-emea/",
-   "posted": 1798070422000,
-   "tags": [],
-   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
    "salary": ""
   },
   {
@@ -2289,19 +3349,6 @@
    "loc": "Chicago, IL; Denver, CO; Lake Mary, FL; New York, NY; Westlake, TX",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8442877?t=gh_src=&gh_jid=8442877",
    "posted": 1798066294000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:robinhood-8512420",
-   "src": "greenhouse",
-   "srcLabel": "Robinhood",
-   "company": "Robinhood",
-   "title": "Markets & Risk Operations Specialist",
-   "loc": "Singapore",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8512420?t=gh_src=&gh_jid=8512420",
-   "posted": 1798066194000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -2450,19 +3497,6 @@
    "salary": ""
   },
   {
-   "id": "gh:databricks-8906055002",
-   "src": "greenhouse",
-   "srcLabel": "Databricks",
-   "company": "Databricks",
-   "title": "Named Core Account Executive",
-   "loc": "Arizona; California; Seattle, Washington",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8906055002",
-   "posted": 1798058968000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:robinhood-8507819",
    "src": "greenhouse",
    "srcLabel": "Robinhood",
@@ -2560,71 +3594,6 @@
    "salary": ""
   },
   {
-   "id": "gh:databricks-8860669002",
-   "src": "greenhouse",
-   "srcLabel": "Databricks",
-   "company": "Databricks",
-   "title": "Director, Event Techology",
-   "loc": "United States",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860669002",
-   "posted": 1798056541000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:databricks-8860665002",
-   "src": "greenhouse",
-   "srcLabel": "Databricks",
-   "company": "Databricks",
-   "title": "Sr. Partner Marketing Manager, AWS & AI Partners",
-   "loc": "United States",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860665002",
-   "posted": 1798056538000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:databricks-8824173002",
-   "src": "greenhouse",
-   "srcLabel": "Databricks",
-   "company": "Databricks",
-   "title": "Skills Systems Architect",
-   "loc": "United States",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8824173002",
-   "posted": 1798056535000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:databricks-8636157002",
-   "src": "greenhouse",
-   "srcLabel": "Databricks",
-   "company": "Databricks",
-   "title": "Sr. Director, Americas Field Marketing",
-   "loc": "United States",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8636157002",
-   "posted": 1798056530000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:databricks-8493857002",
-   "src": "greenhouse",
-   "srcLabel": "Databricks",
-   "company": "Databricks",
-   "title": "Sr. Product Marketing Manager, Lakewatch & Agentic Apps",
-   "loc": "West Coast - United States",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8493857002",
-   "posted": 1798056527000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:gitlab-8995871002",
    "src": "greenhouse",
    "srcLabel": "GitLab",
@@ -2646,19 +3615,6 @@
    "loc": "Menlo Park, CA",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8477123?t=gh_src=&gh_jid=8477123",
    "posted": 1798055571000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8476928",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Software Engineer (L3)",
-   "loc": "Remote - US",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8476928",
-   "posted": 1798055245000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -2872,19 +3828,6 @@
    "salary": ""
   },
   {
-   "id": "gh:databricks-8975456002",
-   "src": "greenhouse",
-   "srcLabel": "Databricks",
-   "company": "Databricks",
-   "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
-   "loc": "New York City, New York; San Francisco, California",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
-   "posted": 1798051363000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:cloudflare-7504487",
    "src": "greenhouse",
    "srcLabel": "Cloudflare",
@@ -3060,19 +4003,6 @@
    "salary": ""
   },
   {
-   "id": "gh:databricks-8966755002",
-   "src": "greenhouse",
-   "srcLabel": "Databricks",
-   "company": "Databricks",
-   "title": "Startup Hunter Account Executive",
-   "loc": "Paris, France",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8966755002",
-   "posted": 1798045846000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:pinterest-8473816",
    "src": "greenhouse",
    "srcLabel": "Pinterest",
@@ -3190,136 +4120,6 @@
    "salary": ""
   },
   {
-   "id": "gh:pinterest-8414600",
-   "src": "greenhouse",
-   "srcLabel": "Pinterest",
-   "company": "Pinterest",
-   "title": "Data Science Manager II, Content",
-   "loc": "San Francisco, CA, US; Remote, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414600",
-   "posted": 1798045679000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:pinterest-8402429",
-   "src": "greenhouse",
-   "srcLabel": "Pinterest",
-   "company": "Pinterest",
-   "title": "Sr. Software Engineer, Big Data, tvScientific",
-   "loc": "San Francisco, CA, US; Remote, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429",
-   "posted": 1798045674000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:pinterest-8442775",
-   "src": "greenhouse",
-   "srcLabel": "Pinterest",
-   "company": "Pinterest",
-   "title": "Sr. Industry Manager, Food",
-   "loc": "New York, NY, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8442775",
-   "posted": 1798045670000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:pinterest-8386360",
-   "src": "greenhouse",
-   "srcLabel": "Pinterest",
-   "company": "Pinterest",
-   "title": "Principal Machine Learning Engineer, Ads Quality",
-   "loc": "San Francisco, CA, US; Palo Alto, CA, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8386360",
-   "posted": 1798045668000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:pinterest-8384746",
-   "src": "greenhouse",
-   "srcLabel": "Pinterest",
-   "company": "Pinterest",
-   "title": "Data Science Manager II, Search Quality & Intelligence",
-   "loc": "San Francisco, CA, US; Remote, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384746",
-   "posted": 1798045667000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:pinterest-8359577",
-   "src": "greenhouse",
-   "srcLabel": "Pinterest",
-   "company": "Pinterest",
-   "title": "Staff Systems Engineer, People Data",
-   "loc": "San Francisco, CA, US; Remote, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8359577",
-   "posted": 1798045658000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:pinterest-8354411",
-   "src": "greenhouse",
-   "srcLabel": "Pinterest",
-   "company": "Pinterest",
-   "title": "Staff Machine Learning Engineer, Ads Lightweight Ranking ",
-   "loc": "San Francisco, CA, US; Remote, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8354411",
-   "posted": 1798045657000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:pinterest-8346516",
-   "src": "greenhouse",
-   "srcLabel": "Pinterest",
-   "company": "Pinterest",
-   "title": "Staff Machine Learning Engineer, Homefeed & Search Quality ",
-   "loc": "San Francisco, CA, US; Remote, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8346516",
-   "posted": 1798045656000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:pinterest-8302281",
-   "src": "greenhouse",
-   "srcLabel": "Pinterest",
-   "company": "Pinterest",
-   "title": "Staff Motion Designer, Design Innovation",
-   "loc": "San Francisco, CA, US; Remote, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8302281",
-   "posted": 1798045648000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:pinterest-8268923",
-   "src": "greenhouse",
-   "srcLabel": "Pinterest",
-   "company": "Pinterest",
-   "title": "Staff Machine Learning Engineer, Content Understanding ",
-   "loc": "San Francisco, CA, US; Remote, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268923",
-   "posted": 1798045644000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:affirm-8197334003",
    "src": "greenhouse",
    "srcLabel": "Affirm",
@@ -3419,19 +4219,6 @@
    "loc": "Remote - Canada",
    "url": "https://www.samsara.com/company/careers/roles/8412814?gh_jid=8412814",
    "posted": 1798043169000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:samsara-8223645",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Software Engineer II",
-   "loc": "Remote - US",
-   "url": "https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645",
-   "posted": 1798043126000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -3541,253 +4328,6 @@
    "salary": ""
   },
   {
-   "id": "gh:twilio-7865849",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Strategic Account Executive (German Speaking)",
-   "loc": "Remote - Spain",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/7865849",
-   "posted": 1798039943000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8028473",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Technical Support Engineer 2",
-   "loc": "Remote - India",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
-   "posted": 1798039934000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8125581",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "New Business Account Executive",
-   "loc": "Remote - Japan",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8125581",
-   "posted": 1798039906000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8114393",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Solution Engineer",
-   "loc": "Remote - Singapore",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8114393",
-   "posted": 1798039896000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8064090",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Presales Engineer",
-   "loc": "Remote - United Kingdom",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8064090",
-   "posted": 1798039893000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8076981",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Strategic Account Excecutive",
-   "loc": "Remote - Mexico",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8076981",
-   "posted": 1798039853000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8112239",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Sales Development Representative 2",
-   "loc": "Remote - Ireland",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8112239",
-   "posted": 1798039847000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8108771",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Software Engineer (DevOps Observability)",
-   "loc": "Remote - Ireland",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8108771",
-   "posted": 1798039841000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8258593",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Staff Machine Learning Engineer (L4)",
-   "loc": "Remote - India",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
-   "posted": 1798039837000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8258589",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Staff Machine Learning Engineer",
-   "loc": "Remote - Ontario, Canada (DNU)",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8258589",
-   "posted": 1798039831000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8258587",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Machine Learning Engineer (L3)",
-   "loc": "Remote - India",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-   "posted": 1798039822000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8240288",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Staff Software Engineer (L4)",
-   "loc": "Remote - Ireland",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8240288",
-   "posted": 1798039808000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8256912",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Senior Internal Auditor",
-   "loc": "Remote - Canada",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8256912",
-   "posted": 1798039788000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8258581",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Staff Machine Learning Engineer",
-   "loc": "Remote - Ontario, Canada (DNU)",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8258581",
-   "posted": 1798039780000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8261245",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Billing Operations Analyst 1",
-   "loc": "Remote - Mexico",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8261245",
-   "posted": 1798039754000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8267928",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Principal Presales Engineer, Product Specialist",
-   "loc": "Remote - Brazil",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8267928",
-   "posted": 1798039741000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8414242",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Technical Support Engineer 2",
-   "loc": "Remote - India",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
-   "posted": 1798039720000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8330326",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Strategic Account Executive",
-   "loc": "Remote - Australia",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8330326",
-   "posted": 1798039689000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:twilio-8405815",
-   "src": "greenhouse",
-   "srcLabel": "Twilio",
-   "company": "Twilio",
-   "title": "Strategic Account Executive 3 (Central EMEA)",
-   "loc": "Remote - UK, Spain, Ireland",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8405815",
-   "posted": 1798039681000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:stripe-8501492",
    "src": "greenhouse",
    "srcLabel": "Stripe",
@@ -3850,136 +4390,6 @@
    "posted": 1798037222000,
    "tags": [],
    "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/associate-customer-success-manager-five9/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Associate Customer Success Manager",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/associate-customer-success-manager-five9/",
-   "posted": 1798036077000,
-   "tags": [],
-   "desc": "Five9 is a leader in AI-powered cloud contact center software, serving thousands of customers around the world and powering billions of customer interactions every year. We help enterprises deliver smarter customer experience with every interaction, turning every customer conversation into an opportunity to build trust, deepen loyalty, and drive growth. Our Genius CX platform combines",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/partner-success-associate-five9/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Partner Success Associate",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/partner-success-associate-five9/",
-   "posted": 1798036075000,
-   "tags": [],
-   "desc": "Five9 is a leader in AI-powered cloud contact center software, serving thousands of customers around the world and powering billions of customer interactions every year. We help enterprises deliver smarter customer experience with every interaction, turning every customer conversation into an opportunity to build trust, deepen loyalty, and drive growth. Our Genius CX platform combines",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/clinical-practicum-intern-master-s-level-charlie-health/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Clinical Practicum Intern (Master s Level)",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/clinical-practicum-intern-master-s-level-charlie-health/",
-   "posted": 1798036072000,
-   "tags": [],
-   "desc": "Why Charlie Health? Millions of people across the country are navigating mental health conditions, substance use disorders, and eating disorders, but too often, they’re met with barriers to care. From limited local options and long wait times to treatment that lacks personalization, behavioral healthcare can leave people feeling unseen and unsupported. Charlie Health exists to",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/weekend-agent-client-experience-40hr-week-wealthsimple/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Weekend Agent, Client Experience (40hr/week)",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/weekend-agent-client-experience-40hr-week-wealthsimple/",
-   "posted": 1798036069000,
-   "tags": [],
-   "desc": "Build Something People Love Wealthsimple is Canada’s leading financial innovator. The company offers a full suite of simple, sophisticated financial products across managed investing, do-it-yourself trading, cryptocurrency, tax filing, spending and saving. Wealthsimple currently serves more than 4 million Canadians and holds over $169 billion in assets under administration. The company was founded",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/support-engineer-i-2nd-shift-cleo/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Support Engineer I [2nd Shift]",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/support-engineer-i-2nd-shift-cleo/",
-   "posted": 1798036067000,
-   "tags": [],
-   "desc": "The Support Engineer I provides initial contact with customers, assessing and assisting with technical issues and customer inquiries. The Support Engineer I is dedicated and driven to provide each client with an excellent customer experience. This position is responsible for performing technical support for clients and providing appropriate resolutions for all manner of technical issues",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/associate-strategy-and-operations-fraud-doordash/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Associate, Strategy and Operations Fraud",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/associate-strategy-and-operations-fraud-doordash/",
-   "posted": 1798036064000,
-   "tags": [],
-   "desc": "About the Team The Fraud team is looking for a Strategy Operations Associate to reduce the cost of fraud and build solutions to protect our platform from would-be fraudsters. You’ll specifically be focused on creating our strategy and executing against ambitious goals around reducing Dasher fraud, sitting at the intersection between understanding dasher behavior",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/associate-manager-marketing-science-organic-search-and-ai-discovery-doordash/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Associate Manager, Marketing Science, Organic Search AI Discovery",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/associate-manager-marketing-science-organic-search-and-ai-discovery-doordash/",
-   "posted": 1798036061000,
-   "tags": [],
-   "desc": "About the Team The Marketing Technology team is responsible for delivering best-in-class tools, data, and processes so teams at DoorDash can effectively acquire new customers, drive retention, and grow new business lines across all our audiences. Our mission is to enable teams to deliver personalized, engaging, and relevant content across all our owned and paid",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/senior-accounting-manager-metabase/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Senior Accounting Manager",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/senior-accounting-manager-metabase/",
-   "posted": 1798036059000,
-   "tags": [],
-   "desc": "Metabase is the easiest way for people to get insights from their data, from tiny startups who get up and running quickly to major corporations with tens of thousands of users. That s why people love us. We bring data tools with the elegance and simplicity of consumer products to the crufty world of enterprise business",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/recruiter-lattice/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Recruiter",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/recruiter-lattice/",
-   "posted": 1798036056000,
-   "tags": [],
-   "desc": "This Is Talent Acquisition at Lattice The Talent Acquisition team at Lattice is a passionate group focused on delivering excellent experiences for candidates and hiring managers. At Lattice, our mission is to make work meaningful. We help build engaged, high-performing teams… including our own! We’re looking for a versatile Recruiter to help us hire across",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/senior-platform-engineer-storage-railway/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "Senior Platform Engineer",
-   "title": "Storage",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/senior-platform-engineer-storage-railway/",
-   "posted": 1798036053000,
-   "tags": [],
-   "desc": "Job description Our core mission at Railway is to let developers create, ship and operate software with minimal friction. Fundamental to that mission is an array of rock-solid and composable primitives, principal among these storage. As a Storage Engineer you will build, evolve and operate the systems that allow Railway to host stateful workloads.",
    "salary": ""
   },
   {
@@ -4181,19 +4591,6 @@
    "salary": ""
   },
   {
-   "id": "gh:stripe-8438352",
-   "src": "greenhouse",
-   "srcLabel": "Stripe",
-   "company": "Stripe",
-   "title": "People Operations Specialist, Offboarding",
-   "loc": "Remote - California, US",
-   "url": "https://stripe.com/jobs/search?gh_jid=8438352",
-   "posted": 1798024323000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:stripe-8196283",
    "src": "greenhouse",
    "srcLabel": "Stripe",
@@ -4241,19 +4638,6 @@
    "loc": "Hybrid",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8097947?gh_jid=8097947",
    "posted": 1798018815000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:samsara-8438515",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Product Support Engineer III",
-   "loc": "Bengaluru - BLR2",
-   "url": "https://www.samsara.com/company/careers/roles/8438515?gh_jid=8438515",
-   "posted": 1798015977000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -4720,19 +5104,6 @@
    "salary": ""
   },
   {
-   "id": "gh:brex-8857110002",
-   "src": "greenhouse",
-   "srcLabel": "Brex",
-   "company": "Brex",
-   "title": "Engineering Manager, Salesforce",
-   "loc": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8857110002?gh_jid=8857110002",
-   "posted": 1797980185000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:brex-8904121002",
    "src": "greenhouse",
    "srcLabel": "Brex",
@@ -4766,6 +5137,19 @@
    "title": "Engineering Manager, Salesforce",
    "loc": "Seattle, Washington, United States",
    "url": "https://www.brex.com/careers/8877364002?gh_jid=8877364002",
+   "posted": 1797980185000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:brex-8857110002",
+   "src": "greenhouse",
+   "srcLabel": "Brex",
+   "company": "Brex",
+   "title": "Engineering Manager, Salesforce",
+   "loc": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8857110002?gh_jid=8857110002",
    "posted": 1797980185000,
    "tags": [],
    "desc": "",
@@ -4876,32 +5260,6 @@
    "salary": ""
   },
   {
-   "id": "gh:gitlab-8981301002",
-   "src": "greenhouse",
-   "srcLabel": "GitLab",
-   "company": "GitLab",
-   "title": "Counsel, Senior Compliance Specialist ",
-   "loc": "Remote, Netherlands; Remote, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8981301002",
-   "posted": 1797976324000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:samsara-8053880",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Sales Operations Manager",
-   "loc": "Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dallas; Remote - Houston; Remote - Seattle",
-   "url": "https://www.samsara.com/company/careers/roles/8053880?gh_jid=8053880",
-   "posted": 1797976082000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:rubrik-8507498",
    "src": "greenhouse",
    "srcLabel": "Rubrik",
@@ -4967,45 +5325,6 @@
    "salary": ""
   },
   {
-   "id": "gh:samsara-8094367",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Account Development Representative II",
-   "loc": "Atlanta, Georgia, United States",
-   "url": "https://www.samsara.com/company/careers/roles/8094367?gh_jid=8094367",
-   "posted": 1797973332000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:samsara-8325046",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Account Development Representative II - Atlanta",
-   "loc": "Atlanta, Georgia, United States",
-   "url": "https://www.samsara.com/company/careers/roles/8325046?gh_jid=8325046",
-   "posted": 1797973332000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:samsara-8319771",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Account Development Representative II - Atlanta",
-   "loc": "Atlanta, Georgia, United States",
-   "url": "https://www.samsara.com/company/careers/roles/8319771?gh_jid=8319771",
-   "posted": 1797973332000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:stripe-7982720",
    "src": "greenhouse",
    "srcLabel": "Stripe",
@@ -5027,19 +5346,6 @@
    "loc": "Remote - New Jersey / Philadelphia, PA",
    "url": "https://www.rubrik.com/company/careers/departments/job.8382781?gh_jid=8382781",
    "posted": 1797970948000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:samsara-8172413",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Solutions Integration Engineer III",
-   "loc": "Remote - AZ; Remote - Dallas; Remote - FL; Remote - GA; Remote - Houston; Remote - PA; Remote - TX",
-   "url": "https://www.samsara.com/company/careers/roles/8172413?gh_jid=8172413",
-   "posted": 1797970780000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -5097,32 +5403,6 @@
    "salary": ""
   },
   {
-   "id": "gh:gitlab-8995165002",
-   "src": "greenhouse",
-   "srcLabel": "GitLab",
-   "company": "GitLab",
-   "title": "Regional Sales Director, Federal Civilian",
-   "loc": "Remote, United States",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995165002",
-   "posted": 1797969685000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:samsara-8414804",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": " Mid-Market Account Executive - Canada",
-   "loc": "Remote - Canada",
-   "url": "https://www.samsara.com/company/careers/roles/8414804?gh_jid=8414804",
-   "posted": 1797969126000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:rubrik-8415394",
    "src": "greenhouse",
    "srcLabel": "Rubrik",
@@ -5162,19 +5442,6 @@
    "salary": ""
   },
   {
-   "id": "gh:gitlab-8974523002",
-   "src": "greenhouse",
-   "srcLabel": "GitLab",
-   "company": "GitLab",
-   "title": "Senior Automation Engineer, IT",
-   "loc": "Remote, United States",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974523002",
-   "posted": 1797963180000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:stripe-8335758",
    "src": "greenhouse",
    "srcLabel": "Stripe",
@@ -5183,19 +5450,6 @@
    "loc": "US-Remote",
    "url": "https://stripe.com/jobs/search?gh_jid=8335758",
    "posted": 1797963130000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:gitlab-8988380002",
-   "src": "greenhouse",
-   "srcLabel": "GitLab",
-   "company": "GitLab",
-   "title": "Senior People Operations Specialist",
-   "loc": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988380002",
-   "posted": 1797962037000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -5292,45 +5546,6 @@
    "salary": ""
   },
   {
-   "id": "gh:affirm-7808667003",
-   "src": "greenhouse",
-   "srcLabel": "Affirm",
-   "company": "Affirm",
-   "title": "Analyst",
-   "loc": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7808667003",
-   "posted": 1797958382000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:gitlab-8994161002",
-   "src": "greenhouse",
-   "srcLabel": "GitLab",
-   "company": "GitLab",
-   "title": "New Business Account Executive - West",
-   "loc": "Remote, United States",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8994161002",
-   "posted": 1797958213000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:gitlab-8994171002",
-   "src": "greenhouse",
-   "srcLabel": "GitLab",
-   "company": "GitLab",
-   "title": "New Business Account Executive - East ",
-   "loc": "Remote, United States",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8994171002",
-   "posted": 1797958205000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:zscaler-5320738007",
    "src": "greenhouse",
    "srcLabel": "Zscaler",
@@ -5339,19 +5554,6 @@
    "loc": "Remote - USA",
    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5320738007",
    "posted": 1797957784000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:samsara-7992889",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Data Engineer",
-   "loc": "Remote - Canada",
-   "url": "https://www.samsara.com/company/careers/roles/7992889?gh_jid=7992889",
-   "posted": 1797957650000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -5604,32 +5806,6 @@
    "salary": ""
   },
   {
-   "id": "gh:stripe-7893199",
-   "src": "greenhouse",
-   "srcLabel": "Stripe",
-   "company": "Stripe",
-   "title": "Account Executive, SMB (China Market)",
-   "loc": "Singapore",
-   "url": "https://stripe.com/jobs/search?gh_jid=7893199",
-   "posted": 1797926901000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:stripe-8462861",
-   "src": "greenhouse",
-   "srcLabel": "Stripe",
-   "company": "Stripe",
-   "title": "Account Executive, Startup (China Market)",
-   "loc": "Singapore",
-   "url": "https://stripe.com/jobs/search?gh_jid=8462861",
-   "posted": 1797926885000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:razorpaysoftwareprivatelimited-4694507005",
    "src": "greenhouse",
    "srcLabel": "Razorpay",
@@ -5857,58 +6033,6 @@
    "salary": ""
   },
   {
-   "id": "gh:elastic-8507438",
-   "src": "greenhouse",
-   "srcLabel": "Elastic",
-   "company": "Elastic",
-   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
-   "loc": "Poland",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8507438&gh_jid=8507438",
-   "posted": 1797890922000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:elastic-8507433",
-   "src": "greenhouse",
-   "srcLabel": "Elastic",
-   "company": "Elastic",
-   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
-   "loc": "Ireland",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8507433&gh_jid=8507433",
-   "posted": 1797890920000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:elastic-8507431",
-   "src": "greenhouse",
-   "srcLabel": "Elastic",
-   "company": "Elastic",
-   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
-   "loc": "Greece",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8507431&gh_jid=8507431",
-   "posted": 1797890918000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:elastic-8507430",
-   "src": "greenhouse",
-   "srcLabel": "Elastic",
-   "company": "Elastic",
-   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
-   "loc": "Spain",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8507430&gh_jid=8507430",
-   "posted": 1797890916000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:airbnb-8502470",
    "src": "greenhouse",
    "srcLabel": "Airbnb",
@@ -5943,97 +6067,6 @@
    "loc": "San Francisco, California, United States",
    "url": "https://www.brex.com/careers/8996086002?gh_jid=8996086002",
    "posted": 1797890186000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:brex-8995856002",
-   "src": "greenhouse",
-   "srcLabel": "Brex",
-   "company": "Brex",
-   "title": "Senior Revenue Operations Analyst- Strategy & Planning",
-   "loc": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8995856002?gh_jid=8995856002",
-   "posted": 1797890184000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:elastic-8507421",
-   "src": "greenhouse",
-   "srcLabel": "Elastic",
-   "company": "Elastic",
-   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
-   "loc": "Canada",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8507421&gh_jid=8507421",
-   "posted": 1797888540000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:elastic-8494462",
-   "src": "greenhouse",
-   "srcLabel": "Elastic",
-   "company": "Elastic",
-   "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
-   "loc": "United States",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8494462&gh_jid=8494462",
-   "posted": 1797888416000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:brex-8996112002",
-   "src": "greenhouse",
-   "srcLabel": "Brex",
-   "company": "Brex",
-   "title": "Product Counsel, Spend Software",
-   "loc": "Seattle, Washington, United States",
-   "url": "https://www.brex.com/careers/8996112002?gh_jid=8996112002",
-   "posted": 1797887910000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:brex-8996111002",
-   "src": "greenhouse",
-   "srcLabel": "Brex",
-   "company": "Brex",
-   "title": "Product Counsel, Spend Software",
-   "loc": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8996111002?gh_jid=8996111002",
-   "posted": 1797887896000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:brex-8995875002",
-   "src": "greenhouse",
-   "srcLabel": "Brex",
-   "company": "Brex",
-   "title": "Product Counsel, Spend Software",
-   "loc": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8995875002?gh_jid=8995875002",
-   "posted": 1797887884000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:brex-8970830002",
-   "src": "greenhouse",
-   "srcLabel": "Brex",
-   "company": "Brex",
-   "title": "Talent Brand Manager",
-   "loc": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8970830002?gh_jid=8970830002",
-   "posted": 1797886717000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -7071,6 +7104,19 @@
    "salary": ""
   },
   {
+   "id": "gh:affirm-8199163003",
+   "src": "greenhouse",
+   "srcLabel": "Affirm",
+   "company": "Affirm",
+   "title": "Senior Software Engineer, Backend (Trust Infra)",
+   "loc": "Remote Canada",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8199163003",
+   "posted": 1797602934000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
    "id": "gh:slice-7992836",
    "src": "greenhouse",
    "srcLabel": "Slice",
@@ -7382,19 +7428,6 @@
    "loc": "Remote - USA",
    "url": "https://www.coinbase.com/careers/positions/8432016?gh_jid=8432016",
    "posted": 1797544127000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:coinbase-8360760",
-   "src": "greenhouse",
-   "srcLabel": "Coinbase",
-   "company": "Coinbase",
-   "title": "Director, Credit Risk",
-   "loc": "Remote - USA",
-   "url": "https://www.coinbase.com/careers/positions/8360760?gh_jid=8360760",
-   "posted": 1797544025000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -8750,19 +8783,6 @@
    "salary": ""
   },
   {
-   "id": "gh:imc-5036172101",
-   "src": "greenhouse",
-   "srcLabel": "IMC Trading",
-   "company": "IMC Trading",
-   "title": "2027 IMC PhD Fellowship",
-   "loc": "Amsterdam, Netherlands; Chicago, United States; Hong Kong, Hong Kong; London, United Kingdom; New York, United States; Sydney,  Australia",
-   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5036172101",
-   "posted": 1797321504000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:squarepointcapital-7317168",
    "src": "greenhouse",
    "srcLabel": "Squarepoint",
@@ -8771,19 +8791,6 @@
    "loc": "Bangalore, London, Warsaw",
    "url": "https://www.squarepoint-capital.com/open-opportunities?id=7317168&gh_jid=7317168",
    "posted": 1797320118000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:razorpaysoftwareprivatelimited-4746961005",
-   "src": "greenhouse",
-   "srcLabel": "Razorpay",
-   "company": "Razorpay",
-   "title": "Lead Software Development Engineer",
-   "loc": "Bengaluru",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
-   "posted": 1797317582000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -11504,22 +11511,6 @@
    "salary": ""
   },
   {
-   "id": "lv:meesho-7c026d69-35b8-47f9-81c6-0c548cd0c962",
-   "src": "lever",
-   "srcLabel": "Meesho",
-   "company": "Meesho",
-   "title": "Senior Visual Designer",
-   "loc": "Bangalore, Karnataka",
-   "url": "https://jobs.lever.co/meesho/7c026d69-35b8-47f9-81c6-0c548cd0c962",
-   "posted": 1796109096216,
-   "tags": [
-    "Design",
-    "Full Time Employee"
-   ],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "lv:meesho-ad655bf5-ca64-456f-a7b5-7ce88216b32f",
    "src": "lever",
    "srcLabel": "Meesho",
@@ -12247,6 +12238,22 @@
    "salary": ""
   },
   {
+   "id": "lv:meesho-bb950ba6-dd50-4caf-9c52-00d5168a59a5",
+   "src": "lever",
+   "srcLabel": "Meesho",
+   "company": "Meesho",
+   "title": "Product Manager II - Commerce (Kirana Club)",
+   "loc": "Bangalore, Karnataka",
+   "url": "https://jobs.lever.co/meesho/bb950ba6-dd50-4caf-9c52-00d5168a59a5",
+   "posted": 1795010251965,
+   "tags": [
+    "Product",
+    "Full Time Employee"
+   ],
+   "desc": "",
+   "salary": ""
+  },
+  {
    "id": "lv:zeta-f827a249-2537-4f7f-aade-25b829fc13f2",
    "src": "lever",
    "srcLabel": "Zeta",
@@ -12478,19 +12485,6 @@
     "lending",
     "full time"
    ],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:towerresearchcapital-8249131",
-   "src": "greenhouse",
-   "srcLabel": "Tower Research",
-   "company": "Tower Research",
-   "title": "AI Enablement Lead",
-   "loc": "New York, Chicago, Charleston, Las Vegas, Miami",
-   "url": "https://www.tower-research.com/open-positions/?gh_jid=8249131",
-   "posted": 1793827666000,
-   "tags": [],
    "desc": "",
    "salary": ""
   },
@@ -12784,6 +12778,19 @@
    "salary": ""
   },
   {
+   "id": "gh:razorpaysoftwareprivatelimited-4730552005",
+   "src": "greenhouse",
+   "srcLabel": "Razorpay",
+   "company": "Razorpay",
+   "title": "DevOps Enginer",
+   "loc": "Malaysia",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4730552005",
+   "posted": 1790593330000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
    "id": "lv:zeta-0d256e24-19cb-4d1d-8d30-9572aa142f11",
    "src": "lever",
    "srcLabel": "Zeta",
@@ -12842,22 +12849,6 @@
    "posted": 1788952445474,
    "tags": [
     "Administration & Secretarial",
-    "Full-time"
-   ],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "lv:zeta-38accd53-250f-4e8f-b635-261f31f78b65",
-   "src": "lever",
-   "srcLabel": "Zeta",
-   "company": "Zeta",
-   "title": "Analyst II - SIEM/SecOps",
-   "loc": "Hyderabad",
-   "url": "https://jobs.lever.co/zeta/38accd53-250f-4e8f-b635-261f31f78b65",
-   "posted": 1788866461675,
-   "tags": [
-    "Cloud & Product Security",
     "Full-time"
    ],
    "desc": "",
