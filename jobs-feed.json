@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-27T09:17:10.059Z",
+ "generated": "2026-12-28T10:17:31.012Z",
  "sources": [
   {
    "name": "Himalayas",
    "ok": true,
-   "count": 120,
+   "count": 110,
    "err": null
   },
   {
    "name": "Working Nomads",
    "ok": true,
-   "count": 36,
+   "count": 34,
    "err": null
   },
   {
@@ -28,25 +28,25 @@
   {
    "name": "Databricks",
    "ok": true,
-   "count": 717,
+   "count": 716,
    "err": null
   },
   {
    "name": "MongoDB",
    "ok": true,
-   "count": 441,
+   "count": 440,
    "err": null
   },
   {
    "name": "Sarvam AI",
    "ok": true,
-   "count": 47,
+   "count": 48,
    "err": null
   },
   {
    "name": "Zscaler",
    "ok": true,
-   "count": 320,
+   "count": 315,
    "err": null
   },
   {
@@ -58,13 +58,13 @@
   {
    "name": "GitLab",
    "ok": true,
-   "count": 246,
+   "count": 245,
    "err": null
   },
   {
    "name": "Rubrik",
    "ok": true,
-   "count": 234,
+   "count": 233,
    "err": null
   },
   {
@@ -76,13 +76,13 @@
   {
    "name": "Elastic",
    "ok": true,
-   "count": 316,
+   "count": 315,
    "err": null
   },
   {
    "name": "Razorpay",
    "ok": true,
-   "count": 19,
+   "count": 23,
    "err": null
   },
   {
@@ -106,7 +106,7 @@
   {
    "name": "IMC Trading",
    "ok": true,
-   "count": 141,
+   "count": 140,
    "err": null
   },
   {
@@ -130,7 +130,7 @@
   {
    "name": "Anthropic",
    "ok": true,
-   "count": 738,
+   "count": 737,
    "err": null
   },
   {
@@ -142,13 +142,13 @@
   {
    "name": "Cloudflare",
    "ok": true,
-   "count": 541,
+   "count": 540,
    "err": null
   },
   {
    "name": "Samsara",
    "ok": true,
-   "count": 324,
+   "count": 321,
    "err": null
   },
   {
@@ -178,7 +178,7 @@
   {
    "name": "Scale AI",
    "ok": true,
-   "count": 150,
+   "count": 151,
    "err": null
   },
   {
@@ -190,13 +190,13 @@
   {
    "name": "Robinhood",
    "ok": true,
-   "count": 217,
+   "count": 218,
    "err": null
   },
   {
    "name": "Affirm",
    "ok": true,
-   "count": 202,
+   "count": 200,
    "err": null
   },
   {
@@ -256,7 +256,7 @@
   {
    "name": "Meesho",
    "ok": true,
-   "count": 63,
+   "count": 62,
    "err": null
   },
   {
@@ -286,459 +286,1581 @@
   {
    "name": "Paytm",
    "ok": true,
-   "count": 188,
+   "count": 187,
    "err": null
   }
  ],
- "total": 885,
+ "total": 884,
  "jobs": [
   {
-   "id": "himalayas:https://himalayas.app/companies/samsara/jobs/mid-market-account-executive-public-sector-northeast",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Samsara",
-   "title": "Mid-Market Account Executive - Public Sector  (Northeast)",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/samsara/jobs/mid-market-account-executive-public-sector-northeast?utm_source=api",
-   "posted": 1798362145000,
-   "tags": [
-    "Account-Executive",
-    "Mid-Market-Account-Executive",
-    "Public-Sector-Account-Executive",
-    "Saas-Account-Executive",
-    "Territory-Account-Executive"
-   ],
-   "desc": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations.",
-   "salary": "USD152000–190000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/gesthion-organizacional-s-a-s/jobs/agente-de-interpretacion-bilingue-ingles-c1-remoto-no-requiere-experiencia-b",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Gesthion Organizacional S.A.S.",
-   "title": "Agente de Interpretación Bilingüe Inglés C1, Remoto, No Requiere Experiencia - b",
-   "loc": "Colombia",
-   "url": "https://himalayas.app/companies/gesthion-organizacional-s-a-s/jobs/agente-de-interpretacion-bilingue-ingles-c1-remoto-no-requiere-experiencia-b?utm_source=api",
-   "posted": 1798361692000,
-   "tags": [
-    "Bilingual-Interpreter",
-    "Customer-Service",
-    "Full Time"
-   ],
-   "desc": "¡Buscamos talento bilingüe C1! Trabaja desde casa.",
-   "salary": "COP2168572–2530000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/cube-care/jobs/b2b-appointment-setter-cold-caller-sales-representative-lebanon-based-remote-w-6181976682",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Cube Care",
-   "title": "B2B Appointment Setter/Cold Caller/Sales Representative - Lebanon-based Remote W",
-   "loc": "Lebanon",
-   "url": "https://himalayas.app/companies/cube-care/jobs/b2b-appointment-setter-cold-caller-sales-representative-lebanon-based-remote-w-6181976682?utm_source=api",
-   "posted": 1798361664000,
-   "tags": [
-    "Sales",
-    "Appointment-Setter",
-    "Cold-Calling-Specialist",
-    "B2B-Sales-Representative",
-    "Lead-Generation-Specialist"
-   ],
-   "desc": "Why Choose Cube Care? Cube Care is a leading US-based company in the custom-manufacturing industry and we're looking for driven individuals who OWNS IT, SERVE OTHERS, and want to build a long-term career - We offer more than just a job.",
+   "id": "gh:rubrik-8311941",
+   "src": "greenhouse",
+   "srcLabel": "Rubrik",
+   "company": "Rubrik",
+   "title": "Enterprise Account Executive (Core AE), Sydney - New Logo/Hunting",
+   "loc": "Sydney",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8311941?gh_jid=8311941",
+   "posted": 1798452237000,
+   "tags": [],
+   "desc": "",
    "salary": ""
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/american-express-company/jobs/senior-manager-risk-management",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "American Express Company",
-   "title": "Senior Manager-Risk Management",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/american-express-company/jobs/senior-manager-risk-management?utm_source=api",
-   "posted": 1798361644000,
-   "tags": [
-    "Access-Management-Manager",
-    "Identity-and-Access-Management-Manager",
-    "Risk-Management-Manager",
-    "Information-Security-Manager",
-    "Full Time"
-   ],
-   "desc": "As Senior Manager, Access Management, you will support the execution and ongoing enhancement of the Insider Risk Program’s business first-line access management and data protection capabilities.",
+   "id": "gh:razorpaysoftwareprivatelimited-4767128005",
+   "src": "greenhouse",
+   "srcLabel": "Razorpay",
+   "company": "Razorpay",
+   "title": "Manager, Cross Border",
+   "loc": "Bengaluru",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767128005",
+   "posted": 1798451126000,
+   "tags": [],
+   "desc": "",
    "salary": ""
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/konecta-brasil/jobs/remoto-chiclayo-atencion-al-cliente-turno-manana-s-1230-variable-chiclayo",
+   "id": "ab:sarvam-9b015b98-4dc8-4e28-9ea8-15152157a87e",
+   "src": "ashby",
+   "srcLabel": "Sarvam AI",
+   "company": "Sarvam AI",
+   "title": "Customer Experience Intern",
+   "loc": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e",
+   "posted": 1798450782811,
+   "tags": [
+    "Product",
+    "Intern"
+   ],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:databricks-8910828002",
+   "src": "greenhouse",
+   "srcLabel": "Databricks",
+   "company": "Databricks",
+   "title": "Enterprise Hunter Account Executive - Malaysia",
+   "loc": "Singapore",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910828002",
+   "posted": 1798450180000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:databricks-7856268002",
+   "src": "greenhouse",
+   "srcLabel": "Databricks",
+   "company": "Databricks",
+   "title": "Enterprise Hunter Account Executive - Philippines ",
+   "loc": "Singapore",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7856268002",
+   "posted": 1798450100000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:databricks-8517065002",
+   "src": "greenhouse",
+   "srcLabel": "Databricks",
+   "company": "Databricks",
+   "title": "Manager, Field Engineering France  - Specialist Solutions Architects",
+   "loc": "Paris, France",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8517065002",
+   "posted": 1798448861000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:razorpaysoftwareprivatelimited-4754447005",
+   "src": "greenhouse",
+   "srcLabel": "Razorpay",
+   "company": "Razorpay",
+   "title": "Communication Designer",
+   "loc": "Bengaluru",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754447005",
+   "posted": 1798448834000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/assurant/jobs/summer-2027-intern-talent-acquisition-3623581272",
    "src": "himalayas",
    "srcLabel": "Himalayas",
-   "company": "Konecta Brasil",
-   "title": "Remoto!! Chiclayo/Atención al cliente/Turno mañana/S/1230 + variable - Chiclayo/",
+   "company": "Assurant",
+   "title": "Summer 2027 Intern: Talent Acquisition",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/assurant/jobs/summer-2027-intern-talent-acquisition-3623581272?utm_source=api",
+   "posted": 1798448653000,
+   "tags": [
+    "Talent-Acquisition",
+    "Human-Resources",
+    "Recruiting-Intern",
+    "HR-Analytics",
+    "Intern"
+   ],
+   "desc": "The Assurant Internship Program is a 12-week immersive experience where interns do not sit on the sidelines.",
+   "salary": "USD20–22"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/selective-insurance/jobs/abuse-molestation-claims-adjuster-remote",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Selective Insurance",
+   "title": "Abuse/Molestation Claims Adjuster- Remote",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/selective-insurance/jobs/abuse-molestation-claims-adjuster-remote?utm_source=api",
+   "posted": 1798448633000,
+   "tags": [
+    "Claims-Adjuster",
+    "Liability-Claims-Specialist",
+    "Insurance-Claims-Examiner",
+    "Specialty-Claims",
+    "Full Time"
+   ],
+   "desc": "Job Description Selective is looking for a skilled claims professional to handle complex Abuse/Molestation Liability Specialty Claims.",
+   "salary": "USD124000–160000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/selective-insurance/jobs/complex-claims-specialist-remote",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Selective Insurance",
+   "title": "Complex Claims Specialist - Remote",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/selective-insurance/jobs/complex-claims-specialist-remote?utm_source=api",
+   "posted": 1798448560000,
+   "tags": [
+    "Claims-Specialist",
+    "Complex-Claims-Resolution-Specialist",
+    "Claims-Examiner",
+    "Property-And-Casualty-Claims",
+    "E&S-Claims-Specialist"
+   ],
+   "desc": "Job Description Selective Insurance is seeking an E&S Complex Claims Specialist to handle the company's most complex and challenging claims.",
+   "salary": "USD124000–160000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/assurant/jobs/associate-quality-assurance-coordinator-financial-services-2260092115",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Assurant",
+   "title": "Associate Quality Assurance Coordinator - Financial Services",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/assurant/jobs/associate-quality-assurance-coordinator-financial-services-2260092115?utm_source=api",
+   "posted": 1798448454000,
+   "tags": [
+    "Quality-Assurance-Coordinator",
+    "Quality-Assurance-Associate",
+    "Customer-Service-Quality-Analyst",
+    "Contact-Center-Quality-Assurance-Specialist",
+    "Full Time"
+   ],
+   "desc": "This position will be in our Financial Services Department.",
+   "salary": "USD19.08–30.53"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/assurant/jobs/software-architect-amazon-connect-ivr",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Assurant",
+   "title": "Software Architect (Amazon Connect - IVR)",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/assurant/jobs/software-architect-amazon-connect-ivr?utm_source=api",
+   "posted": 1798448426000,
+   "tags": [
+    "Software-Architect",
+    "Software-Engineer",
+    "Solutions-Architect",
+    "Cloud-Solutions-Architect",
+    "Contact-Center-Architect"
+   ],
+   "desc": "We are seeking a Lead Architect / Engineer to drive the technical transformation of our enterprise contact center to an AI-enabled Amazon Connect platform.",
+   "salary": "USD103800–173300"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/assurant/jobs/account-manager",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Assurant",
+   "title": "Account Manager",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/assurant/jobs/account-manager?utm_source=api",
+   "posted": 1798448426000,
+   "tags": [
+    "Account-Manager",
+    "Client-Account-Manager",
+    "Insurance-Account-Manager",
+    "Client-Services-Manager",
+    "Full Time"
+   ],
+   "desc": "Overview of Position Are you energized by bringing structure to complex client work, turning data into practical recommendations, and making sure important commitments reach the finish line?",
+   "salary": "USD56200–94100"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/assurant/jobs/employment-fraud-manager-3175808000",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Assurant",
+   "title": "Employment Fraud Manager",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/assurant/jobs/employment-fraud-manager-3175808000?utm_source=api",
+   "posted": 1798448403000,
+   "tags": [
+    "Employment-Fraud-Manager",
+    "Fraud-Manager",
+    "Financial-Crime-Investigators-Manager",
+    "HR-Risk-Manager",
+    "Risk-And-Compliance-Manager"
+   ],
+   "desc": "The Employment Fraud Risk Lead / Manager is a recognized subject matter expert responsible for establishing and leading a dedicated enterprise capability for the prevention, detection, escalation, response, reporting, and ongoing mitigation of employment-related fraud.",
+   "salary": "USD103800–173300"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/assurant/jobs/manager-contact-center-workforce-management-4265927500",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Assurant",
+   "title": "Manager, Contact Center Workforce Management",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/assurant/jobs/manager-contact-center-workforce-management-4265927500?utm_source=api",
+   "posted": 1798448376000,
+   "tags": [
+    "Workforce-Management-Manager",
+    "Contact-Center-Operations-Manager",
+    "Contact-Center-Manager",
+    "Workforce-Planning-Manager",
+    "Customer-Service-Operations-Manager"
+   ],
+   "desc": "Overview of Position When contact center demand changes, the right decisions in the moment make all the difference.",
+   "salary": "USD76800–128400"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/assurant/jobs/cybersecurity-compliance-analyst",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Assurant",
+   "title": "Cybersecurity Compliance Analyst",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/assurant/jobs/cybersecurity-compliance-analyst?utm_source=api",
+   "posted": 1798448363000,
+   "tags": [
+    "Cybersecurity-Analyst",
+    "Cybersecurity-Compliance-Analyst",
+    "Security-Compliance-Analyst",
+    "GRC-Analyst",
+    "Information-Security-Analyst"
+   ],
+   "desc": "The Cyber Security Analyst is responsible for supporting, defending and enhancing Assurant’s cybersecurity posture through the implementation and maintenance of security technologies, incident management and mitigation, compliance frameworks, identity and access management (IAM), and audit readiness.",
+   "salary": "USD76800–128400"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/selective-insurance/jobs/senior-total-loss-adjuster",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Selective Insurance",
+   "title": "Senior Total Loss Adjuster",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/selective-insurance/jobs/senior-total-loss-adjuster?utm_source=api",
+   "posted": 1798448355000,
+   "tags": [
+    "Total-Loss-Adjuster",
+    "Claims-Adjuster",
+    "Auto-Claims-Adjuster",
+    "Insurance-Claims-Adjuster",
+    "Property-Claims-Adjuster"
+   ],
+   "desc": "Job Description Investigates, negotiates and concludes by settlement or denial assigned auto claims through various methods of communication.",
+   "salary": "USD63000–81000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/selective-insurance/jobs/senior-workers-compensation-subrogation-claims-rep",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Selective Insurance",
+   "title": "Senior Workers' Compensation Subrogation Claims Rep",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/selective-insurance/jobs/senior-workers-compensation-subrogation-claims-rep?utm_source=api",
+   "posted": 1798448271000,
+   "tags": [
+    "Claims-Representative",
+    "Subrogation-Claims-Specialist",
+    "Workers-Compensation-Claims-Specialist",
+    "Insurance-Claims-Specialist",
+    "Full Time"
+   ],
+   "desc": "Job Description This position is responsible for the investigation and resolution of subrogation claims primarily for our Property, Homeowner, Workers Compensation, and General Liability lines of business.",
+   "salary": "USD63000–95000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/jll/jobs/svp-variable-technical-projects-data-centers",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "JLL",
+   "title": "SVP, Variable Technical Projects– Data Centers",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/jll/jobs/svp-variable-technical-projects-data-centers?utm_source=api",
+   "posted": 1798448228000,
+   "tags": [
+    "SVP",
+    "Data-Center-Project-Manager",
+    "Construction-Project-Manager",
+    "Technical-Program-Manager",
+    "Program-Manager"
+   ],
+   "desc": "JLL empowers you to shape a brighter way. Our people at JLL are shaping the future of real estate for a better world by combining world class services, advisory and technology for our clients.",
+   "salary": "USD250000–275000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/wevote/jobs/board-member-501-c-3",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "WeVote",
+   "title": "Board Member 501(c)(3)",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/wevote/jobs/board-member-501-c-3?utm_source=api",
+   "posted": 1798447630000,
+   "tags": [
+    "Board-Member",
+    "Nonprofit-Leadership",
+    "Nonprofit-Management",
+    "Civic-Engagement",
+    "Fundraising"
+   ],
+   "desc": "* Fraud and phishing warning * Please apply directly via our volunteering portal/ATS at Do not apply via any other job portals, aggregators, or sites, as your information may not be secure, or the role may no longer be accepting applications.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/harris/jobs/senior-manager-u-s-tax",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Harris",
+   "title": "Senior Manager, U.S. Tax",
+   "loc": "Canada",
+   "url": "https://himalayas.app/companies/harris/jobs/senior-manager-u-s-tax?utm_source=api",
+   "posted": 1798447142000,
+   "tags": [
+    "Tax-Manager",
+    "US-Tax-Management",
+    "Corporate-Tax",
+    "Tax-Compliance",
+    "Tax-Accounting"
+   ],
+   "desc": "Harris is seeking an experienced Senior Manager, U.",
+   "salary": "USD130000–170000"
+  },
+  {
+   "id": "gh:razorpaysoftwareprivatelimited-4757185005",
+   "src": "greenhouse",
+   "srcLabel": "Razorpay",
+   "company": "Razorpay",
+   "title": "Product Designer II",
+   "loc": "Bengaluru",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757185005",
+   "posted": 1798447091000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/dell/jobs/principal-consultant-ai-infrastructure-services-1093354322",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "dell",
+   "title": "Principal Consultant - AI Infrastructure Services",
+   "loc": "United Arab Emirates",
+   "url": "https://himalayas.app/companies/dell/jobs/principal-consultant-ai-infrastructure-services-1093354322?utm_source=api",
+   "posted": 1798447021000,
+   "tags": [
+    "Program-Manager",
+    "Technical-Program-Manager",
+    "Consultant",
+    "Infrastructure-Consultant",
+    "AI-Consultant"
+   ],
+   "desc": "Senior Program Manager - AI Infrastructure Services Today, every organization needs to be digital, powered by data, operating in a multi-cloud world and ready to adapt to whatever comes next.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/jeffco/jobs/principal-jeffco-virtual-academy",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Jeffco",
+   "title": "Principal - Jeffco Virtual Academy",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/jeffco/jobs/principal-jeffco-virtual-academy?utm_source=api",
+   "posted": 1798446675000,
+   "tags": [
+    "Principal",
+    "School-Principal",
+    "Virtual-School-Principal",
+    "Full Time"
+   ],
+   "desc": "About the School Jeffco Remote Learning About the Job Serve as principal for Jeffco’s Virtual Academy with responsibility for providing effective student on-line learning opportunities.",
+   "salary": "USD117945–164910"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/if-insurance/jobs/landbrugsassurandor-til-jylland-nord",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "If Insurance",
+   "title": "Landbrugsassurandør til Jylland Nord",
+   "loc": "Denmark",
+   "url": "https://himalayas.app/companies/if-insurance/jobs/landbrugsassurandor-til-jylland-nord?utm_source=api",
+   "posted": 1798446530000,
+   "tags": [
+    "Agricultural-Insurance-Advisor",
+    "Insurance-Advisor",
+    "Full Time"
+   ],
+   "desc": "Vil du have selvstændigt ansvar, frihed i hverdagen og solide muligheder for både faglig og personlig udvikling?",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-claro-atc-ventas-turno-tarde-gana-s-1830-trabaja-desde-ca-4215959244",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "MDY",
+   "title": "R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca",
    "loc": "Peru",
-   "url": "https://himalayas.app/companies/konecta-brasil/jobs/remoto-chiclayo-atencion-al-cliente-turno-manana-s-1230-variable-chiclayo?utm_source=api",
-   "posted": 1798361569000,
+   "url": "https://himalayas.app/companies/mdy/jobs/r-e-m-o-t-o-claro-atc-ventas-turno-tarde-gana-s-1830-trabaja-desde-ca-4215959244?utm_source=api",
+   "posted": 1798445501000,
    "tags": [
+    "Telemarketing-Representatives",
+    "Call-Center-Representative",
+    "Inside-Sales-Representative",
     "Customer-Service",
-    "Customer-Service-Advisor",
-    "Client-Services-Representative",
-    "Temporary"
+    "Full Time"
    ],
-   "desc": "¡Únete a la familia KONECTA! Estamos en búsqueda de nuevos talentos para incorporarse a nuestro equipo de ASESORES ¿QUÉ TE OFRECEMOS?",
-   "salary": "PEN1230–1230"
+   "desc": "¡BUSCAMOS EL MEJOR TALENTO! ÚNETE AL EQUIPO DE CLARO PERÚ Somos MDY, Call Center con más de 28 años en el rubro de las Telecomunicaciones.",
+   "salary": "PEN1830–1830"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/cube-care/jobs/b2b-sales-representative-lebanon-based-remote-work-3819444227",
+   "id": "himalayas:https://himalayas.app/companies/mercor/jobs/biophysics-researcher-fully-remote-up-to-110-hr-7671978670",
    "src": "himalayas",
    "srcLabel": "Himalayas",
-   "company": "Cube Care",
-   "title": "B2B Sales Representative - Lebanon-based Remote Work",
-   "loc": "Lebanon",
-   "url": "https://himalayas.app/companies/cube-care/jobs/b2b-sales-representative-lebanon-based-remote-work-3819444227?utm_source=api",
-   "posted": 1798361310000,
+   "company": "Mercor",
+   "title": "Biophysics Researcher - Fully Remote | Up to $110/hr",
+   "loc": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+   "url": "https://himalayas.app/companies/mercor/jobs/biophysics-researcher-fully-remote-up-to-110-hr-7671978670?utm_source=api",
+   "posted": 1798444025000,
    "tags": [
-    "B2B-Sales-Representative",
-    "Sales",
-    "Account-Executive",
+    "Biophysics-Researcher",
+    "Computational-Physicist",
+    "Research-Scientist",
+    "Scientific-Researcher",
+    "Contractor"
+   ],
+   "desc": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+   "salary": "USD80–110"
+  },
+  {
+   "id": "lv:meesho-d1aa34f0-3db4-4ba0-bf2b-896bc77f2b1d",
+   "src": "lever",
+   "srcLabel": "Meesho",
+   "company": "Meesho",
+   "title": "Senior Manager - Business Advisory",
+   "loc": "Bangalore, Karnataka",
+   "url": "https://jobs.lever.co/meesho/d1aa34f0-3db4-4ba0-bf2b-896bc77f2b1d",
+   "posted": 1798443677331,
+   "tags": [
+    "Controllership",
+    "Full Time Employee"
+   ],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "lv:meesho-3601cbe1-9945-4b56-bd38-be35dbe68ee2",
+   "src": "lever",
+   "srcLabel": "Meesho",
+   "company": "Meesho",
+   "title": "Senior Manager- Direct Taxation",
+   "loc": "Bangalore, Karnataka",
+   "url": "https://jobs.lever.co/meesho/3601cbe1-9945-4b56-bd38-be35dbe68ee2",
+   "posted": 1798443292286,
+   "tags": [
+    "Taxation",
+    "Full Time Employee"
+   ],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/curley-haines-group/jobs/business-development-representative-commercial-solar-remote-commission-only",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Curley & Haines Group",
+   "title": "Business Development Representative – Commercial Solar (Remote, Commission Only)",
+   "loc": "United Kingdom",
+   "url": "https://himalayas.app/companies/curley-haines-group/jobs/business-development-representative-commercial-solar-remote-commission-only?utm_source=api",
+   "posted": 1798443004000,
+   "tags": [
     "Business-Development-Representative",
-    "Full Time"
-   ],
-   "desc": "Why Choose Cube Care? Cube Care is a leading US-based company in the custom-manufacturing industry and we're looking for driven individuals who OWNS IT, SERVE OTHERS, and want to build a long-term career - We offer more than just a job.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/oura-health-ltd/jobs/manager-gtm-fp-a",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Oura Health Ltd",
-   "title": "Manager, GTM FP&A",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/oura-health-ltd/jobs/manager-gtm-fp-a?utm_source=api",
-   "posted": 1798361226000,
-   "tags": [
-    "FP&A-Manager",
-    "Financial-Planning-And-Analysis-Manager",
-    "Finance-Manager",
-    "Forecasting-Manager",
-    "Full Time"
-   ],
-   "desc": "Our mission at ŌURA is to empower every person to own their inner potential.",
-   "salary": "USD117300–169000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/samsara/jobs/specialist-seller-enterprise-select-ai-products-6764945843",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Samsara",
-   "title": "Specialist Seller - Enterprise Select AI Products",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/samsara/jobs/specialist-seller-enterprise-select-ai-products-6764945843?utm_source=api",
-   "posted": 1798361226000,
-   "tags": [
-    "Enterprise-Account-Executive",
-    "Sales-Specialist",
-    "Product-Specialist",
-    "Solution-Sales-Specialist",
-    "Full Time"
-   ],
-   "desc": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations.",
-   "salary": "USD350000–350000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/danaher/jobs/application-scientist",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Danaher",
-   "title": "Application Scientist",
-   "loc": "China",
-   "url": "https://himalayas.app/companies/danaher/jobs/application-scientist?utm_source=api",
-   "posted": 1798361192000,
-   "tags": [
-    "Application-Scientist",
-    "Applications-Engineer",
-    "Applications-Scientist",
-    "Technical-Product-Specialist",
-    "Product-Demonstration-Engineer"
-   ],
-   "desc": "Assesses potential application of company products to meet customer needs pre and/or post-sales and prepares detailed product specifications for the development and implementation of customer products/applications/solutions in alignment with manufacturer stated specifications.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/tgp/jobs/sdr-colombia",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "TGP",
-   "title": "SDR Colombia",
-   "loc": "Colombia",
-   "url": "https://himalayas.app/companies/tgp/jobs/sdr-colombia?utm_source=api",
-   "posted": 1798360724000,
-   "tags": [
     "Sales-Development-Representative",
-    "SDR",
-    "B2B-Sales-Representative",
-    "Lead-Generation-Specialist",
+    "Sales",
+    "Solar-Sales-Representative",
+    "Contractor"
+   ],
+   "desc": "About CH Group We make the energy market honest. Ask five solar installers for a quote and you'll get five different sets of assumptions.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/equixly/jobs/customer-success-manager",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Equixly",
+   "title": "Customer Success Manager",
+   "loc": "Italy",
+   "url": "https://himalayas.app/companies/equixly/jobs/customer-success-manager?utm_source=api",
+   "posted": 1798442628000,
+   "tags": [
+    "Customer-Success-Manager",
+    "Account-Manager",
+    "Technical-Account-Manager",
+    "Full Time"
+   ],
+   "desc": "About the role We are hiring our first Customer Success Manager for Southern Europe to own the relationship with our customers after the sale.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/scalify/jobs/b2b-cold-email-linkedin-specialist",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Scalify",
+   "title": "B2B Cold Email & LinkedIn Specialist",
+   "loc": "Philippines",
+   "url": "https://himalayas.app/companies/scalify/jobs/b2b-cold-email-linkedin-specialist?utm_source=api",
+   "posted": 1798442562000,
+   "tags": [
+    "Cold-Email-Specialist",
+    "Cold-Email-Outreach-Specialist",
+    "B2B-Lead-Generation-Specialist",
+    "LinkedIn-Specialist",
+    "Cold-Email-Outreach"
+   ],
+   "desc": "Must have: hands-on command of AI tools such as Claude and GPT, and strong technical aptitude.",
+   "salary": "USD15–100"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/scalify/jobs/b2b-meta-ads-creative-specialist",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Scalify",
+   "title": "B2B Meta Ads & Creative Specialist",
+   "loc": "Philippines",
+   "url": "https://himalayas.app/companies/scalify/jobs/b2b-meta-ads-creative-specialist?utm_source=api",
+   "posted": 1798442530000,
+   "tags": [
+    "B2B-Meta-Ads-Creative-Producer",
+    "Meta-Ads-Specialist",
+    "Meta-Advertising-Specialist",
+    "Meta-Ads-Creative-Lead",
+    "Meta-PPC-Specialist"
+   ],
+   "desc": "Must have: hands-on command of AI tools such as Claude and GPT, and strong technical aptitude.",
+   "salary": "USD15–100"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/scalify/jobs/b2b-meta-ads-creative-lead",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Scalify",
+   "title": "B2B Meta Ads & Creative Lead",
+   "loc": "Moldova, Ukraine",
+   "url": "https://himalayas.app/companies/scalify/jobs/b2b-meta-ads-creative-lead?utm_source=api",
+   "posted": 1798442500000,
+   "tags": [
+    "B2B-Meta-Ads-Creative-Producer",
+    "Meta-Ads-Creative-Lead",
+    "Meta-Media-Buyer",
+    "Meta-Advertising-Director",
+    "Meta-Ads-Copywriter"
+   ],
+   "desc": "Must have: hands-on command of AI tools such as Claude and GPT, and strong technical aptitude.",
+   "salary": "USD15–100"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/scalify/jobs/b2b-outbound-operator-client-lead",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Scalify",
+   "title": "B2B Outbound Operator & Client Lead",
+   "loc": "Moldova, Ukraine",
+   "url": "https://himalayas.app/companies/scalify/jobs/b2b-outbound-operator-client-lead?utm_source=api",
+   "posted": 1798442483000,
+   "tags": [
+    "Outbound-Sales-Team-Lead",
+    "Outbound-SDR-Team-Lead",
+    "Outbound-Sales-Operations-Manager",
+    "Outbound-Sales-Lead",
+    "Outbound-Operations-Manager"
+   ],
+   "desc": "Must have: hands-on command of AI tools such as Claude and GPT, and strong technical aptitude.",
+   "salary": "USD15–100"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/partner-service-sac/jobs/campana-ventas-123-remoto-turnos-tarde-full-time-y-semi-full-comisiones",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Partner Service SAC",
+   "title": "¡Campaña Ventas 123 Remoto! / Turnos Tarde / Full Time y Semi Full / Comisiones ",
+   "loc": "Peru",
+   "url": "https://himalayas.app/companies/partner-service-sac/jobs/campana-ventas-123-remoto-turnos-tarde-full-time-y-semi-full-comisiones?utm_source=api",
+   "posted": 1798442321000,
+   "tags": [
+    "Sales",
+    "Customer-Service",
+    "Telesales-Representative",
+    "Contractor"
+   ],
+   "desc": "🚨 ¡TRABAJA EN PARTNER SERVICE Y GANA MÁS DE LO QUE IMAGINAS!",
+   "salary": "PEN922.5–1230"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/growing-up/jobs/it-business-partner-operaciones-6560",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Growing Up",
+   "title": "IT BUSINESS PARTNER OPERACIONES #6560",
+   "loc": "Spain",
+   "url": "https://himalayas.app/companies/growing-up/jobs/it-business-partner-operaciones-6560?utm_source=api",
+   "posted": 1798442320000,
+   "tags": [
+    "IT-Business-Partner",
+    "Operations-IT-Business-Partner",
+    "Business-Analyst",
+    "Digital-Transformation-Consultant",
+    "Business-Process-Analyst"
+   ],
+   "desc": "Cuál será tu reto? Trabajarás codo con codo con los equipos de operaciones y de procesos para comprender sus necesidades, analizar cómo trabajan actualmente y ayudarles a transformarlos para que sean más eficientes, ágiles y conectados.",
+   "salary": "EUR45000–55000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/sales-team-leader",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Sales Team leader",
+   "loc": "South Africa",
+   "url": "https://himalayas.app/companies/veolia/jobs/sales-team-leader?utm_source=api",
+   "posted": 1798441757000,
+   "tags": [
+    "Sales-Team-Leader",
+    "Sales-Leader",
+    "Regional-Sales-Manager",
+    "Sales-Manager",
+    "Business-Development-Manager"
+   ],
+   "desc": "• Develop and execute sales strategies to expand market share and revenue within the Sub Sahara region.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/account-manager-acquisition-small-medium-accounts-limburg",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Account Manager Acquisition Small-Medium Accounts Limburg",
+   "loc": "Belgium",
+   "url": "https://himalayas.app/companies/veolia/jobs/account-manager-acquisition-small-medium-accounts-limburg?utm_source=api",
+   "posted": 1798441711000,
+   "tags": [
+    "Account-Manager",
+    "Sales",
+    "Business-Development-Manager",
+    "Environmental-Services-Sales-Manager",
+    "Full Time"
+   ],
+   "desc": "• Je bent verantwoordelijk voor de uitbouw van onze dienstverlening bij onze Small & Medium accounts.",
+   "salary": "EUR3400–5100"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/account-representative-4818109672",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Account Representative",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/veolia/jobs/account-representative-4818109672?utm_source=api",
+   "posted": 1798441642000,
+   "tags": [
+    "Account-Manager",
+    "Account-Representative",
+    "Technical-Sales-Representative",
+    "Sales",
+    "Full Time"
+   ],
+   "desc": "Join Veolia as an Account Manager or Account Representative in our Chemical Solutions and Monitoring (CSM) division and be at the forefront of innovation and sustainability!",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/manager-regulatory-business-utilities",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Manager Regulatory Business - Utilities",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/veolia/jobs/manager-regulatory-business-utilities?utm_source=api",
+   "posted": 1798441614000,
+   "tags": [
+    "Regulatory-Affairs-Manager",
+    "Utility-Regulatory-Manager",
+    "Rate-Case-Manager",
+    "Regulatory-Business-Manager",
+    "Utility-Rate-Manager"
+   ],
+   "desc": "Position Purpose: The Manager, Regulatory Business - Utilities, under the general direction of the Sr.",
+   "salary": "USD145000–160000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/sales-growth-leader-water-technologies",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Sales Growth Leader - Water Technologies",
+   "loc": "Ireland",
+   "url": "https://himalayas.app/companies/veolia/jobs/sales-growth-leader-water-technologies?utm_source=api",
+   "posted": 1798441507000,
+   "tags": [
+    "Sales-Manager",
+    "Business-Development-Manager",
+    "Technical-Sales-Manager",
+    "Account-Executive",
+    "Regional-Sales-Manager"
+   ],
+   "desc": "**This role is a filed / remote based role with a requirement to travel nationwide across Ireland - willingness to travel nationwide is a critical element of this role** Working with both the Growth Sales Team and local Account Management Teams, the Growth Leader is responsible for growing the business, building a solid pipeline of new driveway opportunities and executing sales plans assigned with",
+   "salary": "EUR50000–60000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/document-controller-water-technologies-3526183271",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Document Controller - Water Technologies",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/veolia/jobs/document-controller-water-technologies-3526183271?utm_source=api",
+   "posted": 1798441456000,
+   "tags": [
+    "Document-Controller",
+    "Engineering-Document-Control",
+    "Document-Control-Specialist",
+    "Full Time"
+   ],
+   "desc": "Document Controllers support the engineering department in maintaining quality documentation standards and tracking engineering deliverables.",
+   "salary": "USD29–32"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/signifyd/jobs/sr-business-development-representative-strategic",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Signifyd",
+   "title": "Sr. Business Development Representative - Strategic",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/signifyd/jobs/sr-business-development-representative-strategic?utm_source=api",
+   "posted": 1798441448000,
+   "tags": [
+    "Business-Development-Representative",
+    "Sales-Development-Representative",
+    "Strategic-Business-Development-Representative",
+    "Senior-Enterprise-Business-Development-Representative",
+    "Inside-Sales"
+   ],
+   "desc": "At Signifyd, we help merchants confidently grow their businesses by building trusted relationships with their customers.",
+   "salary": "USD70000–80000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/gestionnaire-de-compte-account-manager-traitement-des-eaux-industrielles-indus",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Gestionnaire de compte/Account Manager - Traitement des eaux industrielles/Indus",
+   "loc": "Canada",
+   "url": "https://himalayas.app/companies/veolia/jobs/gestionnaire-de-compte-account-manager-traitement-des-eaux-industrielles-indus?utm_source=api",
+   "posted": 1798441420000,
+   "tags": [
+    "Account-Manager",
+    "Technical-Account-Manager",
+    "Technical-Sales-Manager",
+    "Sales-Engineer",
+    "Water-Treatment-Specialist"
+   ],
+   "desc": "English follows Nous recherchons un(e) Gestionnaire de compte expérimenté(e) au sein de la division CSM pour travailler en étroite collaboration avec une variété de clients afin de concevoir des solutions avancées de traitement chimique des eaux industrielles et des procédés.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/account-manager-chemical-water-treatment-solutions-3348221137",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Account Manager - Chemical Water Treatment Solutions",
+   "loc": "Canada",
+   "url": "https://himalayas.app/companies/veolia/jobs/account-manager-chemical-water-treatment-solutions-3348221137?utm_source=api",
+   "posted": 1798441334000,
+   "tags": [
+    "Account-Manager",
+    "Technical-Sales-Representative",
+    "Account-Representative",
+    "Account-Associate",
+    "Full Time"
+   ],
+   "desc": "***To be considered for this role, you need account management experience with water treatment, chemicals- focused business and technical sales experience.",
+   "salary": "CAD74675–100000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/commercial-manager-epp",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Commercial Manager (EPP)",
+   "loc": "Argentina",
+   "url": "https://himalayas.app/companies/veolia/jobs/commercial-manager-epp?utm_source=api",
+   "posted": 1798441259000,
+   "tags": [
+    "Commercial-Manager",
+    "Business-Development-Manager",
+    "Sales-Manager",
+    "Key-Account-Manager",
+    "Full Time"
+   ],
+   "desc": "The new Commercial Manager for Argentina will lead VEOLIA's strategic regional expansion across the Energy (Oil & Gas), Mining, and Fertilizer sectors, positioning our advanced water and wastewater treatment technologies at the center of the country's multi-billion dollar industrial boom.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/partner-service-sac/jobs/asesor-de-ventas-rubro-financiero-para-alfin-capa-corta-sab-hasta-las-3pm",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Partner Service SAC",
+   "title": "Asesor de ventas rubro financiero para Alfin / capa corta / sáb hasta las 3pm - ",
+   "loc": "Peru",
+   "url": "https://himalayas.app/companies/partner-service-sac/jobs/asesor-de-ventas-rubro-financiero-para-alfin-capa-corta-sab-hasta-las-3pm?utm_source=api",
+   "posted": 1798441213000,
+   "tags": [
+    "Asesor-De-Ventas",
+    "Representante-De-Ventas",
+    "Asesor-Financiero",
+    "Credit-Manager",
+    "Full Time"
+   ],
+   "desc": "Hola, te saludamos del área de selección de PARTNER SERVICE!",
+   "salary": "PEN1130–1130"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/sr-process-engineering-technical-leader",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Sr. Process Engineering Technical Leader",
+   "loc": "Canada, United States",
+   "url": "https://himalayas.app/companies/veolia/jobs/sr-process-engineering-technical-leader?utm_source=api",
+   "posted": 1798441193000,
+   "tags": [
+    "Process-Engineer",
+    "Environmental-Engineer",
+    "Water-Treatment-Engineer",
+    "Technical-Project-Lead",
+    "Full Time"
+   ],
+   "desc": "This position can be remote and based from anywhere in North America The Project Technical Leader is a senior technical and leadership role responsible for developing and delivering complete water, wastewater, and waste treatment solutions for Microelectronics and Industrial customers.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/project-engineer",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Project Engineer",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/veolia/jobs/project-engineer?utm_source=api",
+   "posted": 1798441186000,
+   "tags": [
+    "Lead-Engineer",
+    "Project-Engineer",
+    "Engineering-Project-Manager",
+    "Engineering-Manager",
+    "Full Time"
+   ],
+   "desc": "Job Description The Lead Engineer (LE) is accountable for multi-disciplinary engineering deliverables to our customers for custom municipal and industrial treatment systems.",
+   "salary": "USD107924–131649"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/sr-mechanical-electrical-installation-category-manager-2806700094",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Sr. Mechanical & Electrical Installation Category Manager",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/veolia/jobs/sr-mechanical-electrical-installation-category-manager-2806700094?utm_source=api",
+   "posted": 1798441175000,
+   "tags": [
+    "Category-Manager",
+    "Procurement-Manager",
+    "Contract-Manager",
+    "Construction-Procurement-Manager",
+    "Project-Manager"
+   ],
+   "desc": "Job Summary: The Senior Regional Commercial Category Manager - Mechanical & Electrical Installations is a new role for the Projects Business Line, in response to market and client preferences for EP+ delivery models, and will lead strategic procurement and category management for specialized, high-value electrical and mechanical installation activities across North American projects.",
+   "salary": "USD110000–120000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/global-noram-csm-supply-chain-leader",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Global & NORAM CSM Supply Chain Leader",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/veolia/jobs/global-noram-csm-supply-chain-leader?utm_source=api",
+   "posted": 1798441121000,
+   "tags": [
+    "Supply-Chain-Lead",
+    "Supply-Chain-Director",
+    "Global-Supply-Chain-Director",
+    "Manufacturing-Operations-Director",
+    "Supply-Chain-Manager"
+   ],
+   "desc": "The Global CSM Supply Chain Leader is responsible for driving operational excellence and performance across the CSM global manufacturing, logistics, and warehousing network.",
+   "salary": "USD185000–235000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/kanzlei-dawood/jobs/rechtsanwalt-m-w-d-auf-selbstandiger-basis-u-a-versicherungsrecht-arbeitsrec",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Kanzlei Dawood",
+   "title": "Rechtsanwalt (m/w/d) auf selbständiger Basis u.a Versicherungsrecht / Arbeitsrec",
+   "loc": "Germany",
+   "url": "https://himalayas.app/companies/kanzlei-dawood/jobs/rechtsanwalt-m-w-d-auf-selbstandiger-basis-u-a-versicherungsrecht-arbeitsrec?utm_source=api",
+   "posted": 1798441104000,
+   "tags": [
+    "Rechtsanwalt",
+    "Freelance-Lawyer",
+    "Insurance-Law-Attorney",
+    "Arbeitsrecht",
+    "Contractor"
+   ],
+   "desc": "Du möchtest anwaltlich eigenständig arbeiten, aber nicht deine Zeit mit Mandantenakquise, Kanzleiorganisation und administrativen Aufgaben verbringen?",
+   "salary": "EUR65–129"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/data-center-electrical-commissioning-project-manager-7758695136",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Data Center Electrical Commissioning - Project Manager",
+   "loc": "Canada",
+   "url": "https://himalayas.app/companies/veolia/jobs/data-center-electrical-commissioning-project-manager-7758695136?utm_source=api",
+   "posted": 1798440439000,
+   "tags": [
+    "Project-Manager",
+    "Commissioning-Project-Manager",
+    "Electrical-Project-Manager",
+    "MEP-Project-Manager",
+    "Data-Center-Project-Manager"
+   ],
+   "desc": "Position Purpose: Veolia is seeking a Data Center Electrical Commissioning - Project Manager to join its Mission Critical department.",
+   "salary": "CAD100000–150000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/2u/jobs/product-support-specialist-i",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "2U",
+   "title": "Product Support Specialist I",
+   "loc": "South Africa",
+   "url": "https://himalayas.app/companies/2u/jobs/product-support-specialist-i?utm_source=api",
+   "posted": 1798440434000,
+   "tags": [
+    "Product-Support-Specialist",
+    "Technical-Support-Specialist",
+    "Customer-Support-Specialist",
+    "Support-Specialist",
+    "Full Time"
+   ],
+   "desc": "At 2U, we are all in on purpose. We are motivated by our mission – to make learning limitless– and connected by our shared passion to deliver world-class higher education at scale.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/veolia/jobs/senior-data-center-project-manager-electrical-commissioning",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Veolia",
+   "title": "Senior Data Center Project Manager, Electrical Commissioning",
+   "loc": "Canada",
+   "url": "https://himalayas.app/companies/veolia/jobs/senior-data-center-project-manager-electrical-commissioning?utm_source=api",
+   "posted": 1798439956000,
+   "tags": [
+    "Commissioning-Project-Manager",
+    "Data-Center-Project-Manager",
+    "Electrical-Commissioning-Manager",
+    "Project-Manager",
+    "Full Time"
+   ],
+   "desc": "Senior Data Center Commissioning Project Manager to join its Mission Critical department.",
+   "salary": "CAD130000–180000"
+  },
+  {
+   "id": "gh:razorpaysoftwareprivatelimited-4764211005",
+   "src": "greenhouse",
+   "srcLabel": "Razorpay",
+   "company": "Razorpay",
+   "title": "Analyst, Financial Operations",
+   "loc": "Bengaluru",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764211005",
+   "posted": 1798439830000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:elastic-8486320",
+   "src": "greenhouse",
+   "srcLabel": "Elastic",
+   "company": "Elastic",
+   "title": "Senior Platform Engineer, RevTech Engineering",
+   "loc": "United States",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320",
+   "posted": 1798438053000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/smava/jobs/call-center-agent-kreditabsicherung-im-homeoffice-w-m-d",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "smava",
+   "title": "Call Center Agent - Kreditabsicherung im Homeoffice (w/m/d) ",
+   "loc": "Germany",
+   "url": "https://himalayas.app/companies/smava/jobs/call-center-agent-kreditabsicherung-im-homeoffice-w-m-d?utm_source=api",
+   "posted": 1798437944000,
+   "tags": [
+    "Call-Center-Representative",
+    "Telesales",
+    "Insurance-Sales",
+    "Sales",
+    "Full Time"
+   ],
+   "desc": "Du willst etwas erreichen? Dann mach. smava ist Deutschlands Online-Kreditvergleich — wir machen Kredite transparent, fair und günstig.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/klearnow-ai/jobs/customer-solutions-architect",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "KlearNow.ai",
+   "title": "Customer Solutions Architect",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/klearnow-ai/jobs/customer-solutions-architect?utm_source=api",
+   "posted": 1798437715000,
+   "tags": [
+    "Customer-Solutions-Architect",
+    "Solutions-Architect",
+    "Solutions-Engineer",
+    "Technical-Account-Manager",
+    "Implementation-Specialist"
+   ],
+   "desc": "KlearNow. AI is redefining trade compliance and customs brokerage through intelligent automation.",
+   "salary": "USD125000–150000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/boomering-inc/jobs/senior-commercial-estimator",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Boomering Inc",
+   "title": "Senior Commercial Estimator",
+   "loc": "Philippines",
+   "url": "https://himalayas.app/companies/boomering-inc/jobs/senior-commercial-estimator?utm_source=api",
+   "posted": 1798437119000,
+   "tags": [
+    "Commercial-Estimator",
+    "Construction-Estimator",
+    "Quantity-Surveyor",
+    "Cost-Manager",
+    "Tender-Manager"
+   ],
+   "desc": "Employment Type: Full Time Work Setup: Work from Home Work Schedule: Monday – Friday; 03:00 PM – 12:00 AM PH Time Zone (Mid Shift) Holidays to follow: United Kingdom (UK) Salary Budget: Php 80,000.",
+   "salary": "PHP80000–90000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/bcd-travel/jobs/travel-consultant-iii-part-time-us-virtual-noam-8781488037",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "BCD Travel",
+   "title": "Travel Consultant III - Part Time (US, Virtual, NOAM)",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/bcd-travel/jobs/travel-consultant-iii-part-time-us-virtual-noam-8781488037?utm_source=api",
+   "posted": 1798437067000,
+   "tags": [
+    "Travel-Consultant",
+    "Travel-Advisor",
+    "Flight-Reservation-Specialist",
     "Part Time"
    ],
-   "desc": "¿Quiénes somos? Somos TGP (The Growth Pro), la mejor agencia de prospección de ventas de LATAM.",
+   "desc": "Shape what's next with BCD Travel Consultant III (Remote) Part time, United States This is a part-time role scheduled for 24-30 hours per week.",
+   "salary": "USD22.6–28.85"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/smava/jobs/versicherungsspezialist-kredit-im-homeoffice-w-m-d",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "smava",
+   "title": "Versicherungsspezialist - Kredit im Homeoffice (w/m/d)",
+   "loc": "Germany",
+   "url": "https://himalayas.app/companies/smava/jobs/versicherungsspezialist-kredit-im-homeoffice-w-m-d?utm_source=api",
+   "posted": 1798436825000,
+   "tags": [
+    "Versicherungsspezialist",
+    "Insurance-Sales-Specialist",
+    "Credit-Protection-Specialist",
+    "Telesales-Representative",
+    "Full Time"
+   ],
+   "desc": "Du willst etwas erreichen? Dann mach. smava ist Deutschlands Online-Kreditvergleich — wir machen Kredite transparent, fair und günstig.",
    "salary": ""
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-7691036395",
+   "id": "himalayas:https://himalayas.app/companies/smava/jobs/kundenberater-kreditabsicherung-im-homeoffice-w-m-d",
    "src": "himalayas",
    "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record POV Videos with Your Phone",
-   "loc": "Poland",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-7691036395?utm_source=api",
-   "posted": 1798360533000,
+   "company": "smava",
+   "title": "Kundenberater - Kreditabsicherung im Homeoffice (w/m/d)",
+   "loc": "Germany",
+   "url": "https://himalayas.app/companies/smava/jobs/kundenberater-kreditabsicherung-im-homeoffice-w-m-d?utm_source=api",
+   "posted": 1798436825000,
    "tags": [
-    "Video-Content-Creator",
-    "Freelance-Video-Producer",
-    "Social-Media-Video-Creator",
+    "Customer-Advisor",
+    "Sales-Advisor",
+    "Insurance-Advisor",
+    "Credit-Advisory",
+    "Full Time"
+   ],
+   "desc": "Hey hey Kommunikationsprofi – wir suchen dich! Ob Urlaub, Auto oder neue Möbel - smava hilft bei der Finanzierung vieler Wünsche und vermittelt als Online - Vergleichsportal Kredite zwischen Kund*in und Partnerbank.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/smava/jobs/absicherungsspezialist-kredit-im-homeoffice-w-m-d",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "smava",
+   "title": "Absicherungsspezialist - Kredit im Homeoffice (w/m/d)",
+   "loc": "Germany",
+   "url": "https://himalayas.app/companies/smava/jobs/absicherungsspezialist-kredit-im-homeoffice-w-m-d?utm_source=api",
+   "posted": 1798436824000,
+   "tags": [
+    "Kreditberater",
+    "Versicherungsberater",
+    "Telefonverkauf",
+    "Sales",
+    "Full Time"
+   ],
+   "desc": "Hey hey Kommunikationsprofi – wir suchen dich! Ob Urlaub, Auto oder neue Möbel - smava hilft bei der Finanzierung vieler Wünsche und vermittelt als Online - Vergleichsportal Kredite zwischen Kund*in und Partnerbank.",
+   "salary": ""
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/formidable/jobs/chief-growth-officer",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Formidable",
+   "title": "Chief Growth Officer",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/formidable/jobs/chief-growth-officer?utm_source=api",
+   "posted": 1798436507000,
+   "tags": [
+    "Chief-Growth-Officer",
+    "Growth-Marketing-Director",
+    "Marketing-Director",
+    "Brand-Strategy-Director",
+    "Communications-Director"
+   ],
+   "desc": "About the Organization We are a stealth team building an ambitious cross-partisan political venture to make American democracy more open, competitive, and responsive.",
+   "salary": "USD250000–250000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/formidable/jobs/chief-technology-officer",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "Formidable",
+   "title": "Chief Technology Officer",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/formidable/jobs/chief-technology-officer?utm_source=api",
+   "posted": 1798436338000,
+   "tags": [
+    "Chief-Technology-Officer",
+    "Technology-Executive",
+    "VP-Of-Engineering",
+    "Head-of-Engineering",
     "Contractor"
    ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
+   "desc": "About the Organization We are a stealth team building an ambitious cross-partisan political venture to make American democracy more open, competitive, and responsive.",
+   "salary": "USD250000–250000"
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/teradyne/jobs/ai-platform-architect-teradyne-india-remote-india-in",
+   "id": "himalayas:https://himalayas.app/companies/augo/jobs/affiliate-program-manager-tiktok-shop",
    "src": "himalayas",
    "srcLabel": "Himalayas",
-   "company": "Teradyne",
-   "title": "AI Platform Architect (Teradyne, India) (Remote, India, IN)",
-   "loc": "India",
-   "url": "https://himalayas.app/companies/teradyne/jobs/ai-platform-architect-teradyne-india-remote-india-in?utm_source=api",
-   "posted": 1798360414000,
-   "tags": [
-    "AI-Platform-Architect",
-    "AI-Solutions-Architect",
-    "AI-Platform-Engineer",
-    "Enterprise-AI-Architect",
-    "Cloud-AI-Architect"
-   ],
-   "desc": "Job Title: AI Platform Architect Reports to: Enterprise AI Architect Our Purpose TERADYNE, where experience meets innovation and driving excellence in every connection.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/digihyre/jobs/senior-marketing-launch-lead-german-speaking-d2c-e-commerce-204100101",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "DigiHyre",
-   "title": "Senior Marketing & Launch Lead, German Speaking (D2C E-Commerce)",
-   "loc": "Turkey",
-   "url": "https://himalayas.app/companies/digihyre/jobs/senior-marketing-launch-lead-german-speaking-d2c-e-commerce-204100101?utm_source=api",
-   "posted": 1798360398000,
-   "tags": [
-    "Marketing-Lead",
-    "eCommerce-Marketing-Manager",
-    "Growth-Marketing-Manager",
-    "Digital-Marketing-Manager",
-    "Product-Launch-Manager"
-   ],
-   "desc": "Full-time, fully remote, long-term. Fluent German and English required.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/rhodium-group/jobs/robotics-industry-experts",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Rhodium Group",
-   "title": "Robotics Industry Experts",
+   "company": "AUGO",
+   "title": "Affiliate Program Manager - TikTok Shop",
    "loc": "United States",
-   "url": "https://himalayas.app/companies/rhodium-group/jobs/robotics-industry-experts?utm_source=api",
-   "posted": 1798360291000,
+   "url": "https://himalayas.app/companies/augo/jobs/affiliate-program-manager-tiktok-shop?utm_source=api",
+   "posted": 1798436303000,
    "tags": [
-    "Robotics-Consultant",
-    "Robotics-Industry-Expert",
-    "Technical-Research-Consultant",
-    "Supply-Chain-Analyst",
-    "Market-Research-Analyst"
+    "Affiliate-Program-Manager",
+    "Influencer-Marketing-Manager",
+    "Creator-Partnerships-Manager",
+    "TikTok-Shop-Manager",
+    "eCommerce-Marketing-Manager"
    ],
-   "desc": "Rhodium Group is expanding our Corporate Advisory team.",
+   "desc": "Full-Time · Remote · US-Based About AUGO Take life to go.",
    "salary": ""
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-9656492066",
+   "id": "himalayas:https://himalayas.app/companies/augo/jobs/director-of-tiktok-shop",
    "src": "himalayas",
    "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record First-Person Videos of Everyday Tasks",
-   "loc": "Czechia",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-9656492066?utm_source=api",
-   "posted": 1798360140000,
+   "company": "AUGO",
+   "title": "Director of TikTok Shop",
+   "loc": "Argentina, Colombia, Mexico, Philippines",
+   "url": "https://himalayas.app/companies/augo/jobs/director-of-tiktok-shop?utm_source=api",
+   "posted": 1798436205000,
    "tags": [
-    "Video-Creator",
-    "Content-Creator",
-    "AI-Data-Collector",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/maxisend/jobs/analista-de-prevencion-de-fraude-home-office",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "MaxiSend",
-   "title": "Analista de Prevención de Fraude - Home Office",
-   "loc": "Mexico",
-   "url": "https://himalayas.app/companies/maxisend/jobs/analista-de-prevencion-de-fraude-home-office?utm_source=api",
-   "posted": 1798359873000,
-   "tags": [
-    "Fraud-Prevention-Analyst",
-    "Fraud-Analyst",
-    "Risk-Analyst",
+    "E-Commerce-Operations-Assistant",
+    "E-Commerce-Operations",
+    "Amazon-Operations-Specialist",
+    "Marketplace-Operations",
     "Full Time"
    ],
-   "desc": "Misión: Previene, detecta y mitiga fraudes, protege activos y reputación, y asegura cumplimiento y confianza en la empresa.",
-   "salary": "MXN12600–15700"
+   "desc": "Ecommerce Operations Assistant Full-Time · Remote About AUGO Take life to go.",
+   "salary": ""
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/accenture/jobs/end-to-end-clinical-supply-chain-transformation-consultant",
+   "id": "himalayas:https://himalayas.app/companies/augo/jobs/tiktok-shop-growth-manager",
    "src": "himalayas",
    "srcLabel": "Himalayas",
-   "company": "Accenture",
-   "title": "End-to-End Clinical Supply Chain Transformation Consultant",
+   "company": "AUGO",
+   "title": "TikTok Shop Growth Manager",
    "loc": "United States",
-   "url": "https://himalayas.app/companies/accenture/jobs/end-to-end-clinical-supply-chain-transformation-consultant?utm_source=api",
-   "posted": 1798359734000,
+   "url": "https://himalayas.app/companies/augo/jobs/tiktok-shop-growth-manager?utm_source=api",
+   "posted": 1798436177000,
    "tags": [
-    "Supply-Chain-Consultant",
-    "Operations-Consultant",
-    "Business-Process-Consultant",
-    "Supply-Chain-Planning-Consultant",
-    "Full Time"
+    "Affiliate-Program-Manager",
+    "TikTok-Shop-Growth-Manager",
+    "Affiliate-Marketing-Manager",
+    "Influencer-Marketing-Manager",
+    "Creator-Partnerships-Manager"
    ],
-   "desc": "Accenture helps the world's leading enterprises reinvent by building their digital core and unleashing the power of AI to create value at speed for organizations across industries.",
-   "salary": "USD54400–205800"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/world-business-lenders/jobs/valuation-analyst",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "World Business Lenders",
-   "title": "Valuation Analyst",
-   "loc": "India",
-   "url": "https://himalayas.app/companies/world-business-lenders/jobs/valuation-analyst?utm_source=api",
-   "posted": 1798359485000,
-   "tags": [
-    "Real-Estate-Analyst",
-    "Valuation-Analyst",
-    "Real-Estate-Appraiser",
-    "Property-Valuation-Specialist",
-    "Full Time"
-   ],
-   "desc": "Overview • World Business Lenders (WBL) is a privately held portfolio lender specializing in real estate-secured business loans for underserved businesses.",
+   "desc": "Full-Time · Remote · US-Based About AUGO Take life to go.",
    "salary": ""
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/pick-up-consultores-spa/jobs/asistente-reclutamiento-y-seleccion-reemplazo-remoto",
+   "id": "himalayas:https://himalayas.app/companies/formidable/jobs/general-counsel",
    "src": "himalayas",
    "srcLabel": "Himalayas",
-   "company": "Pick Up Consultores SPA",
-   "title": "Asistente Reclutamiento y Selección Reemplazo Remoto",
-   "loc": "Chile",
-   "url": "https://himalayas.app/companies/pick-up-consultores-spa/jobs/asistente-reclutamiento-y-seleccion-reemplazo-remoto?utm_source=api",
-   "posted": 1798359442000,
+   "company": "Formidable",
+   "title": "General Counsel",
+   "loc": "United States",
+   "url": "https://himalayas.app/companies/formidable/jobs/general-counsel?utm_source=api",
+   "posted": 1798436145000,
    "tags": [
-    "Recruiting-Assistant",
-    "Recruiter",
-    "Talent-Acquisition-Specialist",
-    "Sourcing-Specialist",
+    "General-Counsel",
+    "Chief-Legal-Officer",
+    "Legal-Director",
+    "Corporate-Counsel",
     "Temporary"
    ],
-   "desc": "Consultora de Reclutamiento y selección requiere reemplazo por vacaciones.",
+   "desc": "Formidable has been retained to conduct this search on behalf of a client organization.",
+   "salary": "USD250000–250000"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/augo/jobs/product-development-sourcing-specialist",
+   "src": "himalayas",
+   "srcLabel": "Himalayas",
+   "company": "AUGO",
+   "title": "Product Development & Sourcing Specialist",
+   "loc": "Argentina, China, Colombia, India, Philippines, Vietnam",
+   "url": "https://himalayas.app/companies/augo/jobs/product-development-sourcing-specialist?utm_source=api",
+   "posted": 1798436121000,
+   "tags": [
+    "Product-Development-Specialist",
+    "Sourcing-Specialist",
+    "Supply-Chain-Specialist",
+    "Sourcing-Manager",
+    "Ecommerce-Product-Manager"
+   ],
+   "desc": "About AUGO Take life to go. That’s what AUGO is about.",
    "salary": ""
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-2338806193",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record POV videos at home, flexible schedule",
-   "loc": "Honduras",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-2338806193?utm_source=api",
-   "posted": 1798359408000,
-   "tags": [
-    "Video-Content-Creator",
-    "UGC-Creator",
-    "Freelance-Video-Creator",
-    "Video-Recording",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
+   "id": "gh:zscaler-5263596007",
+   "src": "greenhouse",
+   "srcLabel": "Zscaler",
+   "company": "Zscaler",
+   "title": "Technical Success Manager",
+   "loc": "Tokyo, JPN",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263596007",
+   "posted": 1798435668000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-7262345118",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record POV Videos with Your Phone",
-   "loc": "Bulgaria",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-7262345118?utm_source=api",
-   "posted": 1798359384000,
-   "tags": [
-    "Video-Creator",
-    "Video-Data-Collection",
-    "Content-Creator",
-    "AI-Data-Annotator",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
+   "id": "jobspresso:https://jobspresso.co/job/technical-customer-success-manager-vinci-2/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Technical Customer Success Manager",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/technical-customer-success-manager-vinci-2/",
+   "posted": 1798435427000,
+   "tags": [],
+   "desc": "About Us We are building Physics AI for hardware design. Our software platform helps hardware designers and physics simulation engineers explore, analyze, and optimize hardware systems, leveraging cutting-edge AI to deliver ultrafast, accurate physics intelligence within the realities of engineering design workflows. Our first product bridges the gap between the accuracy determinism of traditional",
+   "salary": ""
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-1882745680",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record First-Person Videos of Everyday Tasks",
-   "loc": "Portugal",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-1882745680?utm_source=api",
-   "posted": 1798358924000,
-   "tags": [
-    "AI-Data-Collection",
-    "Video-Data-Collection",
-    "Video-Creator",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
+   "id": "gh:zscaler-5263598007",
+   "src": "greenhouse",
+   "srcLabel": "Zscaler",
+   "company": "Zscaler",
+   "title": "Technical Success Manager",
+   "loc": "Tokyo, JPN",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263598007",
+   "posted": 1798435423000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-639575740",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record POV Videos with Your Phone",
-   "loc": "Kazakhstan",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-639575740?utm_source=api",
-   "posted": 1798358835000,
-   "tags": [
-    "Data-Annotator",
-    "AI-Training-Data-Collector",
-    "UGC-Content-Creator",
-    "Video-Content-Creator",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
+   "id": "jobspresso:https://jobspresso.co/job/licensed-customer-experience-specialist-p-and-c-lemonade/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Licensed Customer Experience Specialist (P C)",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/licensed-customer-experience-specialist-p-and-c-lemonade/",
+   "posted": 1798435416000,
+   "tags": [],
+   "desc": "What you re Applying For We re looking for a Licensed Customer Experience Specialist to help customers feel looked after the moment they reach out. You ll join our Customer Experience team and work alongside product and engineering to keep our service sharp, human, and fast. We believe three things matter for every role at Lemonade: drive to",
+   "salary": ""
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6708409281",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record POV Videos with Your Phone",
-   "loc": "Antigua and Barbuda",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6708409281?utm_source=api",
-   "posted": 1798358594000,
-   "tags": [
-    "Video-Creator",
-    "AI-Data-Collector",
-    "Content-Creator",
-    "Research-Assistant",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
+   "id": "jobspresso:https://jobspresso.co/job/senior-manager-corporate-strategy-godaddy/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Senior Manager Corporate Strategy",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/senior-manager-corporate-strategy-godaddy/",
+   "posted": 1798435413000,
+   "tags": [],
+   "desc": "Location Details: United States, Remote At GoDaddy the future of work looks different for each team. Some teams work in the office full-time, others have a hybrid arrangement (they work remotely some days and in the office some days) and some work entirely remotely. This is a remote position, so you’ll be working remotely from",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/senior-backend-engineer-graphql-airbnb/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Senior Backend Engineer, GraphQL",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/senior-backend-engineer-graphql-airbnb/",
+   "posted": 1798435411000,
+   "tags": [],
+   "desc": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/sr-technical-program-manager-pinterest/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Sr. Technical Program Manager",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/sr-technical-program-manager-pinterest/",
+   "posted": 1798435409000,
+   "tags": [],
+   "desc": "About Pinterest Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/sr-staff-technical-program-manager-monetization-pinterest/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Sr. Staff Technical Program Manager, Monetization",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/sr-staff-technical-program-manager-monetization-pinterest/",
+   "posted": 1798435406000,
+   "tags": [],
+   "desc": "About Pinterest Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/senior-strategic-finance-manager-wing/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Senior Strategic Finance Manager",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/senior-strategic-finance-manager-wing/",
+   "posted": 1798435404000,
+   "tags": [],
+   "desc": "About Wing Wing offers drone delivery as a safe, fast, and sustainable solution for last mile logistics. Consumer appetites for on-demand services are increasing, but current delivery methods are inefficient, costly, and contribute to road accidents and air pollution. Wing’s fleet of highly automated delivery drones can transport small packages directly from businesses to homes",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/senior-accounting-manager-polymarket/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Senior Accounting Manager",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/senior-accounting-manager-polymarket/",
+   "posted": 1798435402000,
+   "tags": [],
+   "desc": "About Polymarket Polymarket is the world s largest prediction market platform. We enable individuals to express views on real-world events by trading on outcomes across politics, economics, sports, culture, and current affairs. Built as a peer-to-peer marketplace with no centralized house, Polymarket aggregates diverse opinions into transparent, market-based probabilities that reflect collective e",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/senior-accountant-revenue-securityscorecard/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Senior Accountant, Revenue",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/senior-accountant-revenue-securityscorecard/",
+   "posted": 1798435399000,
+   "tags": [],
+   "desc": "About SecurityScorecard: SecurityScorecard is the global leader in cybersecurity ratings, with over 12 million companies continuously rated, operating in 64 countries. Founded in 2013 by security and risk experts Dr. Alex Yampolskiy and Sam Kassoumeh and funded by world-class investors, SecurityScorecard’s patented rating technology is used by over 25,000 organizations for self-monitoring, third-p",
+   "salary": ""
+  },
+  {
+   "id": "jobspresso:https://jobspresso.co/job/senior-manager-product-analytics-growth-ifit/",
+   "src": "jobspresso",
+   "srcLabel": "Jobspresso",
+   "company": "",
+   "title": "Senior Manager, Product Analytics (Growth)",
+   "loc": "Remote",
+   "url": "https://jobspresso.co/job/senior-manager-product-analytics-growth-ifit/",
+   "posted": 1798435397000,
+   "tags": [],
+   "desc": "iFIT’s vision is to create the world s most holistic health and fitness platform, integrating all elements of health physical fitness, mental health, nutrition and active recovery into a seamless interactive experience. We develop proprietary software that learns and adjusts to the habits of each person as it delivers immersive content that guides them",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8382746",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Senior Sales Engineer, France",
+   "loc": "Remote - France",
+   "url": "https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746",
+   "posted": 1798432452000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:scaleai-4766925005",
+   "src": "greenhouse",
+   "srcLabel": "Scale AI",
+   "company": "Scale AI",
+   "title": "Head of Commercial Operations",
+   "loc": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4766925005",
+   "posted": 1798431515000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8332753",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Account Development Representative - Canada",
+   "loc": "Canada; Remote - Canada; Remote - Quebec; Remote - Toronto",
+   "url": "https://www.samsara.com/company/careers/roles/8332753?gh_jid=8332753",
+   "posted": 1798426801000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8332749",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Account Development Representative II - Toronto",
+   "loc": "Remote - Ontario",
+   "url": "https://www.samsara.com/company/careers/roles/8332749?gh_jid=8332749",
+   "posted": 1798426801000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:cloudflare-8510984",
+   "src": "greenhouse",
+   "srcLabel": "Cloudflare",
+   "company": "Cloudflare",
+   "title": "Senior Public Policy Manager, North Asia",
+   "loc": "Hybrid",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8510984?gh_jid=8510984",
+   "posted": 1798422148000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:cloudflare-8511152",
+   "src": "greenhouse",
+   "srcLabel": "Cloudflare",
+   "company": "Cloudflare",
+   "title": "Senior People Team Business Partner",
+   "loc": "Hybrid",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8511152?gh_jid=8511152",
+   "posted": 1798422141000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8359152",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Senior Sales Engineer, DACH",
+   "loc": "Remote - Germany",
+   "url": "https://www.samsara.com/company/careers/roles/8359152?gh_jid=8359152",
+   "posted": 1798391700000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:stripe-8158943",
+   "src": "greenhouse",
+   "srcLabel": "Stripe",
+   "company": "Stripe",
+   "title": "Fraud Operations Associate SDC",
+   "loc": "Bengaluru",
+   "url": "https://stripe.com/jobs/search?gh_jid=8158943",
+   "posted": 1798383140000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:robinhood-8278312",
+   "src": "greenhouse",
+   "srcLabel": "Robinhood",
+   "company": "Robinhood",
+   "title": "Staff Software Engineer, Exchange Platform",
+   "loc": "Ljubljana, Slovenia",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8278312?t=gh_src=&gh_jid=8278312",
+   "posted": 1798363800000,
+   "tags": [],
+   "desc": "",
    "salary": ""
   },
   {
@@ -755,683 +1877,6 @@
    "salary": ""
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-4883339799",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Graba videos POV desde casa - Freelance remoto",
-   "loc": "Costa Rica",
-   "url": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-4883339799?utm_source=api",
-   "posted": 1798358500000,
-   "tags": [
-    "Freelance-Video-Creator",
-    "Video-Creator",
-    "UGC-Creator",
-    "AI-Data-Annotator",
-    "Contractor"
-   ],
-   "desc": "Gana $5 por cada hora de video aceptada grabando actividades cotidianas desde tu propio punto de vista.",
-   "salary": "USD5–5"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/naviant/jobs/senior-consultant-healthcare",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Naviant",
-   "title": "Senior Consultant, Healthcare",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/naviant/jobs/senior-consultant-healthcare?utm_source=api",
-   "posted": 1798358397000,
-   "tags": [
-    "Consultant",
-    "Healthcare-Consultant",
-    "Clinical-Operations-Consultant",
-    "Operations-Consultant",
-    "Business-Consultant"
-   ],
-   "desc": "Are you a healthcare operations leader ready to help health systems improve clinical workflows through practical, responsible AI and automation?",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/nttdata/jobs/remote-release-train-engineer-mexico-mex-mx",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "NTT DATA",
-   "title": "Remote Release Train Engineer (Mexico, MEX, MX)",
-   "loc": "Mexico",
-   "url": "https://himalayas.app/companies/nttdata/jobs/remote-release-train-engineer-mexico-mex-mx?utm_source=api",
-   "posted": 1798358372000,
-   "tags": [
-    "Release-Train-Engineer",
-    "Agile-Program-Manager",
-    "Scrum-Master",
-    "SAFe-Consultant",
-    "Full Time"
-   ],
-   "desc": "Req ID: 398163 NTT DATA strives to hire exceptional, innovative and passionate individuals who want to grow with us.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/nttdata/jobs/hacker-senior",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "NTT DATA",
-   "title": "Hacker Senior",
-   "loc": "Colombia",
-   "url": "https://himalayas.app/companies/nttdata/jobs/hacker-senior?utm_source=api",
-   "posted": 1798357974000,
-   "tags": [
-    "Cyber-Security-Architect",
-    "Security-Architect",
-    "Cloud-Security-Architect",
-    "Information-Security-Architect",
-    "Full Time"
-   ],
-   "desc": "Responsable de diseñar, implementar y supervisar arquitecturas de ciberseguridad end-to-end para entornos Cloud, On-Premises e híbridos, protegiendo infraestructuras y datos corporativos frente a amenazas y garantizando el cumplimiento normativo.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/nttdata/jobs/analista-qa-banca-as-400",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "NTT DATA",
-   "title": "Analista QA - Banca AS 400",
-   "loc": "Colombia",
-   "url": "https://himalayas.app/companies/nttdata/jobs/analista-qa-banca-as-400?utm_source=api",
-   "posted": 1798357886000,
-   "tags": [
-    "QA-Analyst",
-    "Software-Test-Analyst",
-    "Banking-Software-Tester",
-    "AS-400-Tester",
-    "Full Time"
-   ],
-   "desc": "Impulsa tu carrera en una compañía global de innovación y transformación digital En NTT DATA creemos que la tecnología cobra valor cuando transforma la vida de las personas y los negocios.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-asesores-de-servicio-al-cliente-trabaja-desde-casa",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "EMTELCO S.A.",
-   "title": "Buscamos Asesores de Servicio al Cliente / Trabaja desde casa",
-   "loc": "Colombia",
-   "url": "https://himalayas.app/companies/emtelco-s-a/jobs/buscamos-asesores-de-servicio-al-cliente-trabaja-desde-casa?utm_source=api",
-   "posted": 1798357768000,
-   "tags": [
-    "Customer-Service",
-    "Customer-Service-Advisor",
-    "Contact-Center-Representatives",
-    "Technical-Support-Representative",
-    "Customer-Support-Specialist"
-   ],
-   "desc": "¿Disfrutas atender a los clientes, resolver sus necesidades y crear experiencias positivas?",
-   "salary": "COP2327423–2577328"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/emtelco-s-a/jobs/gestor-comercial-teletrabajo",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "EMTELCO S.A.",
-   "title": "Gestor Comercial // Teletrabajo",
-   "loc": "Colombia",
-   "url": "https://himalayas.app/companies/emtelco-s-a/jobs/gestor-comercial-teletrabajo?utm_source=api",
-   "posted": 1798357542000,
-   "tags": [
-    "Sales",
-    "Account-Executive",
-    "Sales-Advisor",
-    "Temporary"
-   ],
-   "desc": "Únete a la familia azul y crea experiencias inolvidables!",
-   "salary": "COP1633000–2700000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/emtelco-s-a/jobs/asesor-de-soporte-servicio-al-cliente",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "EMTELCO S.A.",
-   "title": "Asesor de Soporte / Servicio al Cliente",
-   "loc": "Colombia",
-   "url": "https://himalayas.app/companies/emtelco-s-a/jobs/asesor-de-soporte-servicio-al-cliente?utm_source=api",
-   "posted": 1798357526000,
-   "tags": [
-    "Customer-Service",
-    "Contact-Center-Specialist",
-    "Customer-Support-Representative",
-    "Technical-Support-Specialist",
-    "Temporary"
-   ],
-   "desc": "Estamos buscando asesores de soporte o servicio al cliente para unirse a nuestra gran familia.",
-   "salary": "COP1818188–2470237"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6487324324",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record POV Videos with Your Phone",
-   "loc": "Portugal",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-6487324324?utm_source=api",
-   "posted": 1798357272000,
-   "tags": [
-    "Video-Creator",
-    "Content-Creator",
-    "UGC-Creator",
-    "Video-Recording",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/par-servicios-integrales/jobs/ingeniero-de-desarrollo-senior",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "PAR Servicios Integrales",
-   "title": "Ingeniero de Desarrollo Senior",
-   "loc": "Colombia",
-   "url": "https://himalayas.app/companies/par-servicios-integrales/jobs/ingeniero-de-desarrollo-senior?utm_source=api",
-   "posted": 1798357099000,
-   "tags": [
-    "Software-Engineer",
-    "Web-Developer",
-    "Backend-Engineer",
-    "Full-Stack-Developer",
-    "Full Time"
-   ],
-   "desc": "¡ESTAMOS EN BÚSQUEDA DE TALENTO! ¿Eres apasionado por el desarrollo de software y buscas nuevos retos profesionales?",
-   "salary": "COP3833000–4783000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-4866472015",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record First-Person Videos of Everyday Tasks",
-   "loc": "South Africa",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-4866472015?utm_source=api",
-   "posted": 1798356807000,
-   "tags": [
-    "Video-Creator",
-    "Freelance-Video-Creator",
-    "UGC-Content-Creator",
-    "Social-Media-Content-Creator",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/leidos/jobs/cloud-solutions-subject-matter-expert-senior",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Leidos",
-   "title": "Cloud Solutions Subject Matter Expert (Senior)",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/leidos/jobs/cloud-solutions-subject-matter-expert-senior?utm_source=api",
-   "posted": 1798356708000,
-   "tags": [
-    "Cloud-Solutions-Architect",
-    "IT-Subject-Matter-Expert",
-    "Cloud-Solutions-Engineer",
-    "Cloud-Security-Architect",
-    "Enterprise-Architect"
-   ],
-   "desc": "The Federal Emergency Management Agency (FEMA) Office of the Chief Information Officer (OCIO) delivers and sustains the information technology systems and services that enable FEMA’s mission across a hybrid, multi-cloud environment—keeping FEMA’s systems secure, highly available, and operational in support of the Agency’s disaster response, recovery, and continuity operations.",
-   "salary": "USD135250–244400"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/applaudo/jobs/qa-functional-engineer",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Applaudo",
-   "title": "QA Functional Engineer",
-   "loc": "El Salvador",
-   "url": "https://himalayas.app/companies/applaudo/jobs/qa-functional-engineer?utm_source=api",
-   "posted": 1798356707000,
-   "tags": [
-    "QA-Functional-Engineer",
-    "QA-Engineer",
-    "Software-QA-Engineer",
-    "Mobile-QA-Engineer",
-    "Temporary"
-   ],
-   "desc": "About You You are a detail-oriented QA Functional Engineer with hands-on experience testing mobile applications and complex business workflows.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-5522053948",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record First-Person Videos of Everyday Tasks",
-   "loc": "Georgia",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-5522053948?utm_source=api",
-   "posted": 1798356658000,
-   "tags": [
-    "Video-Creator",
-    "AI-Data-Collector",
-    "Video-Contributor",
-    "Content-Creator",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/emtelco-s-a/jobs/asesores-de-servicio-al-cliente",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "EMTELCO S.A.",
-   "title": "Asesores de Servicio al Cliente",
-   "loc": "Colombia",
-   "url": "https://himalayas.app/companies/emtelco-s-a/jobs/asesores-de-servicio-al-cliente?utm_source=api",
-   "posted": 1798356569000,
-   "tags": [
-    "Customer-Service",
-    "Customer-Service-Advisor",
-    "Call-Center-Representative",
-    "Customer-Support-Specialist",
-    "Temporary"
-   ],
-   "desc": "¿Te apasiona ayudar a las personas y brindar un servicio que marque la diferencia?",
-   "salary": "COP1750905–2077000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/atento/jobs/trabaja-desde-casa-atencion-al-cliente-planilla-completa-comisiones",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Atento",
-   "title": "Trabaja desde casa/Atención al cliente/Planilla Completa + Comisiones",
-   "loc": "Peru",
-   "url": "https://himalayas.app/companies/atento/jobs/trabaja-desde-casa-atencion-al-cliente-planilla-completa-comisiones?utm_source=api",
-   "posted": 1798356554000,
-   "tags": [
-    "Customer-Service",
-    "Call-Center-Representative",
-    "Billing-Support-Specialist",
-    "Technical-Support-Representative",
-    "Temporary"
-   ],
-   "desc": "Buscamos personas con actitud comercial, orientación a resultados y ganas de desarrollarse en el rubro de atención al cliente.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/trueblue/jobs/director-operations",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "TrueBlue",
-   "title": "Director, Operations",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/trueblue/jobs/director-operations?utm_source=api",
-   "posted": 1798356394000,
-   "tags": [
-    "Director-of-Operations",
-    "Client-Operations-Director",
-    "Service-Delivery-Director",
-    "Business-Operations-Manager",
-    "Full Time"
-   ],
-   "desc": "Overview: Visionary Leader. Strategic Thinker. Join Staff Management | SMX as our next Director of Operations.",
-   "salary": "USD80000–114186.86"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-5351515023",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record POV videos at home, flexible schedule",
-   "loc": "Serbia",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-5351515023?utm_source=api",
-   "posted": 1798356307000,
-   "tags": [
-    "Video-Data-Collection",
-    "Video-Creator",
-    "AI-Data-Annotator",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-4147576986",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record First-Person Videos of Everyday Tasks",
-   "loc": "Belize",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-4147576986?utm_source=api",
-   "posted": 1798356046000,
-   "tags": [
-    "Freelance-Video-Creator",
-    "Video-Content-Creator",
-    "UGC-Creator",
-    "AI-Data-Collector",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/leidos/jobs/cloud-database-specialist-data-architect",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Leidos",
-   "title": "Cloud Database Specialist / Data Architect",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/leidos/jobs/cloud-database-specialist-data-architect?utm_source=api",
-   "posted": 1798356023000,
-   "tags": [
-    "Cloud-Database-Engineer",
-    "Data-Architect",
-    "Database-Architect",
-    "Database-Administrator",
-    "Full Time"
-   ],
-   "desc": "The Federal Emergency Management Agency (FEMA) Office of the Chief Information Officer (OCIO) delivers and sustains the information technology systems and services that enable FEMA’s mission across a hybrid, multi-cloud environment—keeping FEMA’s systems secure, highly available, and operational in support of the Agency’s disaster response, recovery, and continuity operations.",
-   "salary": "USD111150–200925"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/fouress-synergy/jobs/metal-sales-executive-steel-aluminum-part-time-commission-based",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "FOURESS SYNERGY",
-   "title": "Metal Sales Executive – Steel & Aluminum (Part-Time / Commission-Based)",
-   "loc": "Remote",
-   "url": "https://himalayas.app/companies/fouress-synergy/jobs/metal-sales-executive-steel-aluminum-part-time-commission-based?utm_source=api",
-   "posted": 1798355709000,
-   "tags": [
-    "Sales-Executive",
-    "Metals-Sales-Executive",
-    "International-Sales-Representative",
-    "Commodities-Sales-Specialist",
-    "Import-Export-Sales-Specialist"
-   ],
-   "desc": "This is a remote position. Job Title: Metal Sales Executive – Steel & Aluminum (Commission-Based) Location: Remote (Global) Job Type: Part-Time / Commission-Only Industry: International Trade & Metals About the Role We are expanding our global metals trading division and looking for driven, results-oriented Metal Sales Professionals specializing in Steel and Aluminum.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/us-adult-with-health-insurance-freelance-ai-data-contributor-9956112846",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "US Adult with Health Insurance - Freelance AI Data Contributor",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/mindrift/jobs/us-adult-with-health-insurance-freelance-ai-data-contributor-9956112846?utm_source=api",
-   "posted": 1798355684000,
-   "tags": [
-    "AI-Data-Contributor",
-    "Data-Annotator",
-    "Data-Collection-Specialist",
-    "Image-Annotation-Specialist",
-    "Contractor"
-   ],
-   "desc": "Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-4620902594",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record POV Videos with Your Phone",
-   "loc": "Belize",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-4620902594?utm_source=api",
-   "posted": 1798355175000,
-   "tags": [
-    "Video-Content-Creator",
-    "Video-Contributor",
-    "AI-Data-Collector",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-5617175954",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record First-Person Videos of Everyday Tasks",
-   "loc": "Italy",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-5617175954?utm_source=api",
-   "posted": 1798355057000,
-   "tags": [
-    "AI-Data-Collector",
-    "Video-Data-Collection",
-    "AI-Training-Data-Contributor",
-    "Video-Content-Creator",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/emtelco-s-a/jobs/asesor-de-ventas-teletrabajo",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "EMTELCO S.A.",
-   "title": "Asesor de Ventas // Teletrabajo",
-   "loc": "Colombia",
-   "url": "https://himalayas.app/companies/emtelco-s-a/jobs/asesor-de-ventas-teletrabajo?utm_source=api",
-   "posted": 1798354921000,
-   "tags": [
-    "Asesor-De-Ventas",
-    "Sales-Advisor",
-    "Sales",
-    "Consultor-De-Ventas",
-    "Temporary"
-   ],
-   "desc": "Únete a la familia azul y crea experiencias inolvidables!",
-   "salary": "COP1633000–2700000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-1849209222",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Graba videos POV desde casa - Freelance remoto",
-   "loc": "Spain",
-   "url": "https://himalayas.app/companies/mindrift/jobs/graba-videos-pov-desde-casa-freelance-remoto-1849209222?utm_source=api",
-   "posted": 1798354811000,
-   "tags": [
-    "Video-Content-Creator",
-    "Freelance-Videographer",
-    "AI-Data-Annotator",
-    "UGC-Creator",
-    "Contractor"
-   ],
-   "desc": "Gana $5 por cada hora de video aceptada grabando actividades cotidianas desde tu propio punto de vista.",
-   "salary": "EUR5–5"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/leidos/jobs/database-administrator-senior",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Leidos",
-   "title": "Database Administrator (Senior)",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/leidos/jobs/database-administrator-senior?utm_source=api",
-   "posted": 1798354749000,
-   "tags": [
-    "Database-Administrator",
-    "Database-Engineer",
-    "Full Time"
-   ],
-   "desc": "The Federal Emergency Management Agency (FEMA) Office of the Chief Information Officer (OCIO) delivers and sustains the information technology systems and services that enable FEMA’s mission across a hybrid, multi-cloud environment—keeping FEMA’s systems secure, highly available, and operational in support of the Agency’s disaster response, recovery, and continuity operations.",
-   "salary": "USD71650–129250"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mercor/jobs/bilingual-content-analyst-fully-remote-upto-20-hr-part-time",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mercor",
-   "title": "Bilingual Content Analyst - Fully Remote | Upto $20/hr Part-time",
-   "loc": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-   "url": "https://himalayas.app/companies/mercor/jobs/bilingual-content-analyst-fully-remote-upto-20-hr-part-time?utm_source=api",
-   "posted": 1798354606000,
-   "tags": [
-    "Content-Analyst",
-    "Data-Analyst",
-    "AI-Training",
-    "NLP-Data-Analyst",
-    "Annotation-Specialist"
-   ],
-   "desc": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-   "salary": "USD15–20"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-8248879283",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Mindrift",
-   "title": "Record First-Person Videos of Everyday Tasks",
-   "loc": "Poland",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-8248879283?utm_source=api",
-   "posted": 1798354594000,
-   "tags": [
-    "Video-Content-Creator",
-    "UGC-Content-Creator",
-    "AI-Data-Annotator",
-    "Contractor"
-   ],
-   "desc": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "salary": "USD5–5"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/swat-mobility/jobs/solution-delivery-services-executive",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "SWAT Mobility",
-   "title": "Solution Delivery & Services Executive",
-   "loc": "Philippines",
-   "url": "https://himalayas.app/companies/swat-mobility/jobs/solution-delivery-services-executive?utm_source=api",
-   "posted": 1798354184000,
-   "tags": [
-    "Solution-Delivery-Executive",
-    "Service-Delivery-Manager",
-    "Project-Manager",
-    "Program-Manager",
-    "Full Time"
-   ],
-   "desc": "The Solution Delivery & Services (SDS) team is a cross‑functional group that oversees the end‑to‑end delivery of mobility solutions, from pre‑sales scoping through project deployment, ongoing operations, and client support.",
-   "salary": ""
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/simplyright-gmbh/jobs/sales-consultant-m-w-d-100-remote-1283719204",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Simplyright GmbH",
-   "title": "Sales Consultant (m/w/d) 100 % Remote",
-   "loc": "Germany",
-   "url": "https://himalayas.app/companies/simplyright-gmbh/jobs/sales-consultant-m-w-d-100-remote-1283719204?utm_source=api",
-   "posted": 1798354100000,
-   "tags": [
-    "Sales-Consultant",
-    "Sales-Manager",
-    "Account-Manager",
-    "Inside-Sales-Representative",
-    "Customer-Success-Manager"
-   ],
-   "desc": "Deutschland | Festanstellung | 2. 500 € Fixum + Provision Du willst im Vertrieb arbeiten – aber ohne Druck durch Cold Calls?",
-   "salary": "EUR2500–3800"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/hypofriend/jobs/senior-performance-marketer-google-ads-m-w-d",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Hypofriend",
-   "title": "Senior Performance Marketer, Google Ads (m/w/d)",
-   "loc": "Germany",
-   "url": "https://himalayas.app/companies/hypofriend/jobs/senior-performance-marketer-google-ads-m-w-d?utm_source=api",
-   "posted": 1798353942000,
-   "tags": [
-    "Performance-Marketing-Manager",
-    "Paid-Search-Specialist",
-    "Digital-Marketing-Manager",
-    "Paid-Acquisition-Manager",
-    "Marketing-Analytics-Manager"
-   ],
-   "desc": "Hypofriend is a next-generation online mortgage advisor.",
-   "salary": "EUR55000–85000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/arch-latam/jobs/asistente-de-finanzas-home-office",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "ARCH LATAM",
-   "title": "Asistente de Finanzas/Home Office",
-   "loc": "Peru",
-   "url": "https://himalayas.app/companies/arch-latam/jobs/asistente-de-finanzas-home-office?utm_source=api",
-   "posted": 1798353651000,
-   "tags": [
-    "Finance-Assistant",
-    "Accounting-Assistant",
-    "Accounts-Assistant",
-    "Billing-Specialist",
-    "Temporary"
-   ],
-   "desc": "Somos ARCH LATAM! Consultora Trasnacional de Recursos Humanos, nos encontramos en la búsqueda de un Asistente de Finanzas par importante cliente.",
-   "salary": "PEN2000–2000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/kimbrell-agency/jobs/life-insurance-agent-remote-montgomery",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Kimbrell Agency",
-   "title": "Life Insurance Agent - Remote | Montgomery",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/kimbrell-agency/jobs/life-insurance-agent-remote-montgomery?utm_source=api",
-   "posted": 1798353521000,
-   "tags": [
-    "Life-Insurance-Agent",
-    "Insurance-Agent",
-    "Insurance-Sales-Agent",
-    "Account-Executive",
-    "Contractor"
-   ],
-   "desc": "Kimbrell Agency Remote (Montgomery, AL area) Employment Type: Contractor Compensation $50,000 to $100,000 per year (plus commission) If you're reading this and thinking, \"Insurance?",
-   "salary": "USD50000–100000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/kimbrell-agency/jobs/work-from-home-life-insurance-agent-providence",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Kimbrell Agency",
-   "title": "Work-From-Home Life Insurance Agent | Providence",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/kimbrell-agency/jobs/work-from-home-life-insurance-agent-providence?utm_source=api",
-   "posted": 1798353366000,
-   "tags": [
-    "Life-Insurance-Agent",
-    "Insurance-Sales-Agent",
-    "Account-Executive",
-    "Contractor"
-   ],
-   "desc": "Kimbrell Agency Remote (Providence, RI area) Employment Type: Contractor Compensation $50,000 to $100,000 per year (plus commission) If you're reading this and thinking, \"Insurance?",
-   "salary": "USD50000–100000"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/leidos/jobs/network-engineer-7744561586",
-   "src": "himalayas",
-   "srcLabel": "Himalayas",
-   "company": "Leidos",
-   "title": "Network Engineer",
-   "loc": "United States",
-   "url": "https://himalayas.app/companies/leidos/jobs/network-engineer-7744561586?utm_source=api",
-   "posted": 1798353325000,
-   "tags": [
-    "Network-Engineer",
-    "Network-Systems-Engineer",
-    "Network-Infrastructure-Engineer",
-    "Network-Operations-Engineer",
-    "LAN-WAN-Engineer"
-   ],
-   "desc": "The Federal Emergency Management Agency (FEMA) Office of the Chief Information Officer (OCIO) delivers and sustains the information technology systems and services that enable FEMA’s mission across a hybrid, multi-cloud environment—keeping FEMA’s systems secure, highly available, and operational in support of the Agency’s disaster response, recovery, and continuity operations.",
-   "salary": "USD52200–94000"
-  },
-  {
    "id": "gh:samsara-8162034",
    "src": "greenhouse",
    "srcLabel": "Samsara",
@@ -1445,19 +1890,6 @@
    "salary": ""
   },
   {
-   "id": "gh:samsara-8162024",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Account Executive, Commercial ( West)",
-   "loc": "Remote - AZ; Remote - CA",
-   "url": "https://www.samsara.com/company/careers/roles/8162024?gh_jid=8162024",
-   "posted": 1798351202000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:samsara-8162025",
    "src": "greenhouse",
    "srcLabel": "Samsara",
@@ -1465,6 +1897,19 @@
    "title": "Account Executive, Commercial ( West)",
    "loc": "Remote - US",
    "url": "https://www.samsara.com/company/careers/roles/8162025?gh_jid=8162025",
+   "posted": 1798351202000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:samsara-8162024",
+   "src": "greenhouse",
+   "srcLabel": "Samsara",
+   "company": "Samsara",
+   "title": "Account Executive, Commercial ( West)",
+   "loc": "Remote - AZ; Remote - CA",
+   "url": "https://www.samsara.com/company/careers/roles/8162024?gh_jid=8162024",
    "posted": 1798351202000,
    "tags": [],
    "desc": "",
@@ -1588,19 +2033,6 @@
    "salary": ""
   },
   {
-   "id": "gh:samsara-8186048",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Enterprise Core Account Executive - Public Sector",
-   "loc": "Remote - AZ",
-   "url": "https://www.samsara.com/company/careers/roles/8186048?gh_jid=8186048",
-   "posted": 1798351202000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:samsara-7423809",
    "src": "greenhouse",
    "srcLabel": "Samsara",
@@ -1614,52 +2046,13 @@
    "salary": ""
   },
   {
-   "id": "gh:samsara-8198243",
+   "id": "gh:samsara-8186048",
    "src": "greenhouse",
    "srcLabel": "Samsara",
    "company": "Samsara",
-   "title": "Mid-Market Account Executive - Public Sector  (Midwest)",
-   "loc": "Remote - Chicago; Remote - MO",
-   "url": "https://www.samsara.com/company/careers/roles/8198243?gh_jid=8198243",
-   "posted": 1798351202000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:samsara-8205132",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Mid-Market Account Executive - Public Sector  (Northeast)",
-   "loc": "Remote - CT; Remote - NY; Remote - PA; Remote - US",
-   "url": "https://www.samsara.com/company/careers/roles/8205132?gh_jid=8205132",
-   "posted": 1798351202000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:samsara-7612559",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Mid-Market Account Executive - Public Sector (Northwest)",
-   "loc": "Remote - CO; Remote - ID; Remote - MT; Remote - OR; Remote - WA",
-   "url": "https://www.samsara.com/company/careers/roles/7612559?gh_jid=7612559",
-   "posted": 1798351202000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:samsara-8205120",
-   "src": "greenhouse",
-   "srcLabel": "Samsara",
-   "company": "Samsara",
-   "title": "Mid-Market Account Executive - Public Sector  (Southeast)",
-   "loc": "Remote - DC; Remote - FL; Remote - US",
-   "url": "https://www.samsara.com/company/careers/roles/8205120?gh_jid=8205120",
+   "title": "Enterprise Core Account Executive - Public Sector",
+   "loc": "Remote - AZ",
+   "url": "https://www.samsara.com/company/careers/roles/8186048?gh_jid=8186048",
    "posted": 1798351202000,
    "tags": [],
    "desc": "",
@@ -1689,136 +2082,6 @@
    "posted": 1798351202000,
    "tags": [],
    "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/regional-sales-manager-west-kasa-2/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Regional Sales Manager West",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/regional-sales-manager-west-kasa-2/",
-   "posted": 1798349316000,
-   "tags": [],
-   "desc": "About Kasa Kasa is the leading tech-enabled hotel and apartment hotel brand and manager. We partner with owners of multifamily and boutique hospitality properties to deliver stylish, professionally managed accommodations to business and leisure travelers alike. We took the best that hotels and short-term rentals had to offer and created a new class of hospitality",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/senior-product-manager-advocate-rightway-2/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Senior Product Manager, Advocate",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/senior-product-manager-advocate-rightway-2/",
-   "posted": 1798349313000,
-   "tags": [],
-   "desc": "About The Role The Advocate is the platform Rightway’s pharmacists, customer service team, and clinical staff use to serve members across our PBM and care navigation businesses. Hundreds of employees rely on it daily to chat with members, manage calls, cases, and queues, track relationships, and more. The platform also supports interaction reviews and scoring,",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/customer-onboarding-specialist-hostaway/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Customer Onboarding Specialist",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/customer-onboarding-specialist-hostaway/",
-   "posted": 1798349305000,
-   "tags": [],
-   "desc": "NOTE: This is a FULLY remote role, but the candidate must be within the PHILIPPINES to collaborate with their team, peers, and internal customers. You do not have to be in the specific country or city shown in this listing, but please only apply if you are physically based within the PHILIPPINES. Trusted by 20,000+",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/product-marketing-intern-gpsu-guidepoint-security/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Product Marketing Intern GPSU",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/product-marketing-intern-gpsu-guidepoint-security/",
-   "posted": 1798349302000,
-   "tags": [],
-   "desc": "GuidePoint Security provides trusted cybersecurity expertise, solutions and services that help organizations make better decisions and minimize risk. By taking a three-tiered, holistic approach for evaluating security posture and ecosystems, GuidePoint enables some of the nation’s top organizations, such as Fortune 500 companies and U.S. government agencies, to identify threats, optimize resources",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/learning-architect-i-dailypay/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Learning Architect I",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/learning-architect-i-dailypay/",
-   "posted": 1798349300000,
-   "tags": [],
-   "desc": "About Us: DailyPay is the leader in On-Demand Pay, helping employers modernize how people get their pay. DailyPay serves more than 1,900 employers and over 6 million employees, including many of the world s most recognized brands. By providing real-time access to earned pay and financial wellness tools, DailyPay helps employees manage their finances and helps",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/legal-intern-sentinelone/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Legal Intern",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/legal-intern-sentinelone/",
-   "posted": 1798349298000,
-   "tags": [],
-   "desc": "Our Purpose At SentinelOne, we are driven by a clear purpose: to give the advantage to those who secure our future. As AI reshapes how organizations build, operate, and innovate, the responsibility to protect them becomes more critical than ever. When you join SentinelOne, your work helps protect global enterprises, critical infrastructure, and the technologies",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/binance-accelerator-program-security-content-and-product-operations-binance/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Binance Accelerator Program Security Content Product Operations",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/binance-accelerator-program-security-content-and-product-operations-binance/",
-   "posted": 1798349295000,
-   "tags": [],
-   "desc": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/committee-support-specialist-affiliations-committee-wikimedia-foundation/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Committee Support Specialist, Affiliations Committee",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/committee-support-specialist-affiliations-committee-wikimedia-foundation/",
-   "posted": 1798349293000,
-   "tags": [],
-   "desc": "Summary The Wikimedia movement aims to ensure everyone, everywhere has access to free knowledge. In order to better support the growth of a thriving, inclusive free knowledge movement, the Wikimedia Foundation is focused on building strong and diverse communities of knowledge contributors around the world. Our goal of ‘knowledge equity’ includes a particular emphasis on",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/product-manager-growth-clickhouse-2/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Product Manager, Growth",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/product-manager-growth-clickhouse-2/",
-   "posted": 1798349290000,
-   "tags": [],
-   "desc": "ClickHouse is looking for a Growth Product Manager to be the advocate for our new users, human and agent alike. You ll own core areas of the first-time user experience and drive activation, with a focus on identifying and removing friction across the new-user journey. You want to build for a future where the agentic experience",
-   "salary": ""
-  },
-  {
-   "id": "jobspresso:https://jobspresso.co/job/marketing-web-developer-organic-search-and-ai-discovery-senior-associate-doordash/",
-   "src": "jobspresso",
-   "srcLabel": "Jobspresso",
-   "company": "",
-   "title": "Marketing Web Developer, Organic Search AI Discovery (Senior Associate)",
-   "loc": "Remote",
-   "url": "https://jobspresso.co/job/marketing-web-developer-organic-search-and-ai-discovery-senior-associate-doordash/",
-   "posted": 1798349288000,
-   "tags": [],
-   "desc": "About the Team The Marketing Technology is responsible for delivering best-in-class tools, data, and processes so teams at DoorDash can effectively acquire new customers, drive retention, and grow new business lines across all our audiences, including Consumers, Dashers, and Merchants. Our mission is to enable teams to deliver personalized, engaging, and relevant content across all",
    "salary": ""
   },
   {
@@ -2592,19 +2855,6 @@
    "salary": ""
   },
   {
-   "id": "gh:elastic-8226083",
-   "src": "greenhouse",
-   "srcLabel": "Elastic",
-   "company": "Elastic",
-   "title": "Senior Partner Solutions Architect",
-   "loc": "Bangalore, India",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8226083&gh_jid=8226083",
-   "posted": 1798131764000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:pinterest-8510405",
    "src": "greenhouse",
    "srcLabel": "Pinterest",
@@ -2683,19 +2933,6 @@
    "salary": ""
   },
   {
-   "id": "gh:elastic-8180497",
-   "src": "greenhouse",
-   "srcLabel": "Elastic",
-   "company": "Elastic",
-   "title": "Emerging Enterprise Account Executive, West",
-   "loc": "Colorado, United States",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8180497&gh_jid=8180497",
-   "posted": 1798123458000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:elastic-8191731",
    "src": "greenhouse",
    "srcLabel": "Elastic",
@@ -2703,6 +2940,19 @@
    "title": "Emerging Enterprise Account Executive, West",
    "loc": "California, United States",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8191731&gh_jid=8191731",
+   "posted": 1798123458000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:elastic-8180497",
+   "src": "greenhouse",
+   "srcLabel": "Elastic",
+   "company": "Elastic",
+   "title": "Emerging Enterprise Account Executive, West",
+   "loc": "Colorado, United States",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8180497&gh_jid=8180497",
    "posted": 1798123458000,
    "tags": [],
    "desc": "",
@@ -3215,19 +3465,6 @@
    "salary": ""
   },
   {
-   "id": "gh:cloudflare-8510984",
-   "src": "greenhouse",
-   "srcLabel": "Cloudflare",
-   "company": "Cloudflare",
-   "title": "Senior Public Policy Manager, North Asia",
-   "loc": "Hybrid",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8510984?gh_jid=8510984",
-   "posted": 1798080061000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:anthropic-5513212008",
    "src": "greenhouse",
    "srcLabel": "Anthropic",
@@ -3566,19 +3803,6 @@
    "salary": ""
   },
   {
-   "id": "gh:databricks-8937973002",
-   "src": "greenhouse",
-   "srcLabel": "Databricks",
-   "company": "Databricks",
-   "title": "Named Core Account Executive- Media",
-   "loc": "Los Angeles, California; United States",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937973002",
-   "posted": 1798061918000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:rubrik-8140226",
    "src": "greenhouse",
    "srcLabel": "Rubrik",
@@ -3592,19 +3816,6 @@
    "salary": ""
   },
   {
-   "id": "gh:databricks-8931264002",
-   "src": "greenhouse",
-   "srcLabel": "Databricks",
-   "company": "Databricks",
-   "title": "Strategic Core Account Executive - Telco ",
-   "loc": "Remote - Washington",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931264002",
-   "posted": 1798061257000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:gitlab-8929514002",
    "src": "greenhouse",
    "srcLabel": "GitLab",
@@ -3613,19 +3824,6 @@
    "loc": "Remote, United States",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8929514002",
    "posted": 1798059779000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:databricks-8948858002",
-   "src": "greenhouse",
-   "srcLabel": "Databricks",
-   "company": "Databricks",
-   "title": "Named Hunter Account Executive",
-   "loc": "California; Denver, Colorado; San Francisco, California; Seattle, Washington; West Coast - United States",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948858002",
-   "posted": 1798059482000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -3806,19 +4004,6 @@
    "salary": ""
   },
   {
-   "id": "gh:cloudflare-8400327",
-   "src": "greenhouse",
-   "srcLabel": "Cloudflare",
-   "company": "Cloudflare",
-   "title": "Customer Engineering Manager",
-   "loc": "Hybrid",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8400327?gh_jid=8400327",
-   "posted": 1798054269000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:cloudflare-8400328",
    "src": "greenhouse",
    "srcLabel": "Cloudflare",
@@ -3826,6 +4011,19 @@
    "title": "Customer Engineering Manager",
    "loc": "Remote Mexico",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8400328?gh_jid=8400328",
+   "posted": 1798054269000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:cloudflare-8400327",
+   "src": "greenhouse",
+   "srcLabel": "Cloudflare",
+   "company": "Cloudflare",
+   "title": "Customer Engineering Manager",
+   "loc": "Hybrid",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8400327?gh_jid=8400327",
    "posted": 1798054269000,
    "tags": [],
    "desc": "",
@@ -4777,19 +4975,6 @@
    "salary": ""
   },
   {
-   "id": "gh:robinhood-8506240",
-   "src": "greenhouse",
-   "srcLabel": "Robinhood",
-   "company": "Robinhood",
-   "title": "Engineering Manager, Margin Investing",
-   "loc": "Toronto, Canada",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8506240?t=gh_src=&gh_jid=8506240",
-   "posted": 1798013125000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:robinhood-8506238",
    "src": "greenhouse",
    "srcLabel": "Robinhood",
@@ -4797,6 +4982,19 @@
    "title": "Engineering Manager, Margin Investing",
    "loc": "New York, NY",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8506238?t=gh_src=&gh_jid=8506238",
+   "posted": 1798013125000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:robinhood-8506240",
+   "src": "greenhouse",
+   "srcLabel": "Robinhood",
+   "company": "Robinhood",
+   "title": "Engineering Manager, Margin Investing",
+   "loc": "Toronto, Canada",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8506240?t=gh_src=&gh_jid=8506240",
    "posted": 1798013125000,
    "tags": [],
    "desc": "",
@@ -5040,19 +5238,6 @@
    "salary": ""
   },
   {
-   "id": "gh:mongodb-8201518",
-   "src": "greenhouse",
-   "srcLabel": "MongoDB",
-   "company": "MongoDB",
-   "title": "Specialist, Sales Performance",
-   "loc": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8201518",
-   "posted": 1797995293000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:mongodb-8432479",
    "src": "greenhouse",
    "srcLabel": "MongoDB",
@@ -5186,13 +5371,13 @@
    "salary": ""
   },
   {
-   "id": "gh:brex-8877370002",
+   "id": "gh:brex-8857110002",
    "src": "greenhouse",
    "srcLabel": "Brex",
    "company": "Brex",
    "title": "Engineering Manager, Salesforce",
-   "loc": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8877370002?gh_jid=8877370002",
+   "loc": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8857110002?gh_jid=8857110002",
    "posted": 1797980185000,
    "tags": [],
    "desc": "",
@@ -5212,13 +5397,13 @@
    "salary": ""
   },
   {
-   "id": "gh:brex-8857110002",
+   "id": "gh:brex-8877370002",
    "src": "greenhouse",
    "srcLabel": "Brex",
    "company": "Brex",
    "title": "Engineering Manager, Salesforce",
-   "loc": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8857110002?gh_jid=8857110002",
+   "loc": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8877370002?gh_jid=8877370002",
    "posted": 1797980185000,
    "tags": [],
    "desc": "",
@@ -5563,19 +5748,6 @@
    "salary": ""
   },
   {
-   "id": "gh:robinhood-7489952",
-   "src": "greenhouse",
-   "srcLabel": "Robinhood",
-   "company": "Robinhood",
-   "title": "Staff Software Engineer, Tokenization",
-   "loc": "Toronto, Canada",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/7489952?t=gh_src=&gh_jid=7489952",
-   "posted": 1797960527000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:elastic-8414777",
    "src": "greenhouse",
    "srcLabel": "Elastic",
@@ -5584,19 +5756,6 @@
    "loc": "United States",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8414777&gh_jid=8414777",
    "posted": 1797960505000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:cloudflare-8312254",
-   "src": "greenhouse",
-   "srcLabel": "Cloudflare",
-   "company": "Cloudflare",
-   "title": "Senior Software Engineer, Agentic Commerce",
-   "loc": "In-Office",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8312254?gh_jid=8312254",
-   "posted": 1797960459000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -5745,6 +5904,19 @@
    "salary": ""
   },
   {
+   "id": "gh:mongodb-8313416",
+   "src": "greenhouse",
+   "srcLabel": "MongoDB",
+   "company": "MongoDB",
+   "title": "2027 - Legal Intern, Dublin",
+   "loc": "Dublin",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8313416",
+   "posted": 1797949694000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
    "id": "gh:rubrik-8499028",
    "src": "greenhouse",
    "srcLabel": "Rubrik",
@@ -5810,19 +5982,6 @@
    "salary": ""
   },
   {
-   "id": "gh:stripe-8144223",
-   "src": "greenhouse",
-   "srcLabel": "Stripe",
-   "company": "Stripe",
-   "title": "Solutions Architect - Platforms (China Market)",
-   "loc": "Singapore",
-   "url": "https://stripe.com/jobs/search?gh_jid=8144223",
-   "posted": 1797938745000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:rubrik-8494817",
    "src": "greenhouse",
    "srcLabel": "Rubrik",
@@ -5831,19 +5990,6 @@
    "loc": "London, UK",
    "url": "https://www.rubrik.com/company/careers/departments/job.8494817?gh_jid=8494817",
    "posted": 1797937999000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:rubrik-8223472",
-   "src": "greenhouse",
-   "srcLabel": "Rubrik",
-   "company": "Rubrik",
-   "title": "Regional Director/Sales Leader, West (India)",
-   "loc": "Mumbai, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8223472?gh_jid=8223472",
-   "posted": 1797936811000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -6435,19 +6581,6 @@
    "salary": ""
   },
   {
-   "id": "gh:zscaler-5241329007",
-   "src": "greenhouse",
-   "srcLabel": "Zscaler",
-   "company": "Zscaler",
-   "title": "Specialist Account Executive - Data Security",
-   "loc": "Remote - Canada",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5241329007",
-   "posted": 1797872624000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:scaleai-4752554005",
    "src": "greenhouse",
    "srcLabel": "Scale AI",
@@ -6456,19 +6589,6 @@
    "loc": "New York, NY; San Francisco, CA; Washington, DC",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4752554005",
    "posted": 1797872574000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:zscaler-5241323007",
-   "src": "greenhouse",
-   "srcLabel": "Zscaler",
-   "company": "Zscaler",
-   "title": "Specialist Account Executive - ZT Branch",
-   "loc": "Remote - Canada",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5241323007",
-   "posted": 1797872510000,
    "tags": [],
    "desc": "",
    "salary": ""
@@ -7134,19 +7254,6 @@
    "salary": ""
   },
   {
-   "id": "gh:affirm-8218346003",
-   "src": "greenhouse",
-   "srcLabel": "Affirm",
-   "company": "Affirm",
-   "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
-   "loc": "Remote Poland",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8218346003",
-   "posted": 1797602957000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:affirm-8218344003",
    "src": "greenhouse",
    "srcLabel": "Affirm",
@@ -7154,6 +7261,19 @@
    "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
    "loc": "Remote Spain",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8218344003",
+   "posted": 1797602957000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:affirm-8218346003",
+   "src": "greenhouse",
+   "srcLabel": "Affirm",
+   "company": "Affirm",
+   "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
+   "loc": "Remote Poland",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8218346003",
    "posted": 1797602957000,
    "tags": [],
    "desc": "",
@@ -7611,19 +7731,6 @@
     "Finance",
     "FullTime"
    ],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:scaleai-4765385005",
-   "src": "greenhouse",
-   "srcLabel": "Scale AI",
-   "company": "Scale AI",
-   "title": "European Enterprise Lead",
-   "loc": "London, UK",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4765385005",
-   "posted": 1797530844000,
-   "tags": [],
    "desc": "",
    "salary": ""
   },
@@ -10402,19 +10509,6 @@
    "salary": ""
   },
   {
-   "id": "gh:janestreet-8233259002",
-   "src": "greenhouse",
-   "srcLabel": "Jane Street",
-   "company": "Jane Street",
-   "title": "ASIC Engineer",
-   "loc": "London, England, United Kingdom",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8233259002?gh_jid=8233259002",
-   "posted": 1796760122000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "gh:janestreet-8213653002",
    "src": "greenhouse",
    "srcLabel": "Jane Street",
@@ -10422,6 +10516,19 @@
    "title": "ASIC Engineer",
    "loc": "New York, New York, United States",
    "url": "https://www.janestreet.com/join-jane-street/apply/8213653002?gh_jid=8213653002",
+   "posted": 1796760122000,
+   "tags": [],
+   "desc": "",
+   "salary": ""
+  },
+  {
+   "id": "gh:janestreet-8233259002",
+   "src": "greenhouse",
+   "srcLabel": "Jane Street",
+   "company": "Jane Street",
+   "title": "ASIC Engineer",
+   "loc": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8233259002?gh_jid=8233259002",
    "posted": 1796760122000,
    "tags": [],
    "desc": "",
@@ -10506,13 +10613,13 @@
    "salary": ""
   },
   {
-   "id": "gh:janestreet-8345570002",
+   "id": "gh:janestreet-8970376002",
    "src": "greenhouse",
    "srcLabel": "Jane Street",
    "company": "Jane Street",
    "title": "Campus Recruiter, Technology",
-   "loc": "New York, New York, United States",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8345570002?gh_jid=8345570002",
+   "loc": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8970376002?gh_jid=8970376002",
    "posted": 1796760122000,
    "tags": [],
    "desc": "",
@@ -11651,44 +11758,6 @@
    "salary": ""
   },
   {
-   "id": "wnomads:https://www.workingnomads.com/job/go/2054343/",
-   "src": "workingnomads",
-   "srcLabel": "Working Nomads",
-   "company": "Lemon.io",
-   "title": "Senior Back-end Developer",
-   "loc": "EU, India, Singapore, US, Canada, Mexico, Australia, Norway, Switzerland, Iceland, Monaco, UK",
-   "url": "https://www.workingnomads.com/job/go/2054343/",
-   "posted": 1795796147000,
-   "tags": [
-    "back-end",
-    "python",
-    "cplusplus",
-    "golang",
-    "engineer"
-   ],
-   "desc": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. Currently, we have a few open positions with an AI infrastructure company building platforms for large-scale model training and inference. Check the project descri",
-   "salary": ""
-  },
-  {
-   "id": "wnomads:https://www.workingnomads.com/job/go/2053690/",
-   "src": "workingnomads",
-   "srcLabel": "Working Nomads",
-   "company": "Respond.io",
-   "title": "Business Development Representative (German Speaker)",
-   "loc": "Global",
-   "url": "https://www.workingnomads.com/job/go/2053690/",
-   "posted": 1795772813000,
-   "tags": [
-    "english",
-    "german",
-    "b2b saas",
-    "communication",
-    "crm"
-   ],
-   "desc": "About Respond.io Founded in Hong Kong in early 2017, respond.io is an AI-powered business messaging platform that helps companies manage customer conversations across chat, calls and email — all in one place. Trusted by businesses in over 127 countries and recognized by G2 and SME100, respond.io enables fast-growing companies around the world to capture, convert, and retain customers at scale. We ",
-   "salary": ""
-  },
-  {
    "id": "gh:towerresearchcapital-7992696",
    "src": "greenhouse",
    "srcLabel": "Tower Research",
@@ -12114,22 +12183,6 @@
    "salary": ""
   },
   {
-   "id": "ab:sarvam-c4bb3b2c-7608-4d57-8761-650b4222ac13",
-   "src": "ashby",
-   "srcLabel": "Sarvam AI",
-   "company": "Sarvam AI",
-   "title": "Product Manager",
-   "loc": "Bengaluru",
-   "url": "https://jobs.ashbyhq.com/sarvam/c4bb3b2c-7608-4d57-8761-650b4222ac13",
-   "posted": 1795077192352,
-   "tags": [
-    "Product",
-    "FullTime"
-   ],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "lv:palantir-e8bfc01c-620c-4b6a-b3f8-cd275228db06",
    "src": "lever",
    "srcLabel": "Palantir",
@@ -12185,38 +12238,6 @@
    "posted": 1795012044734,
    "tags": [
     "Business",
-    "Full Time Employee"
-   ],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "lv:meesho-081a3505-e60b-46ed-bbf8-a6a0be5a933e",
-   "src": "lever",
-   "srcLabel": "Meesho",
-   "company": "Meesho",
-   "title": "Assistant Program Manager - Growth (Kirana Club)",
-   "loc": "Bangalore, Karnataka",
-   "url": "https://jobs.lever.co/meesho/081a3505-e60b-46ed-bbf8-a6a0be5a933e",
-   "posted": 1795011738135,
-   "tags": [
-    "Growth",
-    "Full Time Employee"
-   ],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "lv:meesho-bb950ba6-dd50-4caf-9c52-00d5168a59a5",
-   "src": "lever",
-   "srcLabel": "Meesho",
-   "company": "Meesho",
-   "title": "Product Manager II - Commerce (Kirana Club)",
-   "loc": "Bangalore, Karnataka",
-   "url": "https://jobs.lever.co/meesho/bb950ba6-dd50-4caf-9c52-00d5168a59a5",
-   "posted": 1795010251965,
-   "tags": [
-    "Product",
     "Full Time Employee"
    ],
    "desc": "",
@@ -12529,19 +12550,6 @@
    "salary": ""
   },
   {
-   "id": "gh:razorpaysoftwareprivatelimited-4725604005",
-   "src": "greenhouse",
-   "srcLabel": "Razorpay",
-   "company": "Razorpay",
-   "title": "Senior Associate - Corporate Strategy ",
-   "loc": "Bengaluru",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4725604005",
-   "posted": 1793179017000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "lv:zeta-4dfd3df1-9520-4e20-9b9b-3a1fa80ad323",
    "src": "lever",
    "srcLabel": "Zeta",
@@ -12654,19 +12662,6 @@
    "salary": ""
   },
   {
-   "id": "gh:razorpaysoftwareprivatelimited-4744101005",
-   "src": "greenhouse",
-   "srcLabel": "Razorpay",
-   "company": "Razorpay",
-   "title": "Lead Database Administrator",
-   "loc": "Bengaluru",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4744101005",
-   "posted": 1792401650000,
-   "tags": [],
-   "desc": "",
-   "salary": ""
-  },
-  {
    "id": "lv:zeta-95e45b27-6712-47ba-8944-1253791e7896",
    "src": "lever",
    "srcLabel": "Zeta",
@@ -12743,19 +12738,6 @@
     "Product Management",
     "Full-time"
    ],
-   "desc": "",
-   "salary": ""
-  },
-  {
-   "id": "gh:razorpaysoftwareprivatelimited-4730552005",
-   "src": "greenhouse",
-   "srcLabel": "Razorpay",
-   "company": "Razorpay",
-   "title": "DevOps Enginer",
-   "loc": "Malaysia",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4730552005",
-   "posted": 1790593330000,
-   "tags": [],
    "desc": "",
    "salary": ""
   },
